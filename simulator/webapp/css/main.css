@@ -1,0 +1,124 @@
+/* Pecto Simulator v1.3 — main styles */
+
+:root {
+  color-scheme: dark;
+  --bg: #101217;
+  --panel: #191d26;
+  --line: #343b49;
+  --muted: #9aa6ba;
+  --accent: #b5c8ff;
+  --cardw: 94px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: #e9edf6;
+  font: 13px system-ui,sans-serif;
+}
+
+button,input,select {
+  font: inherit;
+  color: inherit;
+  background: #252c39;
+  border: 1px solid #414b60;
+  border-radius: 6px;
+  padding: 7px 10px;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  background: #39465e;
+}
+
+button:disabled {
+  opacity: .35;
+  cursor: default;
+}
+
+button.primary {
+  background: #b5c8ff;
+  color: #141b2b;
+  font-weight: 700;
+}
+
+button.active {
+  outline: 2px solid #f7d78b;
+}
+
+h1 {
+  font-size: 22px;
+  letter-spacing: 5px;
+  margin: 0;
+}
+
+small,.muted {
+  color: var(--muted);
+}
+
+.grow {
+  flex: 1;
+}
+
+.tag {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #aab8d1;
+}
+
+.notice {
+  min-height: 20px;
+  color: #f3d49c;
+  font-size: 12px;
+}
+
+.hint {
+  font-size: 11px;
+  color: #9ba9bd;
+  line-height: 1.45;
+}
+
+:root {
+  --cardw: 116px;
+  --cardh: 162px;
+  --back: none;
+  --lvl: none;
+  --force: none;
+}
+
+body {
+  background: #0d1118;
+}
+
+:root {
+  --cardh: clamp(58px, min(15.4dvh, 9vw), 156px);
+  --cardw: calc(var(--cardh) * .7143);
+  --handh: clamp(45px, 10.5dvh, 105px);
+  --handw: calc(var(--handh) * .7143);
+  --rail: clamp(86px, 16%, 170px);
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+kbd {
+  background: #303c4e;
+  padding: 4px 7px;
+  border-radius: 4px;
+  font-family: monospace;
+}

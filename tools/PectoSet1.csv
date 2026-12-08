@@ -1,0 +1,968 @@
+name,lvl,force,attacker,subtype,keywords,text,skill,art,!card_background style,setnum,skill style,typebanner,forceIcon,forceBlood style,force style,nickname
+Abstract Mirror,0,0,n,,,ENTER: Abstract Mirror becomes up to 2 types of your choice.},,abstractMirror.png,"{background:rgba(154, 136, 122, 1)}",1/224,,,noforceicon.png,{display:none},{display:none},"Abstract Mirror - LVL 0/FORCE 0
+-----------------------------------------
+ENTER: Abstract Mirror becomes up to 2 types of your choice."
+Tonne,0,2,n,Object,,,SKILL: Destroy an opponent's LVL 0 card. Move Tonne to that zone.,tonne.png,,2/224,,objectbanner.png,passiveIcon.png,{display:none},,"Tonne - LVL 0/FORCE 2 - Object
+-----------------------------------------
+SKILL: Destroy an opponent's LVL 0 card. Move Tonne to that zone."
+Temporary Relief,0,2,n,Plague/Object,,"ENTER: A card you control gains SICK.}
+PERISH: If Temporary Relief perished on an opponent's turn, draw 1.}
+SICK damage is non-lethal to other cards you control.",,temporaryRelief.png,"{background:linear-gradient(180deg, rgba(85, 247, 189, 1) 27%, rgba(214, 33, 222, 1) 82%)}",3/224,,plaguebanner.png,passiveIcon.png,{display:none},,"Temporary Relief - LVL 0/FORCE 2 - Plague/Object
+-----------------------------------------
+ENTER: A card you control gains SICK.
+PERISH: If Temporary Relief perished on an opponent's turn, draw 1.
+SICK damage is non-lethal to other cards you control."
+Pebble,0,1,n,Object/God,,"When Pebble enters your discard, set another LVL 0 card from your discard used in the back row.",,pebble.png,"{background:rgba(136, 231, 238, 1)}",4/224,,objectbanner.png,passiveIcon.png,{display:none},,"Pebble - LVL 0/FORCE 1 - Object/God
+-----------------------------------------
+When Pebble enters your discard, set another LVL 0 card from your discard used in the back row."
+Shiny Orb,0,1,n,Celestial/Object,,,ASSIST: SEEK 3. Discard 1.,shinyOrb.png,,5/224,]yskill,celestialbanner.png,passiveIcon.png,{display:none},,"Shiny Orb - LVL 0/FORCE 1 - Celestial/Object
+-----------------------------------------
+ASSIST: SEEK 3. Discard 1."
+Ring Generator,0,2,n,Celestial/Structure,,"Once per turn, when you void a card, another card you control gains +1FORCE.",,ringGenerator.png,,6/224,,celestialbanner.png,passiveIcon.png,{display:none},,"Ring Generator - LVL 0/FORCE 2 - Celestial/Structure
+-----------------------------------------
+Once per turn, when you void a card, another card you control gains +1FORCE."
+Smoke Beetle,0,1,,Dark/Bug,,"If Smoke Beetle is discarded, you may put up to 2 cards from your discard on top of your deck.","ASSIST: MILL X, where X is the number of Bugs you control.",smokeBeetle.png,,7/224,]yskill,darkbanner.png,,,,"Smoke Beetle - LVL 0/FORCE 1 - Dark/Bug
+-----------------------------------------
+If Smoke Beetle is discarded, you may put up to 2 cards from your discard on top of your deck.
+ASSIST: MILL X, where X is the number of Bugs you control."
+Bottom Dweller,0,1,,Ghost,LEECH,"ENTER: Discard up to 2. If you discarded 2 this way, SEEK 2.}",,bottomDweller.png,,8/224,,ghostbanner.png,,,,"Bottom Dweller - LVL 0/FORCE 1 - Ghost
+-----------------------------------------
+LEECH
+ENTER: Discard up to 2. If you discarded 2 this way, SEEK 2."
+Corrupted Piece,0,1,,Ghost/Object,RETREAT,MOVE: A card you control gains +1FORCE.},ASSIST: Move an opponent's card to an open zone they control.,corruptedPiece.png,,9/224,]yskill,ghostbanner.png,,,,"Corrupted Piece - LVL 0/FORCE 1 - Ghost/Object
+-----------------------------------------
+RETREAT
+MOVE: A card you control gains +1FORCE.
+ASSIST: Move an opponent's card to an open zone they control."
+Ghost Spellcaster,0,1,,Ghost/Wizard,,,ASSIST: Reveal 3 random cards from your discard. You may add 1 with an activatable ability to your hand.,ghostSpellcaster.png,"{background:rgba(78, 28, 98, 1)}",10/224,]yskill,ghostbanner.png,,,,"Ghost Spellcaster - LVL 0/FORCE 1 - Ghost/Wizard
+-----------------------------------------
+ASSIST: Reveal 3 random cards from your discard. You may add 1 with an activatable ability to your hand."
+Building Boulder,0,1,,Golem,,"END: HEAL 1.}
+Once per turn, when you HEAL, another card you control gains +1FORCE.",,buildingBoudler.png,,11/224,,golembanner.png,,,,"Building Boulder - LVL 0/FORCE 1 - Golem
+-----------------------------------------
+END: HEAL 1.
+Once per turn, when you HEAL, another card you control gains +1FORCE."
+Mimic,0,1,,Magic/Monster,,"END: Move a card you control to an open zone an opponent controls.}
+PERISH: All opponents draw 2.}",,mimic.png,"{background:rgba(193, 115, 130, 1)}",12/224,,magicbanner.png,,,,"Mimic - LVL 0/FORCE 1 - Magic/Monster
+-----------------------------------------
+END: Move a card you control to an open zone an opponent controls.
+PERISH: All opponents draw 2."
+Marlita Red,0,1,,Magic,,BEGIN: Discard 1: adjacent cards you control gain +1FORCE this turn.},,marlitaRed.png,,13/224,,magicbanner.png,,,,"Marlita Red - LVL 0/FORCE 1 - Magic
+-----------------------------------------
+BEGIN: Discard 1: adjacent cards you control gain +1FORCE this turn."
+Cockroach,0,1,,Bug,LEECH,"If Cockroach is discarded, HEAL 1.","ASSIST: MILL X, where X is the number of Bugs you control.",cockroach.png,,14/224,]yskill,bugbanner.png,,,,"Cockroach - LVL 0/FORCE 1 - Bug
+-----------------------------------------
+LEECH
+If Cockroach is discarded, HEAL 1.
+ASSIST: MILL X, where X is the number of Bugs you control."
+Lonely Drone,0,1,,Bug,,,"SKILL: This turn, another Bug you control gains FORCE equal to Lonely Drone's.",lonelyDrone.png,,15/224,,bugbanner.png,,,,"Lonely Drone - LVL 0/FORCE 1 - Bug
+-----------------------------------------
+SKILL: This turn, another Bug you control gains FORCE equal to Lonely Drone's."
+Marlita Teal,0,1,,Magic,,"ENTER: MILL 3.}
+When an opponent's card perishes during their turn, a card you control gains +1FORCE.",,marlitaTeal.png,,16/224,,magicbanner.png,,,,"Marlita Teal - LVL 0/FORCE 1 - Magic
+-----------------------------------------
+ENTER: MILL 3.
+When an opponent's card perishes during their turn, a card you control gains +1FORCE."
+Smug Orb,0,1,,object,,BEGIN: Void up to 2 from your hand: draw that many.},,crackedEgg.png,"{background:radial-gradient(rgba(179, 184, 144, 1) 77%, rgba(181, 123, 192, 1) 85%, rgba(146, 68, 82, 1) 93%, rgba(0,0,0,1) 100%) no-repeat 50% 50% / 100% 100%}",17/224,,objectbanner.png,,,,"Smug Orb - LVL 0/FORCE 1 - object
+-----------------------------------------
+BEGIN: Void up to 2 from your hand: draw that many."
+Spell Grinder,0,1,,magic/wizard,ALERT,,SKILL: Destroy a spell card with 0FORCE.,spellGrinder.png,"{background:rgba(132, 173, 189, 1)}",18/224,,magicbanner.png,,,,"Spell Grinder - LVL 0/FORCE 1 - magic/wizard
+-----------------------------------------
+ALERT
+SKILL: Destroy a spell card with 0FORCE."
+Shelled Fiend,0,1,,Dark/Bug,,"If Shelled Fiend is discarded, a card you control gains IMMORTAL.","ASSIST: MILL X, where X is the number of Bugs you control.",shelledFiend.png,,19/224,]yskill,darkbanner.png,,,,"Shelled Fiend - LVL 0/FORCE 1 - Dark/Bug
+-----------------------------------------
+If Shelled Fiend is discarded, a card you control gains IMMORTAL.
+ASSIST: MILL X, where X is the number of Bugs you control."
+Flower Wrangler,0,1,,Bug,RETREAT,ENTER: You may move an opponent's back-row card to their front row. It cannot move until it perishes.},"ASSIST: MILL X, where X is the number of Bugs you control.",flowerWrangler.png,"{background:rgba(122, 151, 199, 1)}",20/224,]yskill,bugbanner.png,,,,"Flower Wrangler - LVL 0/FORCE 1 - Bug
+-----------------------------------------
+RETREAT
+ENTER: You may move an opponent's back-row card to their front row. It cannot move until it perishes.
+ASSIST: MILL X, where X is the number of Bugs you control."
+Force Mimic,0,1,,,LEECH,"Once per turn, when Force Mimic gains FORCE, another card you control gains +1FORCE.",,falsePower.png,"{background:rgba(255, 255, 255, 1)}",21/224,,,,,,"Force Mimic - LVL 0/FORCE 1
+-----------------------------------------
+LEECH
+Once per turn, when Force Mimic gains FORCE, another card you control gains +1FORCE."
+Mortality Agent,0,1,,Ghost,,,SKILL: Both players draw 1. Draw 1 more if you control another Ghost.,mortalityAgent.png,"{background:rgba(255, 255, 255, 1)}",22/224,,ghostbanner.png,,,,"Mortality Agent - LVL 0/FORCE 1 - Ghost
+-----------------------------------------
+SKILL: Both players draw 1. Draw 1 more if you control another Ghost."
+Green Orb,0,1,n,Plague/Object,,ENTER: Another card gains SICK.},ASSIST: Cure a card: draw 1.,greenOrb.png,,23/224,]yskill,plaguebanner.png,passiveIcon.png,{display:none},,"Green Orb - LVL 0/FORCE 1 - Plague/Object
+-----------------------------------------
+ENTER: Another card gains SICK.
+ASSIST: Cure a card: draw 1."
+Infection:Misdirection,0,1,n,Plague,,"ENTER: A card gains SICK.}
+If another card you control would take SICK damage, you may have a different card take it instead.",,infectionMisdirection.png,"{background:linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(189, 132, 230, 1) 100%)}",24/224,,plaguebanner.png,passiveIcon.png,{display:none},,"Infection:Misdirection - LVL 0/FORCE 1 - Plague
+-----------------------------------------
+ENTER: A card gains SICK.
+If another card you control would take SICK damage, you may have a different card take it instead."
+Sacrificial Knife,0,0,n,,,END: Lose 2 life.},SKILL: Sacrifice another card: SEEK 3. You may move Sacrificial Knife to an open zone an opponent controls.,sacrficialKnife.png,,25/224,,,noforceicon.png,{display:none},{display:none},"Sacrificial Knife - LVL 0/FORCE 0
+-----------------------------------------
+END: Lose 2 life.
+SKILL: Sacrifice another card: SEEK 3. You may move Sacrificial Knife to an open zone an opponent controls."
+Magic Magnet,0,1,,Magic/Golem,DELAYED,PERISH: You may add a card with FORCE up to the FORCE Magic Magnet had from your discard to your hand.},SKILL: Set a LVL 2 or lower non-spell Golem used.,magicMagnet.png,,26/224,,magicbanner.png,,,,"Magic Magnet - LVL 0/FORCE 1 - Magic/Golem
+-----------------------------------------
+DELAYED
+PERISH: You may add a card with FORCE up to the FORCE Magic Magnet had from your discard to your hand.
+SKILL: Set a LVL 2 or lower non-spell Golem used."
+Soul Lantern,0,1,,Magic/Object,RETREAT,"BEGIN: You may add a card attached to Soul Lantern to your hand.}
+When an opponent's card perishes, attach the top card of your deck to Soul Lantern.",,soulLantern.png,,27/224,,magicbanner.png,,,,"Soul Lantern - LVL 0/FORCE 1 - Magic/Object
+-----------------------------------------
+RETREAT
+BEGIN: You may add a card attached to Soul Lantern to your hand.
+When an opponent's card perishes, attach the top card of your deck to Soul Lantern."
+Marlita Blue,0,1,n,Magic,,"ENTER: MILL 3.}
+When another front-row card you control perishes during your turn, sacrifice Marlita Blue: set that card.",,marlitaBlue.png,,28/224,,magicbanner.png,passiveIcon.png,{display:none},,"Marlita Blue - LVL 0/FORCE 1 - Magic
+-----------------------------------------
+ENTER: MILL 3.
+When another front-row card you control perishes during your turn, sacrifice Marlita Blue: set that card."
+Formal Wizard,0,1,,Object/Wizard,,,ASSIST: Return a card whose spell you activated this turn to your hand.,formalWizard.png,"{background:rgba(49, 60, 123, 1)}",29/224,]yskill,objectbanner.png,,,,"Formal Wizard - LVL 0/FORCE 1 - Object/Wizard
+-----------------------------------------
+ASSIST: Return a card whose spell you activated this turn to your hand."
+Life Pool,0,2,n,Structure,,"Once per turn, when you HEAL, draw 1.",,lifePool.png,,30/224,,structurebanner.png,passiveIcon.png,{display:none},,"Life Pool - LVL 0/FORCE 2 - Structure
+-----------------------------------------
+Once per turn, when you HEAL, draw 1."
+Home of Marlita,0,2,n,Magic/Structure,,Cards you control are Magic in addition to their other types.,SKILL: Put up to 2 cards from your discard on top of your deck.,homeOfMarlita.png,,31/224,,magicbanner.png,passiveIcon.png,{display:none},,"Home of Marlita - LVL 0/FORCE 2 - Magic/Structure
+-----------------------------------------
+Cards you control are Magic in addition to their other types.
+SKILL: Put up to 2 cards from your discard on top of your deck."
+Hive Kicker,0,1,,bug,RETREAT,BEGIN: You may sacrifice a Bug: set a Bug.},,kickTheHive.png,"{background:linear-gradient(180deg, rgba(202, 221, 144, 1) 0%, rgba(152, 117, 24, 1) 100%)}",32/224,,bugbanner.png,,,,"Hive Kicker - LVL 0/FORCE 1 - bug
+-----------------------------------------
+RETREAT
+BEGIN: You may sacrifice a Bug: set a Bug."
+Tranquility,0,0,n,,,END: You may return a card you control to your hand.},,tranquility.png,"{background:rgba(255, 216, 0, 1)}",33/224,,,noforceicon.png,{display:none},{display:none},"Tranquility - LVL 0/FORCE 0
+-----------------------------------------
+END: You may return a card you control to your hand."
+Pixie,0,1,,Magic,,"ENTER: If you control another Magic card, SEEK 3.}",SKILL: Set a LVL 2 or lower non-spell Magic card used.,pixie.png,,34/224,,magicbanner.png,,,,"Pixie - LVL 0/FORCE 1 - Magic
+-----------------------------------------
+ENTER: If you control another Magic card, SEEK 3.
+SKILL: Set a LVL 2 or lower non-spell Magic card used."
+Artistic Golem,0,1,n,Golem,,,SKILL: Create an Object 1NULL token.,artistiGolem.png,,35/224,,golembanner.png,passiveIcon.png,{display:none},,"Artistic Golem - LVL 0/FORCE 1 - Golem
+-----------------------------------------
+SKILL: Create an Object 1NULL token."
+Polygeist,0,1,,Celestial/Ghost,DOOM,"Once per turn, when you activate a spell, you may create a Celestial 1FORCE/DOOM token.",,polygeist.png,"{background:rgba(77, 98, 133, 1)}",36/224,,celestialbanner.png,,,,"Polygeist - LVL 0/FORCE 1 - Celestial/Ghost
+-----------------------------------------
+DOOM
+Once per turn, when you activate a spell, you may create a Celestial 1FORCE/DOOM token."
+Cheshire Cat,0,1,,Magic/Monster,,,SKILL: Choose a number from 1 to 3. MILL 3. Add a card milled this way with that FORCE or LVL to your hand.,cheshire2.png,"{background:rgba(135, 219, 223, 1)}",37/224,,magicbanner.png,,,,"Cheshire Cat - LVL 0/FORCE 1 - Magic/Monster
+-----------------------------------------
+SKILL: Choose a number from 1 to 3. MILL 3. Add a card milled this way with that FORCE or LVL to your hand."
+Grave Digger,0,1,n,ghost,,"Once per turn, when a card exits your discard, draw 1.",,graveDigger.png,,38/224,,ghostbanner.png,passiveIcon.png,{display:none},,"Grave Digger - LVL 0/FORCE 1 - ghost
+-----------------------------------------
+Once per turn, when a card exits your discard, draw 1."
+Churner,0,0,n,,,"ENTER: MILL 3. Void up to 3 of those cards that share no types with one another.}
+BEGIN: Add a card voided by Churner to your hand.}",,churn.png,,39/224,,,noforceicon.png,{display:none},{display:none},"Churner - LVL 0/FORCE 0
+-----------------------------------------
+ENTER: MILL 3. Void up to 3 of those cards that share no types with one another.
+BEGIN: Add a card voided by Churner to your hand."
+Crow Alchemist,0,1,,bird/wizard,,,SKILL: Sacrifice a non-token card: create up to 2 used Bird 1FORCE tokens.,crowAlchemist.png,"{background:rgba(197, 132, 132, 1)}",40/224,,birdbanner.png,,,,"Crow Alchemist - LVL 0/FORCE 1 - bird/wizard
+-----------------------------------------
+SKILL: Sacrifice a non-token card: create up to 2 used Bird 1FORCE tokens."
+Bountiful Harvest,0,1,n,,,"Once per turn, when you complete a ritual, SEEK 3.",,harvest.png,,41/224,,,passiveIcon.png,{display:none},,"Bountiful Harvest - LVL 0/FORCE 1
+-----------------------------------------
+Once per turn, when you complete a ritual, SEEK 3."
+Dust Pixie,0,1,n,Magic/Bug,,PERISH: Set a random LVL 1 non-spell card from your discard.},,dustPixie.png,,42/224,,magicbanner.png,passiveIcon.png,{display:none},,"Dust Pixie - LVL 0/FORCE 1 - Magic/Bug
+-----------------------------------------
+PERISH: Set a random LVL 1 non-spell card from your discard."
+Elder Spell,0,0,n,,,"When a player activates a spell, you may sacrifice Elder Spell: SEEK 3.",,elderSpell.png,"{background:rgba(103, 162, 99, 1)}",43/224,,,noforceicon.png,{display:none},{display:none},"Elder Spell - LVL 0/FORCE 0
+-----------------------------------------
+When a player activates a spell, you may sacrifice Elder Spell: SEEK 3."
+Rain Demon,0,2,n,Monster,,,"SKILL: All players MILL 1. For each Monster milled this way, a card gains DOOM. If you milled a Monster this way, SEEK 3.",rainDemon.png,,44/224,,monsterbanner.png,passiveIcon.png,{display:none},,"Rain Demon - LVL 0/FORCE 2 - Monster
+-----------------------------------------
+SKILL: All players MILL 1. For each Monster milled this way, a card gains DOOM. If you milled a Monster this way, SEEK 3."
+Doctor,0,1,,Plague/Wizard,"SICK, ALERT",Doctor cannot take SICK damage.,SKILL: Cure a card: that card gains +1FORCE.,doctor.png,"{background:conic-gradient(rgba(93, 225, 220, 1) 0%, rgba(162, 68, 65, 1) 29%, rgba(93, 225, 220, 1) 31%, rgba(0, 34, 32, 1) 71%, rgba(162, 68, 65, 1) 73%, rgba(0, 34, 32, 1) 97%, rgba(93, 225, 220, 1) 100%)}",45/224,,plaguebanner.png,,,,"Doctor - LVL 0/FORCE 1 - Plague/Wizard
+-----------------------------------------
+SICK, ALERT
+Doctor cannot take SICK damage.
+SKILL: Cure a card: that card gains +1FORCE."
+Radiant Larva,0,1,n,Bug,,,SKILL: Set a LVL 1 or lower non-spell card from your discard.,radiantLarva.png,"{background:rgba(255, 255, 255, 1)}",46/224,,bugbanner.png,passiveIcon.png,{display:none},,"Radiant Larva - LVL 0/FORCE 1 - Bug
+-----------------------------------------
+SKILL: Set a LVL 1 or lower non-spell card from your discard."
+Royal Jelly,0,1,n,Bug/Object,,,SKILL: Discard 1: you may create a Bug 1FORCE/FRAGILE token.,royalJelly.png,,47/224,,bugbanner.png,passiveIcon.png,{display:none},,"Royal Jelly - LVL 0/FORCE 1 - Bug/Object
+-----------------------------------------
+SKILL: Discard 1: you may create a Bug 1FORCE/FRAGILE token."
+Card Dispenser,0,1,n,Object,,,ASSIST: Expend another card you control: draw 2.,cardDispenser.png,,48/224,]yskill,objectbanner.png,passiveIcon.png,{display:none},,"Card Dispenser - LVL 0/FORCE 1 - Object
+-----------------------------------------
+ASSIST: Expend another card you control: draw 2."
+Wraith's Well,0,2,n,Ghost/Structure,,,ASSIST: Discard 1: add another random card from your discard to your hand.,morgue.png,,49/224,]yskill,ghostbanner.png,passiveIcon.png,{display:none},,"Wraith's Well - LVL 0/FORCE 2 - Ghost/Structure
+-----------------------------------------
+ASSIST: Discard 1: add another random card from your discard to your hand."
+Greater Crow,0,1,,Bird,,,ASSIST: Create a used Bird 1FORCE token.,GreaterCrow.png,,50/224,]yskill,birdbanner.png,,,,"Greater Crow - LVL 0/FORCE 1 - Bird
+-----------------------------------------
+ASSIST: Create a used Bird 1FORCE token."
+Deconstructor,0,2,n,Golem,,END: Deconstructor gains +1FORCE.},SKILL: Deconstructor takes up to 2 damage: a card gains that much FORCE.,deconstructor.png,"{background:rgba(84, 151, 169, 1)}",51/224,,golembanner.png,passiveIcon.png,{display:none},,"Deconstructor - LVL 0/FORCE 2 - Golem
+-----------------------------------------
+END: Deconstructor gains +1FORCE.
+SKILL: Deconstructor takes up to 2 damage: a card gains that much FORCE."
+Soul Oven,0,1,,Magic/Golem,RETREAT,"PERISH: Draw a card for each CHARGE Soul Oven had, up to 3.}",ASSIST: Sacrifice 1: add 1CHARGE to Soul Oven.,soulOven.png,"{background:rgba(247, 243, 136, 1)}",52/224,]yskill,magicbanner.png,,,,"Soul Oven - LVL 0/FORCE 1 - Magic/Golem
+-----------------------------------------
+RETREAT
+PERISH: Draw a card for each CHARGE Soul Oven had, up to 3.
+ASSIST: Sacrifice 1: add 1CHARGE to Soul Oven."
+Mercury Pool,0,1,n,Celestial/Structure,,END: Add CHARGE to Mercury Pool equal to your hand size.},SKILL: Remove 2CHARGE from Mercury Pool: create up to 2 used Celestial 1FORCE/DOOM tokens.,mercuryPool.png,,53/224,,celestialbanner.png,passiveIcon.png,{display:none},,"Mercury Pool - LVL 0/FORCE 1 - Celestial/Structure
+-----------------------------------------
+END: Add CHARGE to Mercury Pool equal to your hand size.
+SKILL: Remove 2CHARGE from Mercury Pool: create up to 2 used Celestial 1FORCE/DOOM tokens."
+Banish Watcher,0,1,,Celestial,,"Once per turn, when you void a card, SEEK 3.",,banishWatcher.png,"{background:rgba(173, 255, 190, 1)}",54/224,,celestialbanner.png,,,,"Banish Watcher - LVL 0/FORCE 1 - Celestial
+-----------------------------------------
+Once per turn, when you void a card, SEEK 3."
+Vintage Vessel,0,1,n,Object,,"When an opponent's card perishes during your turn and Vintage Vessel is ready, you may create a used Memory 1NULL token with that card's text. If you do, expend Vintage Vessel.",REUSE: Sacrifice all Memory tokens you control: add that many cards from your discard to your hand.,vintageVessel.png,,55/224,]fskill,objectbanner.png,passiveIcon.png,{display:none},,"Vintage Vessel - LVL 0/FORCE 1 - Object
+-----------------------------------------
+When an opponent's card perishes during your turn and Vintage Vessel is ready, you may create a used Memory 1NULL token with that card's text. If you do, expend Vintage Vessel.
+REUSE: Sacrifice all Memory tokens you control: add that many cards from your discard to your hand."
+The Flock,0,1,,Bird,RETREAT,"Oncer per turn, when a Bird you control deals combat damage to a player, draw 1.",,flock.png,,56/224,,birdbanner.png,,,,"The Flock - LVL 0/FORCE 1 - Bird
+-----------------------------------------
+RETREAT
+Oncer per turn, when a Bird you control deals combat damage to a player, draw 1."
+Door to Nowhere,0,2,n,Structure/God,,"RITUAL: Void a card from your hand.}
+END: Add a card voided by Door to Nowhere to your hand.}
+When a non-token card you control perishes, you may void it.",,doorToNowhere.png,"{background:linear-gradient(180deg, rgba(181, 173, 156, 1) 0%, rgba(41, 58, 49, 1) 100%)}",57/224,,structurebanner.png,passiveIcon.png,{display:none},,"Door to Nowhere - LVL 0/FORCE 2 - Structure/God
+-----------------------------------------
+RITUAL: Void a card from your hand.
+END: Add a card voided by Door to Nowhere to your hand.
+When a non-token card you control perishes, you may void it."
+Crow's Nest,0,2,n,Bird/Structure,,"RITUAL: Sacrifice 1.}
+Once per turn, when a Bird you control perishes, draw 1.",ASSIST: Create a used Bird 1FORCE token.,crowsNest.png,"{background:rgba(167, 138, 116, 1)}",58/224,]yskill,birdbanner.png,passiveIcon.png,{display:none},,"Crow's Nest - LVL 0/FORCE 2 - Bird/Structure
+-----------------------------------------
+RITUAL: Sacrifice 1.
+Once per turn, when a Bird you control perishes, draw 1.
+ASSIST: Create a used Bird 1FORCE token."
+Corpse Beetle,0,1,,Bug/Monster,BLEED,,SKILL: Sacrifice 1: a card you control gains +1FORCE.,corpseBeetle2.png,"{background:rgba(116, 149, 82, 1)}",59/224,,bugbanner.png,,,,"Corpse Beetle - LVL 0/FORCE 1 - Bug/Monster
+-----------------------------------------
+BLEED
+SKILL: Sacrifice 1: a card you control gains +1FORCE."
+Hexagonal Visionary,1,1,,Bug,,,SPELL: MILL 3. Set a milled LVL 1 or lower non-spell card used.,hexagonalVisionary.png,,60/224,]sskill,bugbanner.png,,,,"Hexagonal Visionary - LVL 1/FORCE 1 - Bug
+-----------------------------------------
+SPELL: MILL 3. Set a milled LVL 1 or lower non-spell card used."
+Arcane Eye,1,1,n,Celestial/Object,,,SPELL: Void the top card of your deck: set a non-spell card used with LVL up to the voided card's LVL.,arcaneEye2.png,"{background:radial-gradient(rgba(255, 0, 226, 1) 62%, rgba(185, 232, 77, 1) 73%, rgba(91, 197, 222, 1) 84%, rgba(177, 199, 187, 1) 94%) no-repeat 50% 50% / 100% 100%}",61/224,]sskill,celestialbanner.png,passiveIcon.png,{display:none},,"Arcane Eye - LVL 1/FORCE 1 - Celestial/Object
+-----------------------------------------
+SPELL: Void the top card of your deck: set a non-spell card used with LVL up to the voided card's LVL."
+Ectoplasm,1,1,n,Ghost/Object,,"Once per turn, when a card exits your discard, you may create a Ghost 1FORCE/BLEED token.",SPELL: Sacrifice all Ghost tokens you control: deal that much damage to a card.,ectoplasm.png,"{background:rgba(120, 27, 35, 1)}",62/224,]sskill,ghostbanner.png,passiveIcon.png,{display:none},,"Ectoplasm - LVL 1/FORCE 1 - Ghost/Object
+-----------------------------------------
+Once per turn, when a card exits your discard, you may create a Ghost 1FORCE/BLEED token.
+SPELL: Sacrifice all Ghost tokens you control: deal that much damage to a card."
+Blue Star,1,1,,Celestial,DOOM,,SPELL: SEEK 5 for a Celestial or God.,blueStar.png,,63/224,]sskill,celestialbanner.png,,,,"Blue Star - LVL 1/FORCE 1 - Celestial
+-----------------------------------------
+DOOM
+SPELL: SEEK 5 for a Celestial or God."
+Red Star,1,1,,Celestial,DOOM,,SPELL: Add another Celestial or God from your discard to your hand.,redStar.png,,64/224,]sskill,celestialbanner.png,,,,"Red Star - LVL 1/FORCE 1 - Celestial
+-----------------------------------------
+DOOM
+SPELL: Add another Celestial or God from your discard to your hand."
+Lesser Crow,1,1,,Bird,,,SPELL: SEEK 5 for a Bird or Object.,LesserCrow.png,,65/224,]sskill,birdbanner.png,,,,"Lesser Crow - LVL 1/FORCE 1 - Bird
+-----------------------------------------
+SPELL: SEEK 5 for a Bird or Object."
+Stone Generator,1,0,n,Golem/Structure,,,SPELL: SEEK 5 for a Golem or Structure.,stoneGenerator.png,"{background:linear-gradient(54deg, rgba(150, 111, 103, 1) 0%, rgba(90, 115, 156, 1) 100%)}",66/224,]sskill,golembanner.png,noforceicon.png,{display:none},{display:none},"Stone Generator - LVL 1/FORCE 0 - Golem/Structure
+-----------------------------------------
+SPELL: SEEK 5 for a Golem or Structure."
+Grub,1,1,,Bug,,"Once per turn, when Grub is discarded, you may set it.",,grub.png,,67/224,,bugbanner.png,,,,"Grub - LVL 1/FORCE 1 - Bug
+-----------------------------------------
+Once per turn, when Grub is discarded, you may set it."
+Woman From Venus,1,1,,Celestial,,"If Woman From Venus is voided, you may sacrifice 1: set it used. It gains LEECH.",,venusWoman.png,,68/224,,celestialbanner.png,,,,"Woman From Venus - LVL 1/FORCE 1 - Celestial
+-----------------------------------------
+If Woman From Venus is voided, you may sacrifice 1: set it used. It gains LEECH."
+Void Crawler,1,2,,Celestial/Bug,,"If Void Crawler is discarded, you may void the top card of your deck.",ASSIST: Void 1 from your hand: SEEK 3.,voidCrawler.png,"{background:rgba(88, 129, 154, 1)}",69/224,]yskill,celestialbanner.png,,,,"Void Crawler - LVL 1/FORCE 2 - Celestial/Bug
+-----------------------------------------
+If Void Crawler is discarded, you may void the top card of your deck.
+ASSIST: Void 1 from your hand: SEEK 3."
+Marlita Black,1,2,,Magic,,"ENTER: Discard 1.}
+VICTOR: An opponent discards 1 at random.}",,marlitaBlack.png,,70/224,,magicbanner.png,,,,"Marlita Black - LVL 1/FORCE 2 - Magic
+-----------------------------------------
+ENTER: Discard 1.
+VICTOR: An opponent discards 1 at random."
+Skeleton,1,2,,Monster,"BLEED, FRAGILE","While Skeleton has 5 or more FORCE, it has LEECH and loses FRAGILE.",,Skeleton.png,,71/224,,monsterbanner.png,,,,"Skeleton - LVL 1/FORCE 2 - Monster
+-----------------------------------------
+BLEED, FRAGILE
+While Skeleton has 5 or more FORCE, it has LEECH and loses FRAGILE."
+Blackened Maggot,1,2,,Bug,FRAGILE,"If Blackened Maggot is discarded, a card gains FRAGILE.",,blackenedMaggot.png,,72/224,,bugbanner.png,,,,"Blackened Maggot - LVL 1/FORCE 2 - Bug
+-----------------------------------------
+FRAGILE
+If Blackened Maggot is discarded, a card gains FRAGILE."
+Cursed Orb,1,2,,Dark/Object,LEECH,VICTOR: You and an opponent each reveal the top card of their deck and add it to their hand. Whoever reveals the lower LVL deals 2 damage to anything.},,cursedOrb.png,,73/224,,darkbanner.png,,,,"Cursed Orb - LVL 1/FORCE 2 - Dark/Object
+-----------------------------------------
+LEECH
+VICTOR: You and an opponent each reveal the top card of their deck and add it to their hand. Whoever reveals the lower LVL deals 2 damage to anything."
+Marlita Yellow,1,2,,Magic,,"ENTER: MILL 3.}
+VICTOR: All opponents MILL X, where X is Marlita Yellow's FORCE.}",,marlitaYellow.png,,74/224,,magicbanner.png,,,,"Marlita Yellow - LVL 1/FORCE 2 - Magic
+-----------------------------------------
+ENTER: MILL 3.
+VICTOR: All opponents MILL X, where X is Marlita Yellow's FORCE."
+Queen Bee Bwyndolyn,1,3,,Bug/God,DELAYED,"RITUAL: Lose 5 life.}
+Bugs you control have BLEED.",SPELL: Void Queen Bee Bwyndolyn: deal 3 damage to all non-Bug front-row cards.,bwendalyn.png,"{background:linear-gradient(180deg, rgba(49, 0, 0, 1) 0%, rgba(206, 173, 140, 1) 36%, rgba(173, 41, 222, 1) 51%, rgba(206, 173, 140, 1) 66%, rgba(49, 0, 0, 1) 100%)}",75/224,]sskill,bugbanner.png,,,,"Queen Bee Bwyndolyn - LVL 1/FORCE 3 - Bug/God
+-----------------------------------------
+DELAYED
+RITUAL: Lose 5 life.
+Bugs you control have BLEED.
+SPELL: Void Queen Bee Bwyndolyn: deal 3 damage to all non-Bug front-row cards."
+Cicada,1,2,,Dark/Bug,,"If Cicada is discarded, a card you control gains +1FORCE.",,cicada.png,,76/224,,darkbanner.png,,,,"Cicada - LVL 1/FORCE 2 - Dark/Bug
+-----------------------------------------
+If Cicada is discarded, a card you control gains +1FORCE."
+Locust,1,1,,Plague/Bug,LEECH,"If Locust is discarded, you may have a card gain SICK.
+When a card gains SICK, Locust gains +1FORCE.",,locust.png,"{background:rgba(81, 121, 77, 1)}",77/224,,plaguebanner.png,,,,"Locust - LVL 1/FORCE 1 - Plague/Bug
+-----------------------------------------
+LEECH
+If Locust is discarded, you may have a card gain SICK.
+When a card gains SICK, Locust gains +1FORCE."
+Honey Fiend,1,1,,Bug,IMMORTAL,"END: Honey Fiend gains +2FORCE.}
+BEGIN: Honey Fiend takes 2 damage.}",,honeyCoating.png,,78/224,,bugbanner.png,,,,"Honey Fiend - LVL 1/FORCE 1 - Bug
+-----------------------------------------
+IMMORTAL
+END: Honey Fiend gains +2FORCE.
+BEGIN: Honey Fiend takes 2 damage."
+Helpful Honeybee,1,2,,Bug,,"If Helpful Honeybee is discarded, draw 1.",,honeyBee.png,,79/224,,bugbanner.png,,,,"Helpful Honeybee - LVL 1/FORCE 2 - Bug
+-----------------------------------------
+If Helpful Honeybee is discarded, draw 1."
+Pesky Golem,1,2,,golem,,"VICTOR: If Pesky Golem dealt damage to a palyer, that player MILLs that much.}",,rockThrow.png,,80/224,,golembanner.png,,,,"Pesky Golem - LVL 1/FORCE 2 - golem
+-----------------------------------------
+VICTOR: If Pesky Golem dealt damage to a palyer, that player MILLs that much."
+Dying Star,1,1,,celestial,,"VICTOR: You may void Dying Star. If you do, deal 1 damage to an opponent and return Dying Star to your hand at the end of your turn.}",,dyingStar.png,,81/224,,celestialbanner.png,,,,"Dying Star - LVL 1/FORCE 1 - celestial
+-----------------------------------------
+VICTOR: You may void Dying Star. If you do, deal 1 damage to an opponent and return Dying Star to your hand at the end of your turn."
+Fungal Guardian,1,2,,Plague,RETREAT,PERISH: An opponent's front-row cards gain SICK.},,fungalGuardian.png,,82/224,,plaguebanner.png,,,,"Fungal Guardian - LVL 1/FORCE 2 - Plague
+-----------------------------------------
+RETREAT
+PERISH: An opponent's front-row cards gain SICK."
+Red Imp,1,1,,Monster,RETREAT,"VICTOR: Reveal the top card of an opponent's deck. If it's LVL 1 or lower, you may set it.}",,redImp.png,"{background:rgba(135, 49, 44, 1)}",83/224,,monsterbanner.png,,,,"Red Imp - LVL 1/FORCE 1 - Monster
+-----------------------------------------
+RETREAT
+VICTOR: Reveal the top card of an opponent's deck. If it's LVL 1 or lower, you may set it."
+Green Imp,1,1,,Monster,RETREAT,VICTOR: Deal 2 non-lethal damage to an opponent's card.},,greenImp.png,"{background:rgba(35, 132, 74, 1)}",84/224,,monsterbanner.png,,,,"Green Imp - LVL 1/FORCE 1 - Monster
+-----------------------------------------
+RETREAT
+VICTOR: Deal 2 non-lethal damage to an opponent's card."
+Blue Imp,1,1,,Monster,RETREAT,VICTOR: An opponent voids the top 2 cards of their deck.},,blueImp.png,"{background:rgba(61, 57, 134, 1)}",85/224,,monsterbanner.png,,,,"Blue Imp - LVL 1/FORCE 1 - Monster
+-----------------------------------------
+RETREAT
+VICTOR: An opponent voids the top 2 cards of their deck."
+Clone Element,1,1,,Celestial/Bug,IMMORTAL,"RITUAL: Void a card from your hand.}
+VICTOR: Clone Element gains +1FORCE.}",SKILL: Create a used clone of Clone Element with DOOM. It gains +1FORCE.,cloneElement.png,"{background:linear-gradient(180deg, rgba(165, 189, 173, 1) 0%, rgba(123, 74, 99, 1) 100%)}",86/224,,celestialbanner.png,,,,"Clone Element - LVL 1/FORCE 1 - Celestial/Bug
+-----------------------------------------
+IMMORTAL
+RITUAL: Void a card from your hand.
+VICTOR: Clone Element gains +1FORCE.
+SKILL: Create a used clone of Clone Element with DOOM. It gains +1FORCE."
+Evil Egg,1,1,,Monster/Object,,PERISH: SEEK 3 for a LVL 2 or lower Monster. Set it.},,evilEgg.png,,87/224,,monsterbanner.png,,,,"Evil Egg - LVL 1/FORCE 1 - Monster/Object
+-----------------------------------------
+PERISH: SEEK 3 for a LVL 2 or lower Monster. Set it."
+Skeleton Key,1,0,n,,,,"SKILL: Sacrifice 1: SEEK X, where X is the sacrificed card's FORCE.",skeletonKey.png,"{background:rgba(159, 149, 53, 1)}",88/224,,,noforceicon.png,{display:none},{display:none},"Skeleton Key - LVL 1/FORCE 0
+-----------------------------------------
+SKILL: Sacrifice 1: SEEK X, where X is the sacrificed card's FORCE."
+Popping Poyo,1,1,,Plague,,PERISH: Deal 2 damage to a card.},,poppingPoyo.png,,89/224,,plaguebanner.png,,,,"Popping Poyo - LVL 1/FORCE 1 - Plague
+-----------------------------------------
+PERISH: Deal 2 damage to a card."
+Puss Beast,1,2,n,Monster,ALERT,"Once per turn, when you set a Monster, draw 1.",SKILL: Other front-row Monsters you control gain +1FORCE this turn.,pussBeast.png,,90/224,,monsterbanner.png,passiveIcon.png,{display:none},,"Puss Beast - LVL 1/FORCE 2 - Monster
+-----------------------------------------
+ALERT
+Once per turn, when you set a Monster, draw 1.
+SKILL: Other front-row Monsters you control gain +1FORCE this turn."
+Reconstruction,1,2,n,,,ENTER: You may put a card from your discard on top of your deck.},SKILL: Sacrifice X: SEEK X + 2.,reconstruction.png,"{background:linear-gradient(249deg, rgba(0, 0, 89, 1) 0%, rgba(255, 255, 55, 1) 26%, rgba(0, 159, 108, 1) 52%, rgba(121, 90, 254, 1) 79%, rgba(0, 113, 215, 1) 100%)}",91/224,,,passiveIcon.png,{display:none},,"Reconstruction - LVL 1/FORCE 2
+-----------------------------------------
+ENTER: You may put a card from your discard on top of your deck.
+SKILL: Sacrifice X: SEEK X + 2."
+Sand Cube,1,3,,Magic/Golem,,"PERISH: If this card perished on an opponent's turn, draw 1.}
+When Sand Cube takes damage, a card gains FRAGILE.",,sandCube.png,,92/224,,magicbanner.png,,,,"Sand Cube - LVL 1/FORCE 3 - Magic/Golem
+-----------------------------------------
+PERISH: If this card perished on an opponent's turn, draw 1.
+When Sand Cube takes damage, a card gains FRAGILE."
+Hematem,1,1,,Monster,BLEED,ENTER: Hematem gains +1FORCE per other front-row Monster you control.},,hematem.png,,93/224,,monsterbanner.png,,,,"Hematem - LVL 1/FORCE 1 - Monster
+-----------------------------------------
+BLEED
+ENTER: Hematem gains +1FORCE per other front-row Monster you control."
+Melt,1,0,n,,,,SPELL: Discard up to 2: draw that many.,melt.png,"{background:rgba(183, 116, 93, 1)}",94/224,]sskill,,noforceicon.png,{display:none},{display:none},"Melt - LVL 1/FORCE 0
+-----------------------------------------
+SPELL: Discard up to 2: draw that many."
+The Cure?,1,0,n,Plague,,,SPELL: Cards a player controls gain SICK until the end of the next turn. HEAL 1.,theCure.png,,95/224,]sskill,plaguebanner.png,noforceicon.png,{display:none},{display:none},"The Cure? - LVL 1/FORCE 0 - Plague
+-----------------------------------------
+SPELL: Cards a player controls gain SICK until the end of the next turn. HEAL 1."
+Jester,1,2,,Ghost,,"If Jester is discarded, you may set it used. If you do, deal 1 damage to all players.",,jester.png,,96/224,,ghostbanner.png,,,,"Jester - LVL 1/FORCE 2 - Ghost
+-----------------------------------------
+If Jester is discarded, you may set it used. If you do, deal 1 damage to all players."
+Twisted Golem,1,1,,Ghost/Golem,,PERISH: Draw 2. Discard 1.},,twistedGolem.png,,97/224,,ghostbanner.png,,,,"Twisted Golem - LVL 1/FORCE 1 - Ghost/Golem
+-----------------------------------------
+PERISH: Draw 2. Discard 1."
+Marlita Gray,1,1,,Magic,,,SPELL: Void Marlita Gray: set a Magic card from your discard used.,marlitaGray.png,,98/224,]sskill,magicbanner.png,,,,"Marlita Gray - LVL 1/FORCE 1 - Magic
+-----------------------------------------
+SPELL: Void Marlita Gray: set a Magic card from your discard used."
+Specter Cube,1,1,n,Magic/Ghost,FRAGILE,"PERISH: Draw 1.}
+Other cards you control in Specter Cube's row deal additional combat damage equal to its FORCE.",,specterGhost.png,,99/224,,magicbanner.png,passiveIcon.png,{display:none},,"Specter Cube - LVL 1/FORCE 1 - Magic/Ghost
+-----------------------------------------
+FRAGILE
+PERISH: Draw 1.
+Other cards you control in Specter Cube's row deal additional combat damage equal to its FORCE."
+Killer Bee,1,3,,Monster/Bug,BLEED,"VICTOR: If Killer Bee dealt damage to a card, you may deal that much damage to another card.}",,killerBee.png,"{background:radial-gradient(rgba(255,0,0,1) 61%, rgba(26, 0, 0, 1) 69%, rgba(255, 0, 0, 1) 76%, rgba(26, 0, 0, 1) 84%, rgba(255, 0, 0, 1) 92%, rgba(26, 0, 0, 1) 100%) no-repeat 50% 50% / 100% 100%}",100/224,,monsterbanner.png,,,,"Killer Bee - LVL 1/FORCE 3 - Monster/Bug
+-----------------------------------------
+BLEED
+VICTOR: If Killer Bee dealt damage to a card, you may deal that much damage to another card."
+Hive Infiltrator,1,1,,Ghost/Bug,LEECH,"VICTOR: Hive Infiltrator gains +1FORCE.}
+Once per turn, when Hive Infiltrator perishes, lose 2 life and discard 1: set it.",,hiveInfiltrator.png,"{background:linear-gradient(180deg, rgba(107, 66, 58, 1) 21%, rgba(43, 61, 58, 1) 78%)}",101/224,,ghostbanner.png,,,,"Hive Infiltrator - LVL 1/FORCE 1 - Ghost/Bug
+-----------------------------------------
+LEECH
+VICTOR: Hive Infiltrator gains +1FORCE.
+Once per turn, when Hive Infiltrator perishes, lose 2 life and discard 1: set it."
+Wretched,1,2,,Ghost/Plague,FRAGILE,"ENTER: A card gains SICK.}
+PERISH: Create a Ghost 1FORCE/BLEED token.}",,wretched.png,,102/224,,ghostbanner.png,,,,"Wretched - LVL 1/FORCE 2 - Ghost/Plague
+-----------------------------------------
+FRAGILE
+ENTER: A card gains SICK.
+PERISH: Create a Ghost 1FORCE/BLEED token."
+Holy Pulse,1,0,n,,,,SPELL: Front-row cards you control gain IMMORTAL this turn. Draw 1.,holyPulse.png,,103/224,]sskill,,noforceicon.png,{display:none},{display:none},"Holy Pulse - LVL 1/FORCE 0
+-----------------------------------------
+SPELL: Front-row cards you control gain IMMORTAL this turn. Draw 1."
+Spooked Golem,1,1,n,Magic/Golem,,ENTER: You may void Spooked Golem: return an opponent's card to their hand.},SKILL: Set a LVL 2 or lower non-spell Golem used.,spookedGolem.png,,104/224,,magicbanner.png,passiveIcon.png,{display:none},,"Spooked Golem - LVL 1/FORCE 1 - Magic/Golem
+-----------------------------------------
+ENTER: You may void Spooked Golem: return an opponent's card to their hand.
+SKILL: Set a LVL 2 or lower non-spell Golem used."
+Boil Beast,1,2,,Plague/Monster,,"Once per turn, when SICK damage is dealt, SEEK 3.","SKILL: A card gains SICK. If no card can gain SICK, draw 1.",boilBeast.png,,105/224,,plaguebanner.png,,,,"Boil Beast - LVL 1/FORCE 2 - Plague/Monster
+-----------------------------------------
+Once per turn, when SICK damage is dealt, SEEK 3.
+SKILL: A card gains SICK. If no card can gain SICK, draw 1."
+Ash Moth,1,1,,Bug,FRAGILE,BEGIN: Deal damage to all opponents equal to the number of other Ash Moths you control.},REUSE: Discard 1: clone Ash Moth without any text. Cannot be used as a response.,ashMoth2.png,,106/224,]fskill,bugbanner.png,,,,"Ash Moth - LVL 1/FORCE 1 - Bug
+-----------------------------------------
+FRAGILE
+BEGIN: Deal damage to all opponents equal to the number of other Ash Moths you control.
+REUSE: Discard 1: clone Ash Moth without any text. Cannot be used as a response."
+Worm Wood,1,0,n,Plague,,,SPELL: An opponent's back-row cards gain SICK.,wormwood.png,,107/224,]sskill,plaguebanner.png,noforceicon.png,{display:none},{display:none},"Worm Wood - LVL 1/FORCE 0 - Plague
+-----------------------------------------
+SPELL: An opponent's back-row cards gain SICK."
+Fleshbound Ritual,1,0,n,,,RITUAL: Must have at least 3 cards in your discard.},SPELL: Sacrifice 1: set a non-spell card of equal LVL.,fleshboundRitual.png,"{background:linear-gradient(180deg, rgba(118,16,21,1) 31%, rgba(252, 240, 242, 1) 100%)}",108/224,]sskill,,noforceicon.png,{display:none},{display:none},"Fleshbound Ritual - LVL 1/FORCE 0
+-----------------------------------------
+RITUAL: Must have at least 3 cards in your discard.
+SPELL: Sacrifice 1: set a non-spell card of equal LVL."
+Roller,1,1,,Bug,RETREAT,MOVE: You may deal 1 damage to a card in Roller's column.},,roller.png,,109/224,,bugbanner.png,,,,"Roller - LVL 1/FORCE 1 - Bug
+-----------------------------------------
+RETREAT
+MOVE: You may deal 1 damage to a card in Roller's column."
+Shadow Griever,1,1,,Magic,IMMORTAL,VICTOR: Draw 1.},SKILL: Deal 1 damage to a card.,shadowGriever.png,,110/224,,magicbanner.png,,,,"Shadow Griever - LVL 1/FORCE 1 - Magic
+-----------------------------------------
+IMMORTAL
+VICTOR: Draw 1.
+SKILL: Deal 1 damage to a card."
+Soul Stone,1,1,n,Ghost/Golem,,"When a spell resolves, add 1CHARGE to Soul Stone.",SKILL: Remove all CHARGE from Soul Stone: deal that much damage to a card.,soulStone2.png,"{background:rgba(82, 229, 225, 1)}",111/224,,ghostbanner.png,passiveIcon.png,{display:none},,"Soul Stone - LVL 1/FORCE 1 - Ghost/Golem
+-----------------------------------------
+When a spell resolves, add 1CHARGE to Soul Stone.
+SKILL: Remove all CHARGE from Soul Stone: deal that much damage to a card."
+Gargoyle,1,2,,Golem,ALERT,VICTOR: A front-row card gains FRAGILE.},SKILL: Deal 1 damage to a card.,gargoyle.png,,112/224,,golembanner.png,,,,"Gargoyle - LVL 1/FORCE 2 - Golem
+-----------------------------------------
+ALERT
+VICTOR: A front-row card gains FRAGILE.
+SKILL: Deal 1 damage to a card."
+Shadow Priest,1,1,,magic,IMMORTAL,"When you draw your third card in a turn, another card you control gains +1FORCE.",SKILL: Deal 1 damage to a card.,supremeHealer.png,,113/224,,magicbanner.png,,,,"Shadow Priest - LVL 1/FORCE 1 - magic
+-----------------------------------------
+IMMORTAL
+When you draw your third card in a turn, another card you control gains +1FORCE.
+SKILL: Deal 1 damage to a card."
+Gluttonous Grouper,1,2,,Fish,,BEGIN: Sacrifice a card with less FORCE than Gluttonous Grouper: this card gains +1FORCE and you HEAL 1.},ASSIST: Create a Fish 1NULL token.,gluttonousGrouper.png,"{background:rgba(233, 237, 241, 1)}",114/224,]yskill,fishbanner.png,,,,"Gluttonous Grouper - LVL 1/FORCE 2 - Fish
+-----------------------------------------
+BEGIN: Sacrifice a card with less FORCE than Gluttonous Grouper: this card gains +1FORCE and you HEAL 1.
+ASSIST: Create a Fish 1NULL token."
+Swift Boots,1,0,n,object,,,SPELL: A card gains +1FORCE this turn.,sprint.png,"{background:rgba(0, 99, 123, 1)}",115/224,]sskill,objectbanner.png,noforceicon.png,{display:none},{display:none},"Swift Boots - LVL 1/FORCE 0 - object
+-----------------------------------------
+SPELL: A card gains +1FORCE this turn."
+Precipitation,1,0,n,,,,"SPELL: Look at the top card of your deck. Put it on the bottom of your deck, or set it and sacrifice it at the end of the turn.",precipitation.png,"{background:rgba(83, 98, 140, 1)}",116/224,]sskill,,noforceicon.png,{display:none},{display:none},"Precipitation - LVL 1/FORCE 0
+-----------------------------------------
+SPELL: Look at the top card of your deck. Put it on the bottom of your deck, or set it and sacrifice it at the end of the turn."
+Doomsday Barrel,1,1,n,plague/object,ALERT,PERISH: Deal damage to anything equal to the CHARGE Doomsday Barrel had.},SKILL: Sacrifice Doomsday Barrel or add 1CHARGE to it.,doomsdayBarrel.png,"{background:rgba(31, 210, 14, 1)}",117/224,,plaguebanner.png,passiveIcon.png,{display:none},,"Doomsday Barrel - LVL 1/FORCE 1 - plague/object
+-----------------------------------------
+ALERT
+PERISH: Deal damage to anything equal to the CHARGE Doomsday Barrel had.
+SKILL: Sacrifice Doomsday Barrel or add 1CHARGE to it."
+Conjoined,1,2,,Plague/Monster,,"While you control a Mold token, Conjoined and Mold tokens you control deal 1 additional combat damage.","SKILL: Create a Mold 1FORCE/DELAYED, SICK token with ""This card gains the text of the last card attached to it."" Attach a card from your hand to that token.",conjoined.png,"{background:linear-gradient(180deg, rgba(99, 33, 60, 1) 39%, rgba(91, 206, 44, 1) 100%)}",118/224,,plaguebanner.png,,,,"Conjoined - LVL 1/FORCE 2 - Plague/Monster
+-----------------------------------------
+While you control a Mold token, Conjoined and Mold tokens you control deal 1 additional combat damage.
+SKILL: Create a Mold 1FORCE/DELAYED, SICK token with ""This card gains the text of the last card attached to it."" Attach a card from your hand to that token."
+Transmogrify,1,0,n,,,,SKILL: Sacrifice 1: set the top card of your deck.,transmogriphy.png,"{background:linear-gradient(180deg, rgba(250, 97, 218, 1) 10%, rgba(86, 245, 149, 1) 30%, rgba(249, 81, 216, 1) 76%, rgba(86,245,149,1) 100%)}",119/224,,,noforceicon.png,{display:none},{display:none},"Transmogrify - LVL 1/FORCE 0
+-----------------------------------------
+SKILL: Sacrifice 1: set the top card of your deck."
+Cleaver,1,2,n,Object,BLEED,"When one or more BLEED cards you control survive combat, draw 1.",,cleaver.png,,120/224,,objectbanner.png,passiveIcon.png,{display:none},,"Cleaver - LVL 1/FORCE 2 - Object
+-----------------------------------------
+BLEED
+When one or more BLEED cards you control survive combat, draw 1."
+Avid Collector,1,0,n,object,,,SKILL: Sacrifice a token: SEEK 3.,avidCollector.png,,121/224,,objectbanner.png,noforceicon.png,{display:none},{display:none},"Avid Collector - LVL 1/FORCE 0 - object
+-----------------------------------------
+SKILL: Sacrifice a token: SEEK 3."
+Flying Cube,1,1,,Golem/Monster,RETREAT,"PERISH: Draw 1. If Flying Cube had 4 or more FORCE, draw 1 more.}
+Once per turn, when a card moves, Flying Cube gains +1FORCE.",,flyingCube.png,,122/224,,golembanner.png,,,,"Flying Cube - LVL 1/FORCE 1 - Golem/Monster
+-----------------------------------------
+RETREAT
+PERISH: Draw 1. If Flying Cube had 4 or more FORCE, draw 1 more.
+Once per turn, when a card moves, Flying Cube gains +1FORCE."
+Burning Golem,1,1,,magic/golem,IMMORTAL,BEGIN: Deal 2 non-lethal damage to a card.},,burn.png,,123/224,,magicbanner.png,,,,"Burning Golem - LVL 1/FORCE 1 - magic/golem
+-----------------------------------------
+IMMORTAL
+BEGIN: Deal 2 non-lethal damage to a card."
+Crow Practitioner,1,2,,Bird,LEECH,,ASSIST: Put a card with 1FORCE or less on top of your deck. A card you control gains +1FORCE.,crowDoctor.png,,124/224,]yskill,birdbanner.png,,,,"Crow Practitioner - LVL 1/FORCE 2 - Bird
+-----------------------------------------
+LEECH
+ASSIST: Put a card with 1FORCE or less on top of your deck. A card you control gains +1FORCE."
+Tomb Crawler,1,2,,Ghost/Bug,BLEED,VICTOR: Draw 1. Discard 1.},,tombCrawler.png,,125/224,,ghostbanner.png,,,,"Tomb Crawler - LVL 1/FORCE 2 - Ghost/Bug
+-----------------------------------------
+BLEED
+VICTOR: Draw 1. Discard 1."
+Sky Spirit,1,2,,Magic,,ENTER: You may swap 2 cards an opponent controls.},SKILL: Move a card you control to an open zone you control.,skySpirit.png,,126/224,,magicbanner.png,,,,"Sky Spirit - LVL 1/FORCE 2 - Magic
+-----------------------------------------
+ENTER: You may swap 2 cards an opponent controls.
+SKILL: Move a card you control to an open zone you control."
+False Golem,1,1,,Magic/Golem,DELAYED,ENTER: Void a LVL 2 or lower card from your discard. False Golem gains that card's text and FORCE.},,falseGolem.png,,127/224,,magicbanner.png,,,,"False Golem - LVL 1/FORCE 1 - Magic/Golem
+-----------------------------------------
+DELAYED
+ENTER: Void a LVL 2 or lower card from your discard. False Golem gains that card's text and FORCE."
+Sap Spider,1,2,,Monster/Bug,LEECH,ENTER: Deal 2 non-lethal damage to a card in Sap Spider's column.},,sapSpider.png,"{background:rgba(19, 237, 206, 1)}",128/224,,monsterbanner.png,,,,"Sap Spider - LVL 1/FORCE 2 - Monster/Bug
+-----------------------------------------
+LEECH
+ENTER: Deal 2 non-lethal damage to a card in Sap Spider's column."
+Abstract Wizard,1,2,,Wizard,LEECH,,SKILL: Void a spell card from any player's discard: activate its spell. Lose life equal to its LVL + 1.,abstractWizard2.png,"{background:linear-gradient(180deg, rgba(42, 24, 103, 1) 0%, rgba(203, 251, 251, 1) 100%)}",129/224,,wizardbanner.png,,,,"Abstract Wizard - LVL 1/FORCE 2 - Wizard
+-----------------------------------------
+LEECH
+SKILL: Void a spell card from any player's discard: activate its spell. Lose life equal to its LVL + 1."
+Mocking Magpie,1,1,,Bird,,PERISH: MILL 2. Add 1 of those cards to your hand.},SKILL: Deal 2 non-lethal damage to a card.,mockingMagpie.png,"{background:linear-gradient(180deg, rgba(111, 0, 0, 1) 11%, rgba(24, 0, 0, 1) 100%) no-repeat 50% 50% / 100% 100%}",130/224,,birdbanner.png,,,,"Mocking Magpie - LVL 1/FORCE 1 - Bird
+-----------------------------------------
+PERISH: MILL 2. Add 1 of those cards to your hand.
+SKILL: Deal 2 non-lethal damage to a card."
+Shiny Crow,1,2,,Magic/Bird,IMMORTAL,"When a Bird perishes, deal 1 damage to an opponent's front-row card.",,shinyCrow.png,"{background:rgba(248, 214, 247, 1)}",131/224,,magicbanner.png,,,,"Shiny Crow - LVL 1/FORCE 2 - Magic/Bird
+-----------------------------------------
+IMMORTAL
+When a Bird perishes, deal 1 damage to an opponent's front-row card."
+Miracle Machine,1,2,,Magic/Structure,,"When a card you control perishes, add 1CHARGE to Miracle Machine.",REUSE: Remove 2CHARGE from Miracle Machine: deal 1 damage to a card.,miracleMachine.png,"{background:linear-gradient(180deg, rgba(187, 191, 189, 1) 0%, rgba(50, 75, 139, 1) 100%) no-repeat 50% 50% / 100% 100%}",132/224,]fskill,magicbanner.png,,,,"Miracle Machine - LVL 1/FORCE 2 - Magic/Structure
+-----------------------------------------
+When a card you control perishes, add 1CHARGE to Miracle Machine.
+REUSE: Remove 2CHARGE from Miracle Machine: deal 1 damage to a card."
+Doom Chain,1,2,,Monster/Object,,,SKILL: Destroy a DOOM card.,doomChain.png,,133/224,,monsterbanner.png,,,,"Doom Chain - LVL 1/FORCE 2 - Monster/Object
+-----------------------------------------
+SKILL: Destroy a DOOM card."
+Specular Golem,1,3,,Golem,,,SKILL: Front-row cards become passive this turn.,specularRobot.png,"{background:linear-gradient(180deg, rgba(165, 230, 247, 1) 0%, rgba(26, 54, 146, 1) 100%)}",134/224,,golembanner.png,,,,"Specular Golem - LVL 1/FORCE 3 - Golem
+-----------------------------------------
+SKILL: Front-row cards become passive this turn."
+Claustrophobia Demon,1,2,,Monster,,"VICTOR: Move an opponent's card to an open zone they control.}
+When an opponent's card moves, it gains DOOM and takes 1 non-lethal damage.",,claustrophobiaDemon.png,,135/224,,monsterbanner.png,,,,"Claustrophobia Demon - LVL 1/FORCE 2 - Monster
+-----------------------------------------
+VICTOR: Move an opponent's card to an open zone they control.
+When an opponent's card moves, it gains DOOM and takes 1 non-lethal damage."
+Phase Beast,1,2,,Ghost/Monster,BLEED,"When Phase Beast takes damage, you may discard 1: it becomes 2FORCE.",,phaseBeast.png,"{background:rgba(142, 176, 201, 1)}",136/224,,ghostbanner.png,,,,"Phase Beast - LVL 1/FORCE 2 - Ghost/Monster
+-----------------------------------------
+BLEED
+When Phase Beast takes damage, you may discard 1: it becomes 2FORCE."
+Message From Mars,1,0,n,celestial,,RITUAL: Must have at least 3 cards in your void.},SPELL: Void the top 5 cards of your deck. Add up to 5 of them to your hand. Void 1 from your hand for each card added after the first.,messageFromMars.png,"{background:conic-gradient(rgba(171, 12, 169, 1) 0%, rgba(173, 74, 74, 1) 21%, rgba(221, 175, 121, 1) 85%, rgba(171, 12, 168, 1) 100%)}",137/224,]sskill,celestialbanner.png,noforceicon.png,{display:none},{display:none},"Message From Mars - LVL 1/FORCE 0 - celestial
+-----------------------------------------
+RITUAL: Must have at least 3 cards in your void.
+SPELL: Void the top 5 cards of your deck. Add up to 5 of them to your hand. Void 1 from your hand for each card added after the first."
+Pale Mask,1,2,n,Ghost/Object,,"Once per turn, when a card you control perishes, you may create a Ghost 1FORCE/BLEED token.",SPELL: Sacrifice all Ghost tokens you control: deal that much damage to all opponents.,paleMask.png,"{background:rgba(148, 206, 239, 1)}",138/224,]sskill,ghostbanner.png,passiveIcon.png,{display:none},,"Pale Mask - LVL 1/FORCE 2 - Ghost/Object
+-----------------------------------------
+Once per turn, when a card you control perishes, you may create a Ghost 1FORCE/BLEED token.
+SPELL: Sacrifice all Ghost tokens you control: deal that much damage to all opponents."
+Tricky Orb,1,1,,Object,,MOVE: Deal 1 damage to a card you control.},"SKILL: Move Tricky Orb to another open zone. If an opponent controls that zone, draw 1.",trickyOrb.png,,139/224,,objectbanner.png,,,,"Tricky Orb - LVL 1/FORCE 1 - Object
+-----------------------------------------
+MOVE: Deal 1 damage to a card you control.
+SKILL: Move Tricky Orb to another open zone. If an opponent controls that zone, draw 1."
+Crusher Golem,1,3,,Monster/Golem,,"VICTOR: If Crusher Golem destroyed a card, a card its owner controls gains DOOM.}
+PERISH: An opponent's card gains DOOM.}",,crusherGolem2.png,"{background:rgba(92, 65, 94, 1)}",140/224,,monsterbanner.png,,,,"Crusher Golem - LVL 1/FORCE 3 - Monster/Golem
+-----------------------------------------
+VICTOR: If Crusher Golem destroyed a card, a card its owner controls gains DOOM.
+PERISH: An opponent's card gains DOOM."
+Reap The Dead,1,0,n,,,,"SPELL: Set a LVL 1 or higher card from your discard, then lose life equal to its LVL.",reap.png,"{background:rgba(142, 142, 173, 1)}",141/224,]sskill,,noforceicon.png,{display:none},{display:none},"Reap The Dead - LVL 1/FORCE 0
+-----------------------------------------
+SPELL: Set a LVL 1 or higher card from your discard, then lose life equal to its LVL."
+Mog of The Bog,1,2,,Plague/Monster,"BLEED, SICK","Once per turn, if Mog of The Bog would take SICK damage, it gains +1FORCE instead.",SKILL: Cure any number of cards you control: that many cards gain SICK.,mog.png,"{background:rgba(79, 77, 8, 1)}",142/224,,plaguebanner.png,,,,"Mog of The Bog - LVL 1/FORCE 2 - Plague/Monster
+-----------------------------------------
+BLEED, SICK
+Once per turn, if Mog of The Bog would take SICK damage, it gains +1FORCE instead.
+SKILL: Cure any number of cards you control: that many cards gain SICK."
+Reaper,1,2,,Ghost/Monster,LEECH,"RITUAL: Must have at least 3 cards in your discard.}
+Your opponents' front-row cards have DOOM.
+Once per turn, when an opponent voids a card, they take 1 damage.",,reaper.png,"{background:rgba(97, 13, 14, 1)}",143/224,,ghostbanner.png,,,,"Reaper - LVL 1/FORCE 2 - Ghost/Monster
+-----------------------------------------
+LEECH
+RITUAL: Must have at least 3 cards in your discard.
+Your opponents' front-row cards have DOOM.
+Once per turn, when an opponent voids a card, they take 1 damage."
+Mutation,1,3,,plague,SICK,"VICTOR: Up to 2 cards gain SICK.}
+PERISH: SICK cards take SICK damage.}",,mutation.png,,144/224,,plaguebanner.png,,,,"Mutation - LVL 1/FORCE 3 - plague
+-----------------------------------------
+SICK
+VICTOR: Up to 2 cards gain SICK.
+PERISH: SICK cards take SICK damage."
+Fractal Blade,1,3,,,BLEED,"RITUAL: Sacrifice 1.}
+VICTOR: Add 1CHARGE to Fractal Blade.}","SKILL: Remove 1CHARGE from Fractal Blade: deal 1 damage to a card. If it survives, deal 2 damage to another card.",fractalBlade.png,"{background:conic-gradient(rgba(159, 192, 255, 1) 0%, rgba(243, 69, 214, 1) 14%, rgba(43, 114, 42, 1) 28%, rgba(244, 242, 152, 1) 42%, rgba(159, 192, 255, 1) 57%, rgba(243, 69, 214, 1) 71%, rgba(43, 114, 42, 1) 80%, rgba(244, 242, 152, 1) 92%, rgba(159, 192, 255, 1) 100%) no-repeat 50% 50% / 100% 100%}",145/224,,,,,,"Fractal Blade - LVL 1/FORCE 3
+-----------------------------------------
+BLEED
+RITUAL: Sacrifice 1.
+VICTOR: Add 1CHARGE to Fractal Blade.
+SKILL: Remove 1CHARGE from Fractal Blade: deal 1 damage to a card. If it survives, deal 2 damage to another card."
+Raster,1,0,n,,,,"SPELL: A card you control and an opponent's card become 1FORCE. A card you control gains all FORCE lost this way. If it gained more than 3FORCE, sacrifice it. Otherwise, expend it.",raster.png,"{background:conic-gradient(rgba(48, 255, 214, 1) 0%, rgba(255, 188, 66, 1) 28%, rgba(236, 32, 41, 1) 50%, rgba(48, 255, 214, 1) 66%, rgba(255, 188, 66, 1) 76%, rgba(236, 32, 41, 1) 94%, rgba(48, 255, 214, 1) 100%)}",146/224,]sskill,,noforceicon.png,{display:none},{display:none},"Raster - LVL 1/FORCE 0
+-----------------------------------------
+SPELL: A card you control and an opponent's card become 1FORCE. A card you control gains all FORCE lost this way. If it gained more than 3FORCE, sacrifice it. Otherwise, expend it."
+Homunculus,1,2,n,Monster,,"END: If Homunculus has no CHARGE, add CHARGE to it equal to your hand size.}",SKILL: Remove all CHARGE from Homunculus: deal that much damage to a card. Cannot be used as a response.,homunculus.png,"{background:rgba(35, 79, 72, 1)}",147/224,,monsterbanner.png,passiveIcon.png,{display:none},,"Homunculus - LVL 1/FORCE 2 - Monster
+-----------------------------------------
+END: If Homunculus has no CHARGE, add CHARGE to it equal to your hand size.
+SKILL: Remove all CHARGE from Homunculus: deal that much damage to a card. Cannot be used as a response."
+Raster Beast,1,3,,Magic/Monster,,"When Raster Beast takes damage, another card you control gains that much FORCE.",,rasterBeast.png,"{background:linear-gradient(180deg, rgba(236, 32, 41, 1) 0%, rgba(189, 132, 115, 1) 100%)}",148/224,,magicbanner.png,,,,"Raster Beast - LVL 1/FORCE 3 - Magic/Monster
+-----------------------------------------
+When Raster Beast takes damage, another card you control gains that much FORCE."
+Soul Baron,1,2,,Magic/God,,"PERISH: Add all cards attached to Soul Baron to your hand.}
+When a card is attached to Soul Baron, this card gains +1FORCE. If the attached card is Soul Lantern, you may set it.",ASSIST: Attach the top card of your deck to Soul Baron.,soulBaron.png,"{background:linear-gradient(180deg, rgba(210, 43, 9, 1) 0%, rgba(105, 255, 255, 1) 100%)}",149/224,]yskill,magicbanner.png,,,,"Soul Baron - LVL 1/FORCE 2 - Magic/God
+-----------------------------------------
+PERISH: Add all cards attached to Soul Baron to your hand.
+When a card is attached to Soul Baron, this card gains +1FORCE. If the attached card is Soul Lantern, you may set it.
+ASSIST: Attach the top card of your deck to Soul Baron."
+Repented,1,3,,Ghost,,VICTOR: Deal 2 damage to a back-row card.},,repented.png,"{background:linear-gradient(180deg, rgba(123, 173, 172, 1) 0%, rgba(75, 75, 108, 1) 100%) no-repeat 50% 50% / 100% 100%}",150/224,,ghostbanner.png,,,,"Repented - LVL 1/FORCE 3 - Ghost
+-----------------------------------------
+VICTOR: Deal 2 damage to a back-row card."
+Secret Wizard,1,2,,Bug/Wizard,ALERT,ENTER: Set a LVL 0 card from your discard in the back row. It gains +1FORCE.},SKILL: Void a card you control: expend an opponent's card.,secretWizard.png,"{background:rgba(96, 120, 208, 1)}",151/224,,bugbanner.png,,,,"Secret Wizard - LVL 1/FORCE 2 - Bug/Wizard
+-----------------------------------------
+ALERT
+ENTER: Set a LVL 0 card from your discard in the back row. It gains +1FORCE.
+SKILL: Void a card you control: expend an opponent's card."
+Dissolve,1,0,n,,,,"SPELL: Discard 1: deal damage to a card equal to the discarded card's LVL. If that card perishes this way, draw 1.",dissolve.png,"{background:rgba(156, 164, 166, 1)}",152/224,]sskill,,noforceicon.png,{display:none},{display:none},"Dissolve - LVL 1/FORCE 0
+-----------------------------------------
+SPELL: Discard 1: deal damage to a card equal to the discarded card's LVL. If that card perishes this way, draw 1."
+Null and Creation,1,0,n,,,,SPELL: All cards in play have DOOM this turn. You may deal 3 damage to a DOOM card.,nullAndCreation.png,,153/224,]sskill,,noforceicon.png,{display:none},{display:none},"Null and Creation - LVL 1/FORCE 0
+-----------------------------------------
+SPELL: All cards in play have DOOM this turn. You may deal 3 damage to a DOOM card."
+Big Catch,1,2,n,Fish,,,REUSE: Discard 1: create a used Fish 1NULL token.,bigCatch.png,"{background:rgba(123, 99, 173, 1)}",154/224,]fskill,fishbanner.png,passiveIcon.png,{display:none},,"Big Catch - LVL 1/FORCE 2 - Fish
+-----------------------------------------
+REUSE: Discard 1: create a used Fish 1NULL token."
+Chrysalis Beast,1,2,,Bug/Monster,RETREAT,"VICTOR: Attach up to 2 LVL 1 or lower cards from your discard to Chrysalis Beast.}
+END: Add a card attached to Chrysalis Beast to your hand.}",,chrysalisBeast.png,,155/224,,bugbanner.png,,,,"Chrysalis Beast - LVL 1/FORCE 2 - Bug/Monster
+-----------------------------------------
+RETREAT
+VICTOR: Attach up to 2 LVL 1 or lower cards from your discard to Chrysalis Beast.
+END: Add a card attached to Chrysalis Beast to your hand."
+Jack in the Box,1,2,,Monster/Object,,"RITUAL: Discard 1.}
+PERISH: Set a card attached to Jack in the Box.}",REUSE: Lose 1 life: SEEK 3 for a Monster. Attach it to this card. Discard the rest.,jackInTheBox.png,"{background:rgba(88, 16, 27, 1)}",156/224,]fskill,monsterbanner.png,,,,"Jack in the Box - LVL 1/FORCE 2 - Monster/Object
+-----------------------------------------
+RITUAL: Discard 1.
+PERISH: Set a card attached to Jack in the Box.
+REUSE: Lose 1 life: SEEK 3 for a Monster. Attach it to this card. Discard the rest."
+Blast Orb,1,1,n,Object,,ENTER: Draw 1. Discard 1.},SKILL: Only as a response: destroy an opponent's card.,blastOrb.png,,157/224,,objectbanner.png,passiveIcon.png,{display:none},,"Blast Orb - LVL 1/FORCE 1 - Object
+-----------------------------------------
+ENTER: Draw 1. Discard 1.
+SKILL: Only as a response: destroy an opponent's card."
+Melting Idol,2,2,,Ghost/Structure,,"RITUAL: Discard 1.}
+ENTER: Attach 2 random cards from your discard to Melting Idol.}
+END: Attach a random card from your discard to Melting Idol.}",REUSE: Discard 1: set a card attached to Melting Idol.,meltingIdol.png,"{background:linear-gradient(180deg, rgba(146, 37, 48, 1) 0%, rgba(26, 150, 150, 1) 100%)}",158/224,]fskill,ghostbanner.png,,,,"Melting Idol - LVL 2/FORCE 2 - Ghost/Structure
+-----------------------------------------
+RITUAL: Discard 1.
+ENTER: Attach 2 random cards from your discard to Melting Idol.
+END: Attach a random card from your discard to Melting Idol.
+REUSE: Discard 1: set a card attached to Melting Idol."
+Powder,2,0,n,,,,"SPELL: Only as a response, all cards gain FRAGILE this turn. Draw 1.",powder.png,"{background:rgba(91, 14, 18, 1)}",159/224,]sskill,,noforceicon.png,{display:none},{display:none},"Powder - LVL 2/FORCE 0
+-----------------------------------------
+SPELL: Only as a response, all cards gain FRAGILE this turn. Draw 1."
+Voodoo Demon,2,2,,Dark/Monster,ALERT,"When Voodoo Demon takes damage, deal 1 damage to anything.",SKILL: Deal 1 damage to Voodoo Demon.,voodooDemon.png,,160/224,,darkbanner.png,,,,"Voodoo Demon - LVL 2/FORCE 2 - Dark/Monster
+-----------------------------------------
+ALERT
+When Voodoo Demon takes damage, deal 1 damage to anything.
+SKILL: Deal 1 damage to Voodoo Demon."
+Nyx,2,2,,Monster/Magic,,"RITUAL: Sacrifice 1.}
+VICTOR: If Nyx destroyed a card, clone Nyx.}",SPELL: Destroy a back-row card.,nyx.png,"{background:linear-gradient(180deg, rgba(51, 104, 81, 1) 0%, rgba(255, 81, 75, 1) 100%)}",161/224,]sskill,monsterbanner.png,,,,"Nyx - LVL 2/FORCE 2 - Monster/Magic
+-----------------------------------------
+RITUAL: Sacrifice 1.
+VICTOR: If Nyx destroyed a card, clone Nyx.
+SPELL: Destroy a back-row card."
+Blood Guster,2,3,,ghost/monster,BLEED,PERISH: BLEED cards you control gain +1FORCE.},,bloodGuster.png,,162/224,,ghostbanner.png,,,,"Blood Guster - LVL 2/FORCE 3 - ghost/monster
+-----------------------------------------
+BLEED
+PERISH: BLEED cards you control gain +1FORCE."
+Arbiter,2,3,,Object/Monster,RETREAT,VICTOR: Add 1CHARGE to Arbiter.},REUSE: Remove 1CHARGE from Arbiter: SEEK 3.,arbiter.png,"{background:linear-gradient(180deg, rgba(210, 45, 20, 1) 0%, rgba(255, 208, 36, 1) 100%) no-repeat 50% 50% / 100% 100%}",163/224,]fskill,objectbanner.png,,,,"Arbiter - LVL 2/FORCE 3 - Object/Monster
+-----------------------------------------
+RETREAT
+VICTOR: Add 1CHARGE to Arbiter.
+REUSE: Remove 1CHARGE from Arbiter: SEEK 3."
+Fleshed Golem,2,3,,golem,BLEED,,SPELL: Destroy a front-row card with 5 or more FORCE.,carve.png,,164/224,]sskill,golembanner.png,,,,"Fleshed Golem - LVL 2/FORCE 3 - golem
+-----------------------------------------
+BLEED
+SPELL: Destroy a front-row card with 5 or more FORCE."
+War on Pluto,2,2,n,Celestial/Structure,,,SKILL: Void a card you control: destroy an opponent's card of equal or lower LVL.,warPluto.png,"{background:linear-gradient(180deg, rgba(216, 176, 119, 1) 0%, rgba(216, 176, 119, 1) 100%)}",165/224,,celestialbanner.png,passiveIcon.png,{display:none},,"War on Pluto - LVL 2/FORCE 2 - Celestial/Structure
+-----------------------------------------
+SKILL: Void a card you control: destroy an opponent's card of equal or lower LVL."
+Response Trick,2,0,n,,,,"SPELL: Only as a response, set a LVL 1 or lower card.",quickPlay.png,,166/224,]sskill,,noforceicon.png,{display:none},{display:none},"Response Trick - LVL 2/FORCE 0
+-----------------------------------------
+SPELL: Only as a response, set a LVL 1 or lower card."
+Pearl Aggressor,2,2,,Golem,BLEED,Other cards you control in the center column deal 2 additional combat damage.,SKILL: Set a LVL 2 or lower non-spell Golem used.,pearlAggressor.png,"{background:rgba(187, 170, 189, 1)}",167/224,,golembanner.png,,,,"Pearl Aggressor - LVL 2/FORCE 2 - Golem
+-----------------------------------------
+BLEED
+Other cards you control in the center column deal 2 additional combat damage.
+SKILL: Set a LVL 2 or lower non-spell Golem used."
+Onyx Defender,2,3,,Golem,,Other cards you control in the center column have IMMORTAL.,SKILL: Set a LVL 2 or lower non-spell Golem used.,onyxDefender.png,"{background:rgba(113, 126, 114, 1)}",168/224,,golembanner.png,,,,"Onyx Defender - LVL 2/FORCE 3 - Golem
+-----------------------------------------
+Other cards you control in the center column have IMMORTAL.
+SKILL: Set a LVL 2 or lower non-spell Golem used."
+Portal,2,0,n,,,,SPELL: Void Portal: SEEK 4. Set the card found. It gains DOOM.,portal.png,"{background:linear-gradient(180deg, rgba(54, 145, 120, 1) 7%, rgba(161, 45, 144, 1) 100%)}",169/224,]sskill,,noforceicon.png,{display:none},{display:none},"Portal - LVL 2/FORCE 0
+-----------------------------------------
+SPELL: Void Portal: SEEK 4. Set the card found. It gains DOOM."
+Madness Policy,2,0,n,,,,SKILL: Move Madness Policy to an open zone an opponent controls: each player sacrifices their cards directly facing an opponent's card.,madnessPolicy.png,"{background:rgba(79, 87, 75, 1)}",170/224,,,noforceicon.png,{display:none},{display:none},"Madness Policy - LVL 2/FORCE 0
+-----------------------------------------
+SKILL: Move Madness Policy to an open zone an opponent controls: each player sacrifices their cards directly facing an opponent's card."
+Frog Trophy,2,3,n,Frog,,"RITUAL: Sacrifice 1.}
+MOVE: Expend Frog Trophy: a card gains FRAGILE.}",SPELL: Destroy a FRAGILE card.,frogTrophy.png,"{background:linear-gradient(180deg, rgba(22, 169, 143, 1) 0%, rgba(205, 234, 230, 1) 100%) no-repeat 50% 50% / 100% 100%}",171/224,]sskill,frogbanner.png,passiveIcon.png,{display:none},,"Frog Trophy - LVL 2/FORCE 3 - Frog
+-----------------------------------------
+RITUAL: Sacrifice 1.
+MOVE: Expend Frog Trophy: a card gains FRAGILE.
+SPELL: Destroy a FRAGILE card."
+Living Home,2,3,,Structure/Golem,IMMORTAL,"ENTER: Attach a card from your hand to Living Home.}
+PERISH: Set a card attached to Living Home used.}",SKILL: Set a LVL 2 or lower non-spell Golem used.,livingHome.png,"{background:linear-gradient(180deg, rgba(0, 188, 255, 1) 0%, rgba(24, 160, 52, 1) 100%)}",172/224,,structurebanner.png,,,,"Living Home - LVL 2/FORCE 3 - Structure/Golem
+-----------------------------------------
+IMMORTAL
+ENTER: Attach a card from your hand to Living Home.
+PERISH: Set a card attached to Living Home used.
+SKILL: Set a LVL 2 or lower non-spell Golem used."
+Swarm,2,0,n,bug,,,SPELL: Void up to 3 LVL 0 cards from your discard: set them at the end of the turn.,swarm.png,,173/224,]sskill,bugbanner.png,noforceicon.png,{display:none},{display:none},"Swarm - LVL 2/FORCE 0 - bug
+-----------------------------------------
+SPELL: Void up to 3 LVL 0 cards from your discard: set them at the end of the turn."
+Star Shower,2,0,n,Celestial,,,SPELL: Fill all open back-row zones with Celestial 1FORCE/DOOM tokens. Sacrifice them at the end of the turn.,starShower.png,"{background:rgba(186, 170, 82, 1)}",174/224,]sskill,celestialbanner.png,noforceicon.png,{display:none},{display:none},"Star Shower - LVL 2/FORCE 0 - Celestial
+-----------------------------------------
+SPELL: Fill all open back-row zones with Celestial 1FORCE/DOOM tokens. Sacrifice them at the end of the turn."
+Particle Cannon,2,1,n,Object,,,SKILL: Use only while Particle Cannon is in the front row. Destroy a card directly facing Particle Cannon. Cannot be used as a response.,particleCannon.png,,175/224,,objectbanner.png,passiveIcon.png,{display:none},,"Particle Cannon - LVL 2/FORCE 1 - Object
+-----------------------------------------
+SKILL: Use only while Particle Cannon is in the front row. Destroy a card directly facing Particle Cannon. Cannot be used as a response."
+Withering Shrine,2,2,n,Ghost/Structure,,,ASSIST: Discard 3: set a card discarded this way. It gains DOOM.,witheringShrine.png,"{background:rgba(84, 139, 124, 1)}",176/224,]yskill,ghostbanner.png,passiveIcon.png,{display:none},,"Withering Shrine - LVL 2/FORCE 2 - Ghost/Structure
+-----------------------------------------
+ASSIST: Discard 3: set a card discarded this way. It gains DOOM."
+Blood Rock,2,1,n,Object,DELAYED,END: Blood Rock gains +1FORCE.},REUSE: Lose 1 life: move up to 2FORCE from one card you control to another.,bloodRock.png,,177/224,]fskill,objectbanner.png,passiveIcon.png,{display:none},,"Blood Rock - LVL 2/FORCE 1 - Object
+-----------------------------------------
+DELAYED
+END: Blood Rock gains +1FORCE.
+REUSE: Lose 1 life: move up to 2FORCE from one card you control to another."
+Tunnel of White Wind,2,2,n,Structure,,"END: Add 1CHARGE to Tunnel of White Wind.}
+When a card enters under an opponent's control, you may remove 1CHARGE from Tunnel of White Wind: move that card to an open zone an opponent controls.",,whiteWind.png,"{background:rgba(255, 255, 255, 1)}",178/224,,structurebanner.png,passiveIcon.png,{display:none},,"Tunnel of White Wind - LVL 2/FORCE 2 - Structure
+-----------------------------------------
+END: Add 1CHARGE to Tunnel of White Wind.
+When a card enters under an opponent's control, you may remove 1CHARGE from Tunnel of White Wind: move that card to an open zone an opponent controls."
+Void Pointer,2,2,,Celestial,ALERT,"ENTER: Void the top 3 cards of your deck.}
+PERISH: Add a card voided by Void Pointer to your hand.}",SKILL: Deal 1 damage to a card.,voidPointer.png,"{background:conic-gradient(rgba(171, 12, 169, 1) 0%, rgba(173, 74, 74, 1) 21%, rgba(221, 175, 121, 1) 85%, rgba(171, 12, 168, 1) 100%)}",179/224,,celestialbanner.png,,,,"Void Pointer - LVL 2/FORCE 2 - Celestial
+-----------------------------------------
+ALERT
+ENTER: Void the top 3 cards of your deck.
+PERISH: Add a card voided by Void Pointer to your hand.
+SKILL: Deal 1 damage to a card."
+Sea Sick,2,0,n,,,,"SPELL: Destroy a front-row card, then create a used Fish 1NULL token in the same zone.",seaSick.png,,180/224,]sskill,,noforceicon.png,{display:none},{display:none},"Sea Sick - LVL 2/FORCE 0
+-----------------------------------------
+SPELL: Destroy a front-row card, then create a used Fish 1NULL token in the same zone."
+Creation From Nothing,2,2,n,Celestial/Magic,,"Once per turn, when a card is voided, attach it to Creation From Nothing.",SKILL: Set a card attached to Creation From Nothing.,creationFromNothing.png,"{background:linear-gradient(125deg, rgba(33, 37, 157, 1) 0%, rgba(237, 105, 31, 1) 100%)}",181/224,,celestialbanner.png,passiveIcon.png,{display:none},,"Creation From Nothing - LVL 2/FORCE 2 - Celestial/Magic
+-----------------------------------------
+Once per turn, when a card is voided, attach it to Creation From Nothing.
+SKILL: Set a card attached to Creation From Nothing."
+Boil,2,0,n,object,,,SPELL: Deal 2 damage to a card and 1 non-lethal damage to adjacent cards its owner controls.,boil.png,,182/224,]sskill,objectbanner.png,noforceicon.png,{display:none},{display:none},"Boil - LVL 2/FORCE 0 - object
+-----------------------------------------
+SPELL: Deal 2 damage to a card and 1 non-lethal damage to adjacent cards its owner controls."
+Last Mass,2,1,,Ghost/Magic,,"When you discard one or more cards, Last Mass gains +1FORCE",SKILL: Discard 1: draw 2.,lastMass.png,"{background:linear-gradient(180deg, rgba(48, 54, 68, 1) 0%, rgba(183, 185, 211, 1) 100%)}",183/224,,ghostbanner.png,,,,"Last Mass - LVL 2/FORCE 1 - Ghost/Magic
+-----------------------------------------
+When you discard one or more cards, Last Mass gains +1FORCE
+SKILL: Discard 1: draw 2."
+Last Chance,2,0,n,,,"ENTER: Choose a card you control.}
+When it perishes, you may sacrifice Last Chance: set the chosen card used.",,lastChance.png,"{background:conic-gradient(rgba(102, 96, 199, 1) 0%, rgba(216, 92, 201, 1) 26%, rgba(255, 255, 255, 1) 53%, rgba(34, 28, 165, 1) 73%, rgba(102, 96, 199, 1) 100%)}",184/224,,,noforceicon.png,{display:none},{display:none},"Last Chance - LVL 2/FORCE 0
+-----------------------------------------
+ENTER: Choose a card you control.
+When it perishes, you may sacrifice Last Chance: set the chosen card used."
+Stingling,2,3,,bug,RETREAT,,ASSIST: Sacrifice any number of Bugs: deal that much damage to a card.,impaler.png,"{background:rgba(201, 181, 83, 1)}",185/224,]yskill,bugbanner.png,,,,"Stingling - LVL 2/FORCE 3 - bug
+-----------------------------------------
+RETREAT
+ASSIST: Sacrifice any number of Bugs: deal that much damage to a card."
+Pheromone Den,2,2,n,Structure,,Cards with 1FORCE deal 1 additional combat damage.,,pheromoneCave.png,"{background:rgba(180, 141, 183, 1)}",186/224,,structurebanner.png,passiveIcon.png,{display:none},,"Pheromone Den - LVL 2/FORCE 2 - Structure
+-----------------------------------------
+Cards with 1FORCE deal 1 additional combat damage."
+Red Wizard,2,2,,monster/wizard,IMMORTAL,PERISH: Return one of Red Wizard's attachments you don't own to its owner's hand.},SKILL: Attach a back-row card in Red Wizard's column to Red Wizard.,redWizard.png,,187/224,,monsterbanner.png,,,,"Red Wizard - LVL 2/FORCE 2 - monster/wizard
+-----------------------------------------
+IMMORTAL
+PERISH: Return one of Red Wizard's attachments you don't own to its owner's hand.
+SKILL: Attach a back-row card in Red Wizard's column to Red Wizard."
+Death Pact,2,1,n,,,"Once per turn, when you sacrifice one or more cards, deal that much damage to anything.",SKILL: All players sacrifice 1.,deathPact.png,"{background:rgba(140, 24, 33, 1)}",188/224,,,passiveIcon.png,{display:none},,"Death Pact - LVL 2/FORCE 1
+-----------------------------------------
+Once per turn, when you sacrifice one or more cards, deal that much damage to anything.
+SKILL: All players sacrifice 1."
+Prophecy of Plague,2,0,n,plague,,"PERISH: All cards take SICK damage.}
+Front-row cards have SICK.",,prophecyOfPlague.png,,189/224,,plaguebanner.png,noforceicon.png,{display:none},{display:none},"Prophecy of Plague - LVL 2/FORCE 0 - plague
+-----------------------------------------
+PERISH: All cards take SICK damage.
+Front-row cards have SICK."
+Drill Master,2,2,,Magic/Golem,,"VICTOR: If Drill Master destroyed a card, you may destroy a LVL 1 or lower back-row card.}",SPELL: MILL 2.,drillMaster.png,,190/224,]sskill,magicbanner.png,,,,"Drill Master - LVL 2/FORCE 2 - Magic/Golem
+-----------------------------------------
+VICTOR: If Drill Master destroyed a card, you may destroy a LVL 1 or lower back-row card.
+SPELL: MILL 2."
+Border of Life,2,3,n,celestial/structure,,Other used cards you control cannot be destroyed outside of combat.,,borderOfLife.png,"{background:rgba(249, 242, 249, 1)}",191/224,,celestialbanner.png,passiveIcon.png,{display:none},,"Border of Life - LVL 2/FORCE 3 - celestial/structure
+-----------------------------------------
+Other used cards you control cannot be destroyed outside of combat."
+Rat Mother,2,3,,Rat/God,,VICTOR: Fill your opponents' open zones with Rat 1FORCE tokens.},SPELL: Sacrifice all Rat tokens: deal that much damage to anything.,ratMother.png,"{background:linear-gradient(180deg, rgba(121, 242, 69, 1) 0%, rgba(225, 116, 135, 1) 100%) no-repeat 50% 50% / 100% 100%}",192/224,]sskill,ratbanner.png,,,,"Rat Mother - LVL 2/FORCE 3 - Rat/God
+-----------------------------------------
+VICTOR: Fill your opponents' open zones with Rat 1FORCE tokens.
+SPELL: Sacrifice all Rat tokens: deal that much damage to anything."
+False Queen's Carcass,2,3,n,Ghost/Bug,,,SKILL: Sacrifice 2 other cards: up to 2 other cards gain FRAGILE.,BeeCarcass.png,"{background:linear-gradient(0deg, rgba(165, 156, 123, 1) 0%, rgba(127, 0, 0, 1) 100%) no-repeat 50% 50% / 100% 100%}",193/224,,ghostbanner.png,passiveIcon.png,{display:none},,"False Queen's Carcass - LVL 2/FORCE 3 - Ghost/Bug
+-----------------------------------------
+SKILL: Sacrifice 2 other cards: up to 2 other cards gain FRAGILE."
+Saturn Bear,2,3,,Celestial/Monster,IMMORTAL,VICTOR: You may create a Celestial 1FORCE/DOOM token.},,saturnBear.png,"{background:rgba(240, 162, 201, 1)}",194/224,,celestialbanner.png,,,,"Saturn Bear - LVL 2/FORCE 3 - Celestial/Monster
+-----------------------------------------
+IMMORTAL
+VICTOR: You may create a Celestial 1FORCE/DOOM token."
+Puel Purifico,2,3,,Dark/Golem,LEECH,"RITUAL: Discard 2.}
+VICTOR: SEEK 3 twice.}",,puelPurifico.png,"{background:conic-gradient(rgba(11, 87, 165, 1) 0%, rgba(209, 12, 27, 1) 18%, rgba(64, 90, 153, 1) 36%, rgba(81, 230, 174, 1) 57%, rgba(209, 12, 27, 1) 73%, rgba(81, 230, 174, 1) 89%, rgba(11, 87, 165, 1) 100%) no-repeat 50% 50% / 100% 100%}",195/224,,darkbanner.png,,,,"Puel Purifico - LVL 2/FORCE 3 - Dark/Golem
+-----------------------------------------
+LEECH
+RITUAL: Discard 2.
+VICTOR: SEEK 3 twice."
+Malignant Box,2,3,n,Structure,IMMORTAL,RITUAL: Sacrifice 2.},SKILL: Deal 3 non-lethal damage to your opponents' front-row cards.,malignantBox.png,"{background:linear-gradient(125deg, rgba(119, 74, 158, 1) 6%, rgba(154, 136, 122, 1) 22%, rgba(255, 255, 255, 1) 50%, rgba(132, 118, 178, 1) 78%, rgba(0, 0, 0, 1) 94%)}",196/224,,structurebanner.png,passiveIcon.png,{display:none},,"Malignant Box - LVL 2/FORCE 3 - Structure
+-----------------------------------------
+IMMORTAL
+RITUAL: Sacrifice 2.
+SKILL: Deal 3 non-lethal damage to your opponents' front-row cards."
+Cauldron of Chaos,2,3,,Ghost/God,,RITUAL: Must have at least 5 cards in your discard.},SKILL: Choose 3 cards from players' discards. An opponent you choose sets 1 of them. Set the other 2.,cauldronOfChaos.png,"{background:conic-gradient(rgba(51, 48, 80, 1) 0%, rgba(141, 94, 88, 1) 25%, rgba(108, 138, 100, 1) 50%, rgba(153, 128, 191, 1) 81%, rgba(51, 48, 80, 1) 100%)}",197/224,,ghostbanner.png,,,,"Cauldron of Chaos - LVL 2/FORCE 3 - Ghost/God
+-----------------------------------------
+RITUAL: Must have at least 5 cards in your discard.
+SKILL: Choose 3 cards from players' discards. An opponent you choose sets 1 of them. Set the other 2."
+Sun Box,2,2,n,Celestial/Structure,,"BEGIN: Deal damage equal to the size of your void to an opponent's card, or to them if they control none.}",SKILL: Discard 3 from your void: destroy a card.,sunBox.png,"{background:linear-gradient(0deg, rgba(49, 18, 73, 1) 0%, rgba(32, 76, 217, 1) 17%, rgba(112, 50, 104, 1) 34%, rgba(239, 189, 33, 1) 50%, rgba(112, 50, 104, 1) 66%, rgba(32, 76, 217, 1) 85%, rgba(49, 18, 73, 1) 100%)}",198/224,,celestialbanner.png,passiveIcon.png,{display:none},,"Sun Box - LVL 2/FORCE 2 - Celestial/Structure
+-----------------------------------------
+BEGIN: Deal damage equal to the size of your void to an opponent's card, or to them if they control none.
+SKILL: Discard 3 from your void: destroy a card."
+Spiritual Warlord,3,3,,Ghost,LEECH,"VICTOR: Set a LVL 1 or lower non-spell card from your discard used.}
+Once per turn, when a Ghost perishes,  a card you control gains +1FORCE.",,spiritualWarrior.png,"{background:linear-gradient(45deg, rgba(255, 255, 255, 1) 0%, rgba(255, 106, 0, 1) 17%, rgba(0, 255, 255, 1) 36%, rgba(255, 255, 255, 1) 53%, rgba(0, 255, 255, 1) 69%, rgba(255, 106, 0, 1) 86%, rgba(255, 255, 255, 1) 100%)}",199/224,,ghostbanner.png,,,,"Spiritual Warlord - LVL 3/FORCE 3 - Ghost
+-----------------------------------------
+LEECH
+VICTOR: Set a LVL 1 or lower non-spell card from your discard used.
+Once per turn, when a Ghost perishes,  a card you control gains +1FORCE."
+Serendipity,3,2,,Ghost/God,,"VICTOR: If Serendipity dealt damage to a player, that player MILLs that many cards..}
+Once per turn, when an opponent discards a card, Serendipity gains +2FORCE.",SKILL: All players MILL 1. You may move Serendipity to an open zone you control.,serendipity.png,"{background:linear-gradient(180deg, rgba(148, 197, 189, 1) 0%, rgba(0, 46, 46, 1) 100%) no-repeat 50% 50% / 100% 100%}",200/224,,ghostbanner.png,,,,"Serendipity - LVL 3/FORCE 2 - Ghost/God
+-----------------------------------------
+VICTOR: If Serendipity dealt damage to a player, that player MILLs that many cards..
+Once per turn, when an opponent discards a card, Serendipity gains +2FORCE.
+SKILL: All players MILL 1. You may move Serendipity to an open zone you control."
+Moon Angel,3,3,,Celestial,ALERT,"When a non-token card you control perishes, add 1CHARGE to Moon Angel.",SKILL: Remove all CHARGE from Moon Angel: deal that much damage to your opponents' front-row cards.,moonAngel.png,"{background:rgba(214, 230, 214, 1)}",201/224,,celestialbanner.png,,,,"Moon Angel - LVL 3/FORCE 3 - Celestial
+-----------------------------------------
+ALERT
+When a non-token card you control perishes, add 1CHARGE to Moon Angel.
+SKILL: Remove all CHARGE from Moon Angel: deal that much damage to your opponents' front-row cards."
+Ethereal Witch,3,2,,Celestial/Wizard,IMMORTAL,"RITUAL: Discard a spell card.}
+Once per turn, when you activate a spell, SEEK 3.",SPELL: Void 2 spell cards from your discard: destroy an opponent's card.,etherealWitch.png,"{background:conic-gradient(rgba(255, 255, 255, 1) 0%, rgba(22, 169, 143, 1) 26%, rgba(228, 66, 152, 1) 57%, rgba(10, 13, 74, 1) 83%, rgba(255, 255, 255, 1) 100%) no-repeat 50% 50% / 100% 100%}",202/224,]sskill,celestialbanner.png,,,,"Ethereal Witch - LVL 3/FORCE 2 - Celestial/Wizard
+-----------------------------------------
+IMMORTAL
+RITUAL: Discard a spell card.
+Once per turn, when you activate a spell, SEEK 3.
+SPELL: Void 2 spell cards from your discard: destroy an opponent's card."
+Monolith,3,3,n,Structure/God,,"END: Monolith gains FORCE equal to your hand size, up to +3FORCE.}",REUSE: Monolith takes 2 damage: other front-row cards you control gain +1FORCE.,moo.png,"{background:linear-gradient(125deg, rgba(0, 0, 0, 1) 0%, rgba(70, 115, 115, 1) 23%, rgba(203, 22, 15, 1) 50%, rgba(115,73,78,1) 77%, rgba(0, 0, 0, 1) 100%)}",203/224,]fskill,structurebanner.png,passiveIcon.png,{display:none},,"Monolith - LVL 3/FORCE 3 - Structure/God
+-----------------------------------------
+END: Monolith gains FORCE equal to your hand size, up to +3FORCE.
+REUSE: Monolith takes 2 damage: other front-row cards you control gain +1FORCE."
+Abyssal Maw,3,2,,Structure/God,IMMORTAL,"VICTOR: If Abyssal Maw destroyed a card, deal 1 damage to anything.}
+When a card you control perishes, add 1CHARGE to Abyssal Maw.",REUSE: Remove 2CHARGE from Abyssal Maw and sacrifice 1: Abyssal Maw gains +2FORCE.,abyssalMaw.png,"{boxShadow:0px 5px 10px rgba(93, 33, 25, 0), 5px 0px 10px rgba(93, 33, 25, 0), 5px 5px 10px rgba(93, 33, 25, 0)}
+{background:rgba(92, 32, 24, 1)}",204/224,]fskill,structurebanner.png,,,,"Abyssal Maw - LVL 3/FORCE 2 - Structure/God
+-----------------------------------------
+IMMORTAL
+VICTOR: If Abyssal Maw destroyed a card, deal 1 damage to anything.
+When a card you control perishes, add 1CHARGE to Abyssal Maw.
+REUSE: Remove 2CHARGE from Abyssal Maw and sacrifice 1: Abyssal Maw gains +2FORCE."
+Void World,3,3,n,Dark/Structure,,"RITUAL: Void a card you control.}
+ENTER: SEEK 3.}
+Other cards you control in the center column deal 1 additional combat damage and have IMMORTAL.",,voidWorld.png,"{background:radial-gradient(rgba(92, 35, 124, 1) 75%, rgba(33, 4, 145, 1) 84%, rgba(0,0,0,1) 91%, rgba(171, 168, 171, 1) 100%)}",205/224,,darkbanner.png,passiveIcon.png,{display:none},,"Void World - LVL 3/FORCE 3 - Dark/Structure
+-----------------------------------------
+RITUAL: Void a card you control.
+ENTER: SEEK 3.
+Other cards you control in the center column deal 1 additional combat damage and have IMMORTAL."
+Black Hole,3,3,,Celestial/God,,"Once per turn, when you void a card, an opponent voids a card they control.",REUSE: Void a ready card you control: Black Hole gains +1FORCE.,blackHole.png,"{background:conic-gradient(rgba(206, 33, 82, 1) 0%, rgba(189, 206, 58, 1) 13%, rgba(189, 197, 206, 1) 20%, rgba(58, 33, 173, 1) 46%, rgba(206, 33, 82, 1) 62%, rgba(33, 181, 165, 1) 72%, rgba(31, 16, 40, 1) 82%, rgba(206, 33, 82, 1) 100%)}",206/224,]fskill,celestialbanner.png,,,,"Black Hole - LVL 3/FORCE 3 - Celestial/God
+-----------------------------------------
+Once per turn, when you void a card, an opponent voids a card they control.
+REUSE: Void a ready card you control: Black Hole gains +1FORCE."
+Combat Idol,3,3,,Golem,IMMORTAL,"Once per turn, when you declare an attack, the attacker gains +1FORCE.",,offense.png,"{background:rgba(124, 0, 0, 1)}",207/224,,golembanner.png,,,,"Combat Idol - LVL 3/FORCE 3 - Golem
+-----------------------------------------
+IMMORTAL
+Once per turn, when you declare an attack, the attacker gains +1FORCE."
+It Gets Worse,3,0,n,plague,,,SPELL: Destroy up to 2 SICK cards.,itGetsWorse.png,,208/224,]sskill,plaguebanner.png,noforceicon.png,{display:none},{display:none},"It Gets Worse - LVL 3/FORCE 0 - plague
+-----------------------------------------
+SPELL: Destroy up to 2 SICK cards."
+Barrier Lord,3,4,,Golem,,"Barrier Lord cannot gain FORCE.
+When an adjacent card takes damage, Barrier Lord takes the damage instead.",,barrierLord.png,"{background:conic-gradient(rgba(95, 12, 18, 1) 0%, rgba(5, 41, 64, 1) 19%, rgba(78, 94, 7, 1) 40%, rgba(5, 41, 64, 1) 61%, rgba(68, 116, 166, 1) 78%, rgba(95, 12, 18, 1) 100%)}",209/224,,golembanner.png,,,,"Barrier Lord - LVL 3/FORCE 4 - Golem
+-----------------------------------------
+Barrier Lord cannot gain FORCE.
+When an adjacent card takes damage, Barrier Lord takes the damage instead."
+Ghost Bomb,3,0,n,ghost/object,,RITUAL: Must have at least 10 cards in your discard.},SPELL: Set up to 3 other non-spell cards from your discard used. Lose 1 life for each card set this way.,ghostBomb.png,,210/224,]sskill,ghostbanner.png,noforceicon.png,{display:none},{display:none},"Ghost Bomb - LVL 3/FORCE 0 - ghost/object
+-----------------------------------------
+RITUAL: Must have at least 10 cards in your discard.
+SPELL: Set up to 3 other non-spell cards from your discard used. Lose 1 life for each card set this way."
+Crow Devourer,3,4,,Bird/Monster,IMMORTAL,"ENTER: Sacrifice any number of Birds you control: attach those cards to Crow Devourer.}
+VICTOR: If Crow Devourer destroyed a card, attach it to Crow Devourer.}
+Crow Devourer deals additional combat damage equal to the number of cards attached to it.",,CrowDevourer.png,"{background:linear-gradient(180deg, rgba(214, 247, 247, 1) 0%, rgba(16, 140, 148, 1) 100%)}",211/224,,birdbanner.png,,,,"Crow Devourer - LVL 3/FORCE 4 - Bird/Monster
+-----------------------------------------
+IMMORTAL
+ENTER: Sacrifice any number of Birds you control: attach those cards to Crow Devourer.
+VICTOR: If Crow Devourer destroyed a card, attach it to Crow Devourer.
+Crow Devourer deals additional combat damage equal to the number of cards attached to it."
+Marlita Red to Blue,3,1,,Magic/God,,"RITUAL: Sacrifice one or more Magic cards.}
+ENTER: This card gains +2FORCE for each card sacrificed for its ritual.}",SKILL: Void a Magic card from your discard: add up to 2 Magic cards from your discard to your hand.,marlitaRedToBlue.png,"{background:linear-gradient(180deg, rgba(236, 32, 41, 1) 0%, rgba(11, 87, 165, 1) 100%)}",212/224,,magicbanner.png,,,,"Marlita Red to Blue - LVL 3/FORCE 1 - Magic/God
+-----------------------------------------
+RITUAL: Sacrifice one or more Magic cards.
+ENTER: This card gains +2FORCE for each card sacrificed for its ritual.
+SKILL: Void a Magic card from your discard: add up to 2 Magic cards from your discard to your hand."
+Horror From Above,3,1,,Dark/Monster,,"RITUAL: Sacrifice 1.}
+ENTER: A front-row card you control gains +1FORCE for each time Horror From Above has been played this turn.}",SPELL: Destroy an opponent's card.,horrorFromAbove.png,"{background:conic-gradient(rgba(145,107,176,1) 0%, rgba(171, 172, 177, 1) 27%, rgba(44, 41, 48, 1) 58%, rgba(107, 142, 161, 1) 84%, rgba(145, 107, 176, 1) 100%)}",213/224,]sskill,darkbanner.png,,,,"Horror From Above - LVL 3/FORCE 1 - Dark/Monster
+-----------------------------------------
+RITUAL: Sacrifice 1.
+ENTER: A front-row card you control gains +1FORCE for each time Horror From Above has been played this turn.
+SPELL: Destroy an opponent's card."
+Wetaphemesis,3,3,,Bug/God,BLEED,"END: Sacrifice a Bug.}
+When one or more Bugs exit your discard, Wetaphemesis gains +1FORCE.",SKILL: Set 2 LVL 1 or lower non-spell cards from your discard used.,Wetaphemasis.png,"{background:linear-gradient(158deg, rgba(170, 170, 170, 1) 8%, rgba(236, 32, 41, 1) 22%, rgba(170, 170, 170, 1) 32%, rgba(85,85,85,1) 42%, rgba(0, 0, 0, 1) 66%, rgba(236, 32, 41, 1) 80%, rgba(170, 170, 170, 1) 91%)}",214/224,,bugbanner.png,,,,"Wetaphemesis - LVL 3/FORCE 3 - Bug/God
+-----------------------------------------
+BLEED
+END: Sacrifice a Bug.
+When one or more Bugs exit your discard, Wetaphemesis gains +1FORCE.
+SKILL: Set 2 LVL 1 or lower non-spell cards from your discard used."
+Ethereal Archmage,3,3,,Celestial/Wizard,,"ENTER: Discard your hand.}
+END: Set a card voided by Ethereal Archmage.}",SKILL: Void up to 2 spell cards from any player's discard: deal that much damage to a player or twice that much to a card.,etherealArchmage2.png,"{background:conic-gradient(rgba(255, 255, 255, 1) 0%, rgba(22, 169, 143, 1) 26%, rgba(228, 66, 152, 1) 57%, rgba(10, 13, 74, 1) 83%, rgba(255, 255, 255, 1) 100%) no-repeat 50% 50% / 100% 100%}",215/224,,celestialbanner.png,,,,"Ethereal Archmage - LVL 3/FORCE 3 - Celestial/Wizard
+-----------------------------------------
+ENTER: Discard your hand.
+END: Set a card voided by Ethereal Archmage.
+SKILL: Void up to 2 spell cards from any player's discard: deal that much damage to a player or twice that much to a card."
+Lord of Hands,3,3,,ghost/golem,BLEED,RITUAL: Must have at least 5 cards in your discard.},"SKILL: Set a card from your discard used. If you set a Ghost, you may destroy a back-row card. If you set a Golem, destroy a front-row card.",shatteredLord.png,,216/224,,ghostbanner.png,,,,"Lord of Hands - LVL 3/FORCE 3 - ghost/golem
+-----------------------------------------
+BLEED
+RITUAL: Must have at least 5 cards in your discard.
+SKILL: Set a card from your discard used. If you set a Ghost, you may destroy a back-row card. If you set a Golem, destroy a front-row card."
+Toxician,3,4,,Plague/God,ALERT,"RITUAL: A SICK card must be in play.}
+Toxician cannot take SICK damage.",SKILL: Destroy a SICK card.,toxician2.png,"{background:linear-gradient(180deg, rgba(255, 48, 162, 1) 0%, rgba(53, 184, 172, 1) 22%, rgba(51, 171, 71, 1) 44%, rgba(245, 162, 35, 1) 68%, rgba(103, 19, 66, 1) 88%, rgba(51, 171, 71, 1) 100%)}",217/224,,plaguebanner.png,,,,"Toxician - LVL 3/FORCE 4 - Plague/God
+-----------------------------------------
+ALERT
+RITUAL: A SICK card must be in play.
+Toxician cannot take SICK damage.
+SKILL: Destroy a SICK card."
+Ouroboros,3,4,,Celestial/Monster,,"PERISH: You may void 2 cards from your hand: set Ouroboros with DOOM.}
+When another non-token card you control perishes, you may void cards from your hand equal to its LVL + 1: set it.",,ouroboros.png,"{background:conic-gradient(rgba(195, 210, 164, 1) 0%, rgba(22, 169, 143, 1) 20%, rgba(236, 32, 41, 1) 41%, rgba(133, 204, 234, 1) 63%, rgba(220, 161, 162, 1) 82%, rgba(195, 210, 164, 1) 100%) no-repeat 50% 50% / 100% 100%}",218/224,,celestialbanner.png,,,,"Ouroboros - LVL 3/FORCE 4 - Celestial/Monster
+-----------------------------------------
+PERISH: You may void 2 cards from your hand: set Ouroboros with DOOM.
+When another non-token card you control perishes, you may void cards from your hand equal to its LVL + 1: set it."
+Void Saviour,3,3,,Dark/God,IMMORTAL,"RITUAL: Void 2 cards you control.}
+ENTER: Deal 1 damage to all opponents.}","SKILL: SEEK 3, void the rest.",voidSaviour.png,"{background:radial-gradient(rgba(92, 35, 124, 1) 75%, rgba(33, 4, 145, 1) 84%, rgba(0,0,0,1) 91%, rgba(171, 168, 171, 1) 100%)}",219/224,,darkbanner.png,,,,"Void Saviour - LVL 3/FORCE 3 - Dark/God
+-----------------------------------------
+IMMORTAL
+RITUAL: Void 2 cards you control.
+ENTER: Deal 1 damage to all opponents.
+SKILL: SEEK 3, void the rest."
+The Moon,3,5,,God,,RITUAL: Sacrifice 1.},"SKILL: This turn, other cards you control have IMMORTAL.",theMoon.png,"{background:linear-gradient(45deg, rgba(0, 24, 90, 1) 0%, rgba(122, 49, 90, 1) 12%, rgba(33, 82, 74, 1) 23%, rgba(165, 165, 156, 1) 35%, rgba(165, 165, 156, 1) 66%, rgba(33, 82, 74, 1) 78%, rgba(122, 49, 90, 1) 89%, rgba(0, 24, 90, 1) 100%)}",220/224,,godbanner.png,,,,"The Moon - LVL 3/FORCE 5 - God
+-----------------------------------------
+RITUAL: Sacrifice 1.
+SKILL: This turn, other cards you control have IMMORTAL."
+Landterra,3,10,n,god,,"RITUAL: Cannot be played in the front-row.}
+BEGIN: If Landterra has 3 or more Gold Leaf counters, it stops being passive and other cards you control have IMMORTAL.}
+Once per turn, when a card exits your discard, add 1 Gold Leaf counter to Landterra. Another card you control gains +1FORCE.",,goldenLand.png,"{background:conic-gradient(rgba(87, 161, 9, 1) 0%, rgba(214, 235, 53, 1) 15%, rgba(50, 166, 217, 1) 33%, rgba(251, 253, 218, 1) 38%, rgba(225, 240, 102, 1) 61%, rgba(50, 166, 217, 1) 79%, rgba(251,253,218,1) 93%, rgba(87, 161, 9, 1) 100%) no-repeat 50% 50% / 100% 100%}",221/224,,godbanner.png,passiveIcon.png,{display:none},,"Landterra - LVL 3/FORCE 10 - god
+-----------------------------------------
+RITUAL: Cannot be played in the front-row.
+BEGIN: If Landterra has 3 or more Gold Leaf counters, it stops being passive and other cards you control have IMMORTAL.
+Once per turn, when a card exits your discard, add 1 Gold Leaf counter to Landterra. Another card you control gains +1FORCE."
+Mineral God,3,3,,Golem/God,,RITUAL: Sacrifice 1.},SKILL: Sacrifice all other back-row cards you control: front-row cards you control gain that much FORCE this turn. HEAL that much.,mineralGod.png,"{background:conic-gradient(rgba(255,255,255,1) 0%, rgba(160, 217, 152, 1) 25%, rgba(0, 134, 255, 1) 50%, rgba(181, 255, 255, 1) 73%, rgba(161, 64, 178, 1) 93%, rgba(255, 255, 255, 1) 100%)}",222/224,,golembanner.png,,,,"Mineral God - LVL 3/FORCE 3 - Golem/God
+-----------------------------------------
+RITUAL: Sacrifice 1.
+SKILL: Sacrifice all other back-row cards you control: front-row cards you control gain that much FORCE this turn. HEAL that much."
+Godless Vessel,3,6,,Monster/God,DELAYED,"RITUAL: Sacrifice 2.}
+BEGIN: Sacrifice 1.}
+VICTOR: If Godless Vessel dealt damage to an opponent, they lose the game.}",,godlessVessel.png,"{background:radial-gradient(rgba(236, 32, 41, 1) 57%, rgba(110, 121, 170, 1) 80%, rgba(40, 11, 27, 1) 96%) no-repeat 50% 50% / 100% 100%}",223/224,,monsterbanner.png,,,,"Godless Vessel - LVL 3/FORCE 6 - Monster/God
+-----------------------------------------
+DELAYED
+RITUAL: Sacrifice 2.
+BEGIN: Sacrifice 1.
+VICTOR: If Godless Vessel dealt damage to an opponent, they lose the game."
+Mechanical Messiah,3,4,,object/god,,"RITUAL: Sacrifice 3.}
+ENTER: You may set a LVL 1 card.}
+BEGIN: Another card you control gains +1FORCE.}
+END: You may deal 2 non-lethal damage to a card.}
+VICTOR: You may void a card you control: draw 2.}
+PERISH: You may sacrifice 1: HEAL 2.}",,lastWish.png,"{background:linear-gradient(180deg, rgba(206, 214, 214, 1) 0%, rgba(34, 42, 42, 1) 100%) no-repeat 50% 50% / 100% 100%}",224/224,,objectbanner.png,,,,"Mechanical Messiah - LVL 3/FORCE 4 - object/god
+-----------------------------------------
+RITUAL: Sacrifice 3.
+ENTER: You may set a LVL 1 card.
+BEGIN: Another card you control gains +1FORCE.
+END: You may deal 2 non-lethal damage to a card.
+VICTOR: You may void a card you control: draw 2.
+PERISH: You may sacrifice 1: HEAL 2."

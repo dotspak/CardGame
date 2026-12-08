@@ -8,11 +8,6 @@ Level X cards:
 - When a LVL X card is set, its LVL becomes whatever your minimum LVL cap is (acts normal once on the board).
 - These cards include X somewhere in their text. X is always equal to LVL X card's LVL.
 
-Yellow Skills:
-
-- Yellow Skills can only be activated when a card is inactive.
-- Similar to Green Skills, these can be activated any number of times.
-
 ## Triggers
 
 Attack Trigger:
@@ -49,17 +44,14 @@ Cycling Equivalent:
 
 - You may discard this card from your hand to draw a card.
 
-## Skills
-
-Friend Call:
-
-- Reveal the top 5 cards of your deck, add a card with the same type as this card to your hand from among them.
-
-Death Link:
-
-- Set a card from your discard with Death Link.
-
 ## Archetypes
 
 - Fish
 - Frog
+
+## Generic Mechanical Ideas
+
+- Doing things to a card behind/in front of an affected card
+- Assists triggering things based on the cards used to play a card
+  - If a LVL 3 was played, ready one of the cards used
+- Bottom of the deck shenanagins

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Pecto Pounder | v1.3</title>
+    <link rel="icon" type="image/webp" href="assets/icons/soloIcon.png">
+
+    <!--Stylesheets-->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/board.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/hand.css">
+    <link rel="stylesheet" href="css/inspector.css">
+    <link rel="stylesheet" href="css/dialogs.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>PECTO</h1>
+        <div class="tag">SANDBOX / LOCAL PLAY · V1.3</div>
+      </div>
+      <div class="grow"></div>
+      <button id="artBtn">Artwork</button>
+      <button id="csvBtn">Reload DB</button>
+      <button id="shortcutsBtn">Shortcuts (?)</button>
+      <button id="settingsBtn">Settings</button>
+      <button id="undoBtn">↶ Undo</button>
+      <button id="redoBtn">↷ Redo</button>
+      <button id="saveBtn">Save match</button>
+      <button id="loadBtn">Load match</button>
+      <button id="resetBtn">New match</button>
+      <input type="file" id="artInput" webkitdirectory multiple hidden>
+
+<input type="file" id="matchInput" accept=".json" hidden>
+    </header>
+    <div class="layout">
+      <main class="table" id="table">
+        <div id="topHand"></div>
+        <div id="topPlayer"></div>
+        <div id="middle" class="mid"></div>
+        <div id="bottomPlayer"></div>
+        <div id="bottomHand"></div>
+        <svg class="arrowlayer" id="arrows" xmlns="http://www.w3.org/2000/svg"></svg>
+      </main>
+      <aside class="side">
+        <div class="notice" id="notice" role="status"></div>
+        <h2>CARD INSPECTOR</h2>
+        <div id="inspect" class="inspector"></div>
+        <div class="section">
+          <h2>GAME LOG</h2>
+          <div class="log" id="log"></div>
+        </div>
+        <div class="section hint">Drag cards between zones or select a card and click an empty zone. Right-click or double-click a board card to Ready/Use. Press ? for all keyboard shortcuts. Both players are fully controllable.</div>
+      </aside>
+    </div>
+    <dialog class="modal" id="modal"></dialog>
+    
+    <!-- Game logic and controls -->
+    <!-- Load shared scripts in dependency order. -->
+    <script src="js/config.js"></script>
+    <script src="js/utils/dom.js"></script>
+    <script src="js/core/database.js"></script>
+    <script src="js/core/state.js"></script>
+    <script src="js/core/history.js"></script>
+    <script src="js/core/actions.js"></script>
+    <script src="js/core/game.js"></script>
+    <script src="js/ui/indicators.js"></script>
+    <script src="js/input/drag.js"></script>
+    <script src="js/input/mouse.js"></script>
+    <script src="js/ui/card.js"></script>
+    <script src="js/ui/board.js"></script>
+    <script src="js/ui/hand.js"></script>
+    <script src="js/ui/inspector.js"></script>
+    <script src="js/ui/render.js"></script>
+    <script src="js/utils/decklist.js"></script>
+    <script src="js/ui/dialogs.js"></script>
+    <script src="js/utils/storage.js"></script>
+    <script src="js/input/keyboard.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

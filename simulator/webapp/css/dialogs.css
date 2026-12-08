@@ -1,0 +1,94 @@
+/* Pecto Simulator v1.3 — dialogs styles */
+
+.modal {
+  border: 1px solid #536179;
+  background: #1b2230;
+  color: #eaf0fa;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: min(850px,95vw);
+  max-height: 85vh;
+  width: 720px;
+  overflow: auto;
+}
+
+.modal::backdrop {
+  background: #06090dcc;
+}
+
+.modal h2 {
+  margin: 0 0 12px;
+}
+
+.modal textarea {
+  width: 100%;
+  min-height: 160px;
+  background: #111722;
+  color: #e9edf6;
+  border: 1px solid #465268;
+  border-radius: 6px;
+  padding: 10px;
+  font: 13px monospace;
+}
+
+.modal .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(130px,1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.modal .entry {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  background: #252d3b;
+  padding: 8px;
+  border-radius: 7px;
+}
+
+.modal .entry select {
+  width: 100%;
+}
+
+.modal .card {
+  height: 130px;
+  width: 100px;
+}
+
+.modal .bar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.settings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.settings label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.settings input[type=number] {
+  width: 58px;
+}
+
+.modal .card {
+  width: 108px;
+  height: 151px;
+}
+
+.shortcut-grid {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 7px 18px;
+  align-items: center;
+}

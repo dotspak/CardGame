@@ -1,0 +1,3802 @@
+{
+  "schema_version": 1,
+  "cards": {
+	"set1:001": {
+	  "set": "set1",
+	  "number": 1,
+	  "scenepath": "",
+	  "name": "Abstract Mirror",
+	  "lvl": 0,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "ENTER: Abstract Mirror becomes up to 2 types of your choice.",
+	  "activation": "",
+	  "art": "abstractMirror.png"
+	},
+	"set1:002": {
+	  "set": "set1",
+	  "number": 2,
+	  "scenepath": "",
+	  "name": "Tonne",
+	  "lvl": 0,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Destroy an opponent's LVL 0 card. Move Tonne to that zone.",
+	  "art": "tonne.png"
+	},
+	"set1:003": {
+	  "set": "set1",
+	  "number": 3,
+	  "scenepath": "",
+	  "name": "Temporary Relief",
+	  "lvl": 0,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+		"plague",
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "ENTER: A card you control gains SICK.\nPERISH: If Temporary Relief perished on an opponent's turn, draw 1.\nSICK damage is non-lethal to other cards you control.",
+	  "activation": "",
+	  "art": "temporaryRelief.png"
+	},
+	"set1:004": {
+	  "set": "set1",
+	  "number": 4,
+	  "scenepath": "",
+	  "name": "Pebble",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+		"object",
+        "god"
+	  ],
+	  "keywords": [],
+	  "text": "When Pebble enters your discard, set another LVL 0 card from your discard used in the back row.",
+	  "activation": "",
+	  "art": "pebble.png"
+	},
+	"set1:005": {
+	  "set": "set1",
+	  "number": 5,
+	  "scenepath": "",
+	  "name": "Shiny Orb",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+		"celestial",
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "ASSIST: SEEK 3. Discard 1.",
+	  "art": "shinyOrb.png"
+	},
+	"set1:006": {
+	  "set": "set1",
+	  "number": 6,
+	  "scenepath": "",
+	  "name": "Ring Generator",
+	  "lvl": 0,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+		"celestial",
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "Once per turn, when you void a card, another card you control gains +1FORCE.",
+	  "activation": "",
+	  "art": "ringGenerator.png"
+	},
+	"set1:007": {
+	  "set": "set1",
+	  "number": 7,
+	  "scenepath": "",
+	  "name": "Smoke Beetle",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"dark",
+        "bug"
+	  ],
+	  "keywords": [],
+	  "text": "If Smoke Beetle is discarded, you may put up to 2 cards from your discard on top of your deck.",
+	  "activation": "ASSIST: MILL X, where X is the number of Bugs you control.",
+	  "art": "smokeBeetle.png"
+	},
+	"set1:008": {
+	  "set": "set1",
+	  "number": 8,
+	  "scenepath": "",
+	  "name": "Bottom Dweller",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "ghost"
+	  ],
+	  "keywords": [
+        "LEECH"
+	  ],
+	  "text": "ENTER: Discard up to 2. If you discarded 2 this way, SEEK 2.",
+	  "activation": "",
+	  "art": "bottomDweller.png"
+	},
+	"set1:009": {
+	  "set": "set1",
+	  "number": 9,
+	  "scenepath": "",
+	  "name": "Corrupted Piece",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "object"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "MOVE: A card you control gains +1FORCE.",
+	  "activation": "ASSIST: Move an opponent's card to an open zone they control.",
+	  "art": "corruptedPiece.png"
+	},
+	"set1:010": {
+	  "set": "set1",
+	  "number": 10,
+	  "scenepath": "",
+	  "name": "Ghost Spellcaster",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "wizard"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "ASSIST: Reveal 3 random cards from your discard. You may add 1 with an activatable ability to your hand.",
+	  "art": "ghostSpellcaster.png"
+	},
+	"set1:011": {
+	  "set": "set1",
+	  "number": 11,
+	  "scenepath": "",
+	  "name": "Building Boulder",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "golem"
+	  ],
+	  "keywords": [],
+	  "text": "END: HEAL 1.\nOnce per turn, when you HEAL, another card you control gains +1FORCE.",
+	  "activation": "",
+	  "art": "buildingBoudler.png"
+	},
+	"set1:012": {
+	  "set": "set1",
+	  "number": 12,
+	  "scenepath": "",
+	  "name": "Mimic",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "monster"
+	  ],
+	  "keywords": [],
+	  "text": "END: Move a card you control to an open zone an opponent controls.\nPERISH: All opponents draw 2.",
+	  "activation": "",
+	  "art": "mimic.png"
+	},
+	"set1:013": {
+	  "set": "set1",
+	  "number": 13,
+	  "scenepath": "",
+	  "name": "Marlita Red",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "magic"
+	  ],
+	  "keywords": [],
+	  "text": "BEGIN: Discard 1: adjacent cards you control gain +1FORCE this turn.",
+	  "activation": "",
+	  "art": "marlitaRed.png"
+	},
+	"set1:014": {
+	  "set": "set1",
+	  "number": 14,
+	  "scenepath": "",
+	  "name": "Cockroach",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "bug"
+	  ],
+	  "keywords": [
+        "LEECH"
+	  ],
+	  "text": "If Cockroach is discarded, HEAL 1.",
+	  "activation": "ASSIST: MILL X, where X is the number of Bugs you control.",
+	  "art": "cockroach.png"
+	},
+	"set1:015": {
+	  "set": "set1",
+	  "number": 15,
+	  "scenepath": "",
+	  "name": "Lonely Drone",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "bug"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: This turn, another Bug you control gains FORCE equal to Lonely Drone's.",
+	  "art": "lonelyDrone.png"
+	},
+	"set1:016": {
+	  "set": "set1",
+	  "number": 16,
+	  "scenepath": "",
+	  "name": "Marlita Teal",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "magic"
+	  ],
+	  "keywords": [],
+	  "text": "ENTER: MILL 3.\nWhen an opponent's card perishes during their turn, a card you control gains +1FORCE.",
+	  "activation": "",
+	  "art": "marlitaTeal.png"
+	},
+	"set1:017": {
+	  "set": "set1",
+	  "number": 17,
+	  "scenepath": "",
+	  "name": "Smug Orb",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "BEGIN: Void up to 2 from your hand: draw that many.",
+	  "activation": "",
+	  "art": "crackedEgg.png"
+	},
+	"set1:018": {
+	  "set": "set1",
+	  "number": 18,
+	  "scenepath": "",
+	  "name": "Spell Grinder",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "wizard"
+	  ],
+	  "keywords": [
+        "ALERT"
+	  ],
+	  "text": "",
+	  "activation": "SKILL: Destroy a spell card with 0FORCE.",
+	  "art": "spellGrinder.png"
+	},
+	"set1:019": {
+	  "set": "set1",
+	  "number": 19,
+	  "scenepath": "",
+	  "name": "Shelled Fiend",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"dark",
+        "bug"
+	  ],
+	  "keywords": [],
+	  "text": "If Shelled Fiend is discarded, a card you control gains IMMORTAL.",
+	  "activation": "ASSIST: MILL X, where X is the number of Bugs you control.",
+	  "art": "shelledFiend.png"
+	},
+	"set1:020": {
+	  "set": "set1",
+	  "number": 20,
+	  "scenepath": "",
+	  "name": "Flower Wrangler",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "bug"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "ENTER: You may move an opponent's back-row card to their front row. It cannot move until it perishes.",
+	  "activation": "ASSIST: MILL X, where X is the number of Bugs you control.",
+	  "art": "flowerWrangler.png"
+	},
+	"set1:021": {
+	  "set": "set1",
+	  "number": 21,
+	  "scenepath": "",
+	  "name": "Force Mimic",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [
+        "LEECH"
+	  ],
+	  "text": "Once per turn, when Force Mimic gains FORCE, another card you control gains +1FORCE.",
+	  "activation": "",
+	  "art": "falsePower.png"
+	},
+	"set1:022": {
+	  "set": "set1",
+	  "number": 22,
+	  "scenepath": "",
+	  "name": "Mortality Agent",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "ghost"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Both players draw 1. Draw 1 more if you control another Ghost.",
+	  "art": "mortalityAgent.png"
+	},
+	"set1:023": {
+	  "set": "set1",
+	  "number": 23,
+	  "scenepath": "",
+	  "name": "Green Orb",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+		"plague",
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "ENTER: Another card gains SICK.",
+	  "activation": "ASSIST: Cure a card: draw 1.",
+	  "art": "greenOrb.png"
+	},
+	"set1:024": {
+	  "set": "set1",
+	  "number": 24,
+	  "scenepath": "",
+	  "name": "Infection:Misdirection",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+        "plague"
+	  ],
+	  "keywords": [],
+	  "text": "ENTER: A card gains SICK.\nIf another card you control would take SICK damage, you may have a different card take it instead.",
+	  "activation": "",
+	  "art": "infectionMisdirection.png"
+	},
+	"set1:025": {
+	  "set": "set1",
+	  "number": 25,
+	  "scenepath": "",
+	  "name": "Sacrificial Knife",
+	  "lvl": 0,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "END: Lose 2 life.",
+	  "activation": "SKILL: Sacrifice another card: SEEK 3. You may move Sacrificial Knife to an open zone an opponent controls.",
+	  "art": "sacrficialKnife.png"
+	},
+	"set1:026": {
+	  "set": "set1",
+	  "number": 26,
+	  "scenepath": "",
+	  "name": "Magic Magnet",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "golem"
+	  ],
+	  "keywords": [
+        "DELAYED"
+	  ],
+	  "text": "PERISH: You may add a card with FORCE up to the FORCE Magic Magnet had from your discard to your hand.",
+	  "activation": "SKILL: Set a LVL 2 or lower non-spell Golem used.",
+	  "art": "magicMagnet.png"
+	},
+	"set1:027": {
+	  "set": "set1",
+	  "number": 27,
+	  "scenepath": "",
+	  "name": "Soul Lantern",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "object"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "BEGIN: You may add a card attached to Soul Lantern to your hand.\nWhen an opponent's card perishes, attach the top card of your deck to Soul Lantern.",
+	  "activation": "",
+	  "art": "soulLantern.png"
+	},
+	"set1:028": {
+	  "set": "set1",
+	  "number": 28,
+	  "scenepath": "",
+	  "name": "Marlita Blue",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+        "magic"
+	  ],
+	  "keywords": [],
+	  "text": "ENTER: MILL 3.\nWhen another front-row card you control perishes during your turn, sacrifice Marlita Blue: set that card.",
+	  "activation": "",
+	  "art": "marlitaBlue.png"
+	},
+	"set1:029": {
+	  "set": "set1",
+	  "number": 29,
+	  "scenepath": "",
+	  "name": "Formal Wizard",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"object",
+        "wizard"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "ASSIST: Return a card whose spell you activated this turn to your hand.",
+	  "art": "formalWizard.png"
+	},
+	"set1:030": {
+	  "set": "set1",
+	  "number": 30,
+	  "scenepath": "",
+	  "name": "Life Pool",
+	  "lvl": 0,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "Once per turn, when you HEAL, draw 1.",
+	  "activation": "",
+	  "art": "lifePool.png"
+	},
+	"set1:031": {
+	  "set": "set1",
+	  "number": 31,
+	  "scenepath": "",
+	  "name": "Home of Marlita",
+	  "lvl": 0,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+		"magic",
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "Cards you control are Magic in addition to their other types.",
+	  "activation": "SKILL: Put up to 2 cards from your discard on top of your deck.",
+	  "art": "homeOfMarlita.png"
+	},
+	"set1:032": {
+	  "set": "set1",
+	  "number": 32,
+	  "scenepath": "",
+	  "name": "Hive Kicker",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "bug"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "BEGIN: You may sacrifice a Bug: set a Bug.",
+	  "activation": "",
+	  "art": "kickTheHive.png"
+	},
+	"set1:033": {
+	  "set": "set1",
+	  "number": 33,
+	  "scenepath": "",
+	  "name": "Tranquility",
+	  "lvl": 0,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "END: You may return a card you control to your hand.",
+	  "activation": "",
+	  "art": "tranquility.png"
+	},
+	"set1:034": {
+	  "set": "set1",
+	  "number": 34,
+	  "scenepath": "",
+	  "name": "Pixie",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "magic"
+	  ],
+	  "keywords": [],
+	  "text": "ENTER: If you control another Magic card, SEEK 3.",
+	  "activation": "SKILL: Set a LVL 2 or lower non-spell Magic card used.",
+	  "art": "pixie.png"
+	},
+	"set1:035": {
+	  "set": "set1",
+	  "number": 35,
+	  "scenepath": "",
+	  "name": "Artistic Golem",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+        "golem"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Create an Object 1NULL token.",
+	  "art": "artistiGolem.png"
+	},
+	"set1:036": {
+	  "set": "set1",
+	  "number": 36,
+	  "scenepath": "",
+	  "name": "Polygeist",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"celestial",
+        "ghost"
+	  ],
+	  "keywords": [
+        "DOOM"
+	  ],
+	  "text": "Once per turn, when you activate a spell, you may create a Celestial 1FORCE/DOOM token.",
+	  "activation": "",
+	  "art": "polygeist.png"
+	},
+	"set1:037": {
+	  "set": "set1",
+	  "number": 37,
+	  "scenepath": "",
+	  "name": "Cheshire Cat",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "monster"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Choose a number from 1 to 3. MILL 3. Add a card milled this way with that FORCE or LVL to your hand.",
+	  "art": "cheshire2.png"
+	},
+	"set1:038": {
+	  "set": "set1",
+	  "number": 38,
+	  "scenepath": "",
+	  "name": "Grave Digger",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+        "ghost"
+	  ],
+	  "keywords": [],
+	  "text": "Once per turn, when a card exits your discard, draw 1.",
+	  "activation": "",
+	  "art": "graveDigger.png"
+	},
+	"set1:039": {
+	  "set": "set1",
+	  "number": 39,
+	  "scenepath": "",
+	  "name": "Churner",
+	  "lvl": 0,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "ENTER: MILL 3. Void up to 3 of those cards that share no types with one another.\nBEGIN: Add a card voided by Churner to your hand.",
+	  "activation": "",
+	  "art": "churn.png"
+	},
+	"set1:040": {
+	  "set": "set1",
+	  "number": 40,
+	  "scenepath": "",
+	  "name": "Crow Alchemist",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"bird",
+        "wizard"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Sacrifice a non-token card: create up to 2 used Bird 1FORCE tokens.",
+	  "art": "crowAlchemist.png"
+	},
+	"set1:041": {
+	  "set": "set1",
+	  "number": 41,
+	  "scenepath": "",
+	  "name": "Bountiful Harvest",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [],
+	  "keywords": [],
+	  "text": "Once per turn, when you complete a ritual, SEEK 3.",
+	  "activation": "",
+	  "art": "harvest.png"
+	},
+	"set1:042": {
+	  "set": "set1",
+	  "number": 42,
+	  "scenepath": "",
+	  "name": "Dust Pixie",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+		"magic",
+        "bug"
+	  ],
+	  "keywords": [],
+	  "text": "PERISH: Set a random LVL 1 non-spell card from your discard.",
+	  "activation": "",
+	  "art": "dustPixie.png"
+	},
+	"set1:043": {
+	  "set": "set1",
+	  "number": 43,
+	  "scenepath": "",
+	  "name": "Elder Spell",
+	  "lvl": 0,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "When a player activates a spell, you may sacrifice Elder Spell: SEEK 3.",
+	  "activation": "",
+	  "art": "elderSpell.png"
+	},
+	"set1:044": {
+	  "set": "set1",
+	  "number": 44,
+	  "scenepath": "",
+	  "name": "Rain Demon",
+	  "lvl": 0,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+        "monster"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: All players MILL 1. For each Monster milled this way, a card gains DOOM. If you milled a Monster this way, SEEK 3.",
+	  "art": "rainDemon.png"
+	},
+	"set1:045": {
+	  "set": "set1",
+	  "number": 45,
+	  "scenepath": "",
+	  "name": "Doctor",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"plague",
+        "wizard"
+	  ],
+	  "keywords": [
+		"SICK",
+        "ALERT"
+	  ],
+	  "text": "Doctor cannot take SICK damage.",
+	  "activation": "SKILL: Cure a card: that card gains +1FORCE.",
+	  "art": "doctor.png"
+	},
+	"set1:046": {
+	  "set": "set1",
+	  "number": 46,
+	  "scenepath": "",
+	  "name": "Radiant Larva",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+        "bug"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Set a LVL 1 or lower non-spell card from your discard.",
+	  "art": "radiantLarva.png"
+	},
+	"set1:047": {
+	  "set": "set1",
+	  "number": 47,
+	  "scenepath": "",
+	  "name": "Royal Jelly",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+		"bug",
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Discard 1: you may create a Bug 1FORCE/FRAGILE token.",
+	  "art": "royalJelly.png"
+	},
+	"set1:048": {
+	  "set": "set1",
+	  "number": 48,
+	  "scenepath": "",
+	  "name": "Card Dispenser",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "ASSIST: Expend another card you control: draw 2.",
+	  "art": "cardDispenser.png"
+	},
+	"set1:049": {
+	  "set": "set1",
+	  "number": 49,
+	  "scenepath": "",
+	  "name": "Wraith's Well",
+	  "lvl": 0,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+		"ghost",
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "ASSIST: Discard 1: add another random card from your discard to your hand.",
+	  "art": "morgue.png"
+	},
+	"set1:050": {
+	  "set": "set1",
+	  "number": 50,
+	  "scenepath": "",
+	  "name": "Greater Crow",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "bird"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "ASSIST: Create a used Bird 1FORCE token.",
+	  "art": "GreaterCrow.png"
+	},
+	"set1:051": {
+	  "set": "set1",
+	  "number": 51,
+	  "scenepath": "",
+	  "name": "Deconstructor",
+	  "lvl": 0,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+        "golem"
+	  ],
+	  "keywords": [],
+	  "text": "END: Deconstructor gains +1FORCE.",
+	  "activation": "SKILL: Deconstructor takes up to 2 damage: a card gains that much FORCE.",
+	  "art": "deconstructor.png"
+	},
+	"set1:052": {
+	  "set": "set1",
+	  "number": 52,
+	  "scenepath": "",
+	  "name": "Soul Oven",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "golem"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "PERISH: Draw a card for each CHARGE Soul Oven had, up to 3.",
+	  "activation": "ASSIST: Sacrifice 1: add 1CHARGE to Soul Oven.",
+	  "art": "soulOven.png"
+	},
+	"set1:053": {
+	  "set": "set1",
+	  "number": 53,
+	  "scenepath": "",
+	  "name": "Mercury Pool",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+		"celestial",
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "END: Add CHARGE to Mercury Pool equal to your hand size.",
+	  "activation": "SKILL: Remove 2CHARGE from Mercury Pool: create up to 2 used Celestial 1FORCE/DOOM tokens.",
+	  "art": "mercuryPool.png"
+	},
+	"set1:054": {
+	  "set": "set1",
+	  "number": 54,
+	  "scenepath": "",
+	  "name": "Banish Watcher",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "celestial"
+	  ],
+	  "keywords": [],
+	  "text": "Once per turn, when you void a card, SEEK 3.",
+	  "activation": "",
+	  "art": "banishWatcher.png"
+	},
+	"set1:055": {
+	  "set": "set1",
+	  "number": 55,
+	  "scenepath": "",
+	  "name": "Vintage Vessel",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "When an opponent's card perishes during your turn and Vintage Vessel is ready, you may create a used Memory 1NULL token with that card's text. If you do, expend Vintage Vessel.",
+	  "activation": "REUSE: Sacrifice all Memory tokens you control: add that many cards from your discard to your hand.",
+	  "art": "vintageVessel.png"
+	},
+	"set1:056": {
+	  "set": "set1",
+	  "number": 56,
+	  "scenepath": "",
+	  "name": "The Flock",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "bird"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "Oncer per turn, when a Bird you control deals combat damage to a player, draw 1.",
+	  "activation": "",
+	  "art": "flock.png"
+	},
+	"set1:057": {
+	  "set": "set1",
+	  "number": 57,
+	  "scenepath": "",
+	  "name": "Door to Nowhere",
+	  "lvl": 0,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+		"structure",
+        "god"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Void a card from your hand.\nEND: Add a card voided by Door to Nowhere to your hand.\nWhen a non-token card you control perishes, you may void it.",
+	  "activation": "",
+	  "art": "doorToNowhere.png"
+	},
+	"set1:058": {
+	  "set": "set1",
+	  "number": 58,
+	  "scenepath": "",
+	  "name": "Crow's Nest",
+	  "lvl": 0,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+		"bird",
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Sacrifice 1.\nOnce per turn, when a Bird you control perishes, draw 1.",
+	  "activation": "ASSIST: Create a used Bird 1FORCE token.",
+	  "art": "crowsNest.png"
+	},
+	"set1:059": {
+	  "set": "set1",
+	  "number": 59,
+	  "scenepath": "",
+	  "name": "Corpse Beetle",
+	  "lvl": 0,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"bug",
+        "monster"
+	  ],
+	  "keywords": [
+        "BLEED"
+	  ],
+	  "text": "",
+	  "activation": "SKILL: Sacrifice 1: a card you control gains +1FORCE.",
+	  "art": "corpseBeetle2.png"
+	},
+	"set1:060": {
+	  "set": "set1",
+	  "number": 60,
+	  "scenepath": "",
+	  "name": "Hexagonal Visionary",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "bug"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: MILL 3. Set a milled LVL 1 or lower non-spell card used.",
+	  "art": "hexagonalVisionary.png"
+	},
+	"set1:061": {
+	  "set": "set1",
+	  "number": 61,
+	  "scenepath": "",
+	  "name": "Arcane Eye",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+		"celestial",
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Void the top card of your deck: set a non-spell card used with LVL up to the voided card's LVL.",
+	  "art": "arcaneEye2.png"
+	},
+	"set1:062": {
+	  "set": "set1",
+	  "number": 62,
+	  "scenepath": "",
+	  "name": "Ectoplasm",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+		"ghost",
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "Once per turn, when a card exits your discard, you may create a Ghost 1FORCE/BLEED token.",
+	  "activation": "SPELL: Sacrifice all Ghost tokens you control: deal that much damage to a card.",
+	  "art": "ectoplasm.png"
+	},
+	"set1:063": {
+	  "set": "set1",
+	  "number": 63,
+	  "scenepath": "",
+	  "name": "Blue Star",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "celestial"
+	  ],
+	  "keywords": [
+        "DOOM"
+	  ],
+	  "text": "",
+	  "activation": "SPELL: SEEK 5 for a Celestial or God.",
+	  "art": "blueStar.png"
+	},
+	"set1:064": {
+	  "set": "set1",
+	  "number": 64,
+	  "scenepath": "",
+	  "name": "Red Star",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "celestial"
+	  ],
+	  "keywords": [
+        "DOOM"
+	  ],
+	  "text": "",
+	  "activation": "SPELL: Add another Celestial or God from your discard to your hand.",
+	  "art": "redStar.png"
+	},
+	"set1:065": {
+	  "set": "set1",
+	  "number": 65,
+	  "scenepath": "",
+	  "name": "Lesser Crow",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "bird"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: SEEK 5 for a Bird or Object.",
+	  "art": "LesserCrow.png"
+	},
+	"set1:066": {
+	  "set": "set1",
+	  "number": 66,
+	  "scenepath": "",
+	  "name": "Stone Generator",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [
+		"golem",
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: SEEK 5 for a Golem or Structure.",
+	  "art": "stoneGenerator.png"
+	},
+	"set1:067": {
+	  "set": "set1",
+	  "number": 67,
+	  "scenepath": "",
+	  "name": "Grub",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "bug"
+	  ],
+	  "keywords": [],
+	  "text": "Once per turn, when Grub is discarded, you may set it.",
+	  "activation": "",
+	  "art": "grub.png"
+	},
+	"set1:068": {
+	  "set": "set1",
+	  "number": 68,
+	  "scenepath": "",
+	  "name": "Woman From Venus",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "celestial"
+	  ],
+	  "keywords": [],
+	  "text": "If Woman From Venus is voided, you may sacrifice 1: set it used. It gains LEECH.",
+	  "activation": "",
+	  "art": "venusWoman.png"
+	},
+	"set1:069": {
+	  "set": "set1",
+	  "number": 69,
+	  "scenepath": "",
+	  "name": "Void Crawler",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"celestial",
+        "bug"
+	  ],
+	  "keywords": [],
+	  "text": "If Void Crawler is discarded, you may void the top card of your deck.",
+	  "activation": "ASSIST: Void 1 from your hand: SEEK 3.",
+	  "art": "voidCrawler.png"
+	},
+	"set1:070": {
+	  "set": "set1",
+	  "number": 70,
+	  "scenepath": "",
+	  "name": "Marlita Black",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "magic"
+	  ],
+	  "keywords": [],
+	  "text": "ENTER: Discard 1.\nVICTOR: An opponent discards 1 at random.",
+	  "activation": "",
+	  "art": "marlitaBlack.png"
+	},
+	"set1:071": {
+	  "set": "set1",
+	  "number": 71,
+	  "scenepath": "",
+	  "name": "Skeleton",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "monster"
+	  ],
+	  "keywords": [
+		"BLEED",
+        "FRAGILE"
+	  ],
+	  "text": "While Skeleton has 5 or more FORCE, it has LEECH and loses FRAGILE.",
+	  "activation": "",
+	  "art": "Skeleton.png"
+	},
+	"set1:072": {
+	  "set": "set1",
+	  "number": 72,
+	  "scenepath": "",
+	  "name": "Blackened Maggot",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "bug"
+	  ],
+	  "keywords": [
+        "FRAGILE"
+	  ],
+	  "text": "If Blackened Maggot is discarded, a card gains FRAGILE.",
+	  "activation": "",
+	  "art": "blackenedMaggot.png"
+	},
+	"set1:073": {
+	  "set": "set1",
+	  "number": 73,
+	  "scenepath": "",
+	  "name": "Cursed Orb",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"dark",
+        "object"
+	  ],
+	  "keywords": [
+        "LEECH"
+	  ],
+	  "text": "VICTOR: You and an opponent each reveal the top card of their deck and add it to their hand. Whoever reveals the lower LVL deals 2 damage to anything.",
+	  "activation": "",
+	  "art": "cursedOrb.png"
+	},
+	"set1:074": {
+	  "set": "set1",
+	  "number": 74,
+	  "scenepath": "",
+	  "name": "Marlita Yellow",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "magic"
+	  ],
+	  "keywords": [],
+	  "text": "ENTER: MILL 3.\nVICTOR: All opponents MILL X, where X is Marlita Yellow's FORCE.",
+	  "activation": "",
+	  "art": "marlitaYellow.png"
+	},
+	"set1:075": {
+	  "set": "set1",
+	  "number": 75,
+	  "scenepath": "",
+	  "name": "Queen Bee Bwyndolyn",
+	  "lvl": 1,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"bug",
+        "god"
+	  ],
+	  "keywords": [
+        "DELAYED"
+	  ],
+	  "text": "RITUAL: Lose 5 life.\nBugs you control have BLEED.",
+	  "activation": "SPELL: Void Queen Bee Bwyndolyn: deal 3 damage to all non-Bug front-row cards.",
+	  "art": "bwendalyn.png"
+	},
+	"set1:076": {
+	  "set": "set1",
+	  "number": 76,
+	  "scenepath": "",
+	  "name": "Cicada",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"dark",
+        "bug"
+	  ],
+	  "keywords": [],
+	  "text": "If Cicada is discarded, a card you control gains +1FORCE.",
+	  "activation": "",
+	  "art": "cicada.png"
+	},
+	"set1:077": {
+	  "set": "set1",
+	  "number": 77,
+	  "scenepath": "",
+	  "name": "Locust",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"plague",
+        "bug"
+	  ],
+	  "keywords": [
+        "LEECH"
+	  ],
+	  "text": "If Locust is discarded, you may have a card gain SICK.\nWhen a card gains SICK, Locust gains +1FORCE.",
+	  "activation": "",
+	  "art": "locust.png"
+	},
+	"set1:078": {
+	  "set": "set1",
+	  "number": 78,
+	  "scenepath": "",
+	  "name": "Honey Fiend",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "bug"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "END: Honey Fiend gains +2FORCE.\nBEGIN: Honey Fiend takes 2 damage.",
+	  "activation": "",
+	  "art": "honeyCoating.png"
+	},
+	"set1:079": {
+	  "set": "set1",
+	  "number": 79,
+	  "scenepath": "",
+	  "name": "Helpful Honeybee",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "bug"
+	  ],
+	  "keywords": [],
+	  "text": "If Helpful Honeybee is discarded, draw 1.",
+	  "activation": "",
+	  "art": "honeyBee.png"
+	},
+	"set1:080": {
+	  "set": "set1",
+	  "number": 80,
+	  "scenepath": "",
+	  "name": "Pesky Golem",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "golem"
+	  ],
+	  "keywords": [],
+	  "text": "VICTOR: If Pesky Golem dealt damage to a palyer, that player MILLs that much.",
+	  "activation": "",
+	  "art": "rockThrow.png"
+	},
+	"set1:081": {
+	  "set": "set1",
+	  "number": 81,
+	  "scenepath": "",
+	  "name": "Dying Star",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "celestial"
+	  ],
+	  "keywords": [],
+	  "text": "VICTOR: You may void Dying Star. If you do, deal 1 damage to an opponent and return Dying Star to your hand at the end of your turn.",
+	  "activation": "",
+	  "art": "dyingStar.png"
+	},
+	"set1:082": {
+	  "set": "set1",
+	  "number": 82,
+	  "scenepath": "",
+	  "name": "Fungal Guardian",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "plague"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "PERISH: An opponent's front-row cards gain SICK.",
+	  "activation": "",
+	  "art": "fungalGuardian.png"
+	},
+	"set1:083": {
+	  "set": "set1",
+	  "number": 83,
+	  "scenepath": "",
+	  "name": "Red Imp",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "monster"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "VICTOR: Reveal the top card of an opponent's deck. If it's LVL 1 or lower, you may set it.",
+	  "activation": "",
+	  "art": "redImp.png"
+	},
+	"set1:084": {
+	  "set": "set1",
+	  "number": 84,
+	  "scenepath": "",
+	  "name": "Green Imp",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "monster"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "VICTOR: Deal 2 non-lethal damage to an opponent's card.",
+	  "activation": "",
+	  "art": "greenImp.png"
+	},
+	"set1:085": {
+	  "set": "set1",
+	  "number": 85,
+	  "scenepath": "",
+	  "name": "Blue Imp",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "monster"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "VICTOR: An opponent voids the top 2 cards of their deck.",
+	  "activation": "",
+	  "art": "blueImp.png"
+	},
+	"set1:086": {
+	  "set": "set1",
+	  "number": 86,
+	  "scenepath": "",
+	  "name": "Clone Element",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"celestial",
+        "bug"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "RITUAL: Void a card from your hand.\nVICTOR: Clone Element gains +1FORCE.",
+	  "activation": "SKILL: Create a used clone of Clone Element with DOOM. It gains +1FORCE.",
+	  "art": "cloneElement.png"
+	},
+	"set1:087": {
+	  "set": "set1",
+	  "number": 87,
+	  "scenepath": "",
+	  "name": "Evil Egg",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"monster",
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "PERISH: SEEK 3 for a LVL 2 or lower Monster. Set it.",
+	  "activation": "",
+	  "art": "evilEgg.png"
+	},
+	"set1:088": {
+	  "set": "set1",
+	  "number": 88,
+	  "scenepath": "",
+	  "name": "Skeleton Key",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Sacrifice 1: SEEK X, where X is the sacrificed card's FORCE.",
+	  "art": "skeletonKey.png"
+	},
+	"set1:089": {
+	  "set": "set1",
+	  "number": 89,
+	  "scenepath": "",
+	  "name": "Popping Poyo",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "plague"
+	  ],
+	  "keywords": [],
+	  "text": "PERISH: Deal 2 damage to a card.",
+	  "activation": "",
+	  "art": "poppingPoyo.png"
+	},
+	"set1:090": {
+	  "set": "set1",
+	  "number": 90,
+	  "scenepath": "",
+	  "name": "Puss Beast",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+        "monster"
+	  ],
+	  "keywords": [
+        "ALERT"
+	  ],
+	  "text": "Once per turn, when you set a Monster, draw 1.",
+	  "activation": "SKILL: Other front-row Monsters you control gain +1FORCE this turn.",
+	  "art": "pussBeast.png"
+	},
+	"set1:091": {
+	  "set": "set1",
+	  "number": 91,
+	  "scenepath": "",
+	  "name": "Reconstruction",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [],
+	  "keywords": [],
+	  "text": "ENTER: You may put a card from your discard on top of your deck.",
+	  "activation": "SKILL: Sacrifice X: SEEK X + 2.",
+	  "art": "reconstruction.png"
+	},
+	"set1:092": {
+	  "set": "set1",
+	  "number": 92,
+	  "scenepath": "",
+	  "name": "Sand Cube",
+	  "lvl": 1,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "golem"
+	  ],
+	  "keywords": [],
+	  "text": "PERISH: If this card perished on an opponent's turn, draw 1.\nWhen Sand Cube takes damage, a card gains FRAGILE.",
+	  "activation": "",
+	  "art": "sandCube.png"
+	},
+	"set1:093": {
+	  "set": "set1",
+	  "number": 93,
+	  "scenepath": "",
+	  "name": "Hematem",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "monster"
+	  ],
+	  "keywords": [
+        "BLEED"
+	  ],
+	  "text": "ENTER: Hematem gains +1FORCE per other front-row Monster you control.",
+	  "activation": "",
+	  "art": "hematem.png"
+	},
+	"set1:094": {
+	  "set": "set1",
+	  "number": 94,
+	  "scenepath": "",
+	  "name": "Melt",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Discard up to 2: draw that many.",
+	  "art": "melt.png"
+	},
+	"set1:095": {
+	  "set": "set1",
+	  "number": 95,
+	  "scenepath": "",
+	  "name": "The Cure?",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [
+        "plague"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Cards a player controls gain SICK until the end of the next turn. HEAL 1.",
+	  "art": "theCure.png"
+	},
+	"set1:096": {
+	  "set": "set1",
+	  "number": 96,
+	  "scenepath": "",
+	  "name": "Jester",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "ghost"
+	  ],
+	  "keywords": [],
+	  "text": "If Jester is discarded, you may set it used. If you do, deal 1 damage to all players.",
+	  "activation": "",
+	  "art": "jester.png"
+	},
+	"set1:097": {
+	  "set": "set1",
+	  "number": 97,
+	  "scenepath": "",
+	  "name": "Twisted Golem",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "golem"
+	  ],
+	  "keywords": [],
+	  "text": "PERISH: Draw 2. Discard 1.",
+	  "activation": "",
+	  "art": "twistedGolem.png"
+	},
+	"set1:098": {
+	  "set": "set1",
+	  "number": 98,
+	  "scenepath": "",
+	  "name": "Marlita Gray",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "magic"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Void Marlita Gray: set a Magic card from your discard used.",
+	  "art": "marlitaGray.png"
+	},
+	"set1:099": {
+	  "set": "set1",
+	  "number": 99,
+	  "scenepath": "",
+	  "name": "Specter Cube",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+		"magic",
+        "ghost"
+	  ],
+	  "keywords": [
+        "FRAGILE"
+	  ],
+	  "text": "PERISH: Draw 1.\nOther cards you control in Specter Cube's row deal additional combat damage equal to its FORCE.",
+	  "activation": "",
+	  "art": "specterGhost.png"
+	},
+	"set1:100": {
+	  "set": "set1",
+	  "number": 100,
+	  "scenepath": "",
+	  "name": "Killer Bee",
+	  "lvl": 1,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"monster",
+        "bug"
+	  ],
+	  "keywords": [
+        "BLEED"
+	  ],
+	  "text": "VICTOR: If Killer Bee dealt damage to a card, you may deal that much damage to another card.",
+	  "activation": "",
+	  "art": "killerBee.png"
+	},
+	"set1:101": {
+	  "set": "set1",
+	  "number": 101,
+	  "scenepath": "",
+	  "name": "Hive Infiltrator",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "bug"
+	  ],
+	  "keywords": [
+        "LEECH"
+	  ],
+	  "text": "VICTOR: Hive Infiltrator gains +1FORCE.\nOnce per turn, when Hive Infiltrator perishes, lose 2 life and discard 1: set it.",
+	  "activation": "",
+	  "art": "hiveInfiltrator.png"
+	},
+	"set1:102": {
+	  "set": "set1",
+	  "number": 102,
+	  "scenepath": "",
+	  "name": "Wretched",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "plague"
+	  ],
+	  "keywords": [
+        "FRAGILE"
+	  ],
+	  "text": "ENTER: A card gains SICK.\nPERISH: Create a Ghost 1FORCE/BLEED token.",
+	  "activation": "",
+	  "art": "wretched.png"
+	},
+	"set1:103": {
+	  "set": "set1",
+	  "number": 103,
+	  "scenepath": "",
+	  "name": "Holy Pulse",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Front-row cards you control gain IMMORTAL this turn. Draw 1.",
+	  "art": "holyPulse.png"
+	},
+	"set1:104": {
+	  "set": "set1",
+	  "number": 104,
+	  "scenepath": "",
+	  "name": "Spooked Golem",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+		"magic",
+        "golem"
+	  ],
+	  "keywords": [],
+	  "text": "ENTER: You may void Spooked Golem: return an opponent's card to their hand.",
+	  "activation": "SKILL: Set a LVL 2 or lower non-spell Golem used.",
+	  "art": "spookedGolem.png"
+	},
+	"set1:105": {
+	  "set": "set1",
+	  "number": 105,
+	  "scenepath": "",
+	  "name": "Boil Beast",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"plague",
+        "monster"
+	  ],
+	  "keywords": [],
+	  "text": "Once per turn, when SICK damage is dealt, SEEK 3.",
+	  "activation": "SKILL: A card gains SICK. If no card can gain SICK, draw 1.",
+	  "art": "boilBeast.png"
+	},
+	"set1:106": {
+	  "set": "set1",
+	  "number": 106,
+	  "scenepath": "",
+	  "name": "Ash Moth",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "bug"
+	  ],
+	  "keywords": [
+        "FRAGILE"
+	  ],
+	  "text": "BEGIN: Deal damage to all opponents equal to the number of other Ash Moths you control.",
+	  "activation": "REUSE: Discard 1: clone Ash Moth without any text. Cannot be used as a response.",
+	  "art": "ashMoth2.png"
+	},
+	"set1:107": {
+	  "set": "set1",
+	  "number": 107,
+	  "scenepath": "",
+	  "name": "Worm Wood",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [
+        "plague"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: An opponent's back-row cards gain SICK.",
+	  "art": "wormwood.png"
+	},
+	"set1:108": {
+	  "set": "set1",
+	  "number": 108,
+	  "scenepath": "",
+	  "name": "Fleshbound Ritual",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "RITUAL: Must have at least 3 cards in your discard.",
+	  "activation": "SPELL: Sacrifice 1: set a non-spell card of equal LVL.",
+	  "art": "fleshboundRitual.png"
+	},
+	"set1:109": {
+	  "set": "set1",
+	  "number": 109,
+	  "scenepath": "",
+	  "name": "Roller",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "bug"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "MOVE: You may deal 1 damage to a card in Roller's column.",
+	  "activation": "",
+	  "art": "roller.png"
+	},
+	"set1:110": {
+	  "set": "set1",
+	  "number": 110,
+	  "scenepath": "",
+	  "name": "Shadow Griever",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "magic"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "VICTOR: Draw 1.",
+	  "activation": "SKILL: Deal 1 damage to a card.",
+	  "art": "shadowGriever.png"
+	},
+	"set1:111": {
+	  "set": "set1",
+	  "number": 111,
+	  "scenepath": "",
+	  "name": "Soul Stone",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+		"ghost",
+        "golem"
+	  ],
+	  "keywords": [],
+	  "text": "When a spell resolves, add 1CHARGE to Soul Stone.",
+	  "activation": "SKILL: Remove all CHARGE from Soul Stone: deal that much damage to a card.",
+	  "art": "soulStone2.png"
+	},
+	"set1:112": {
+	  "set": "set1",
+	  "number": 112,
+	  "scenepath": "",
+	  "name": "Gargoyle",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "golem"
+	  ],
+	  "keywords": [
+        "ALERT"
+	  ],
+	  "text": "VICTOR: A front-row card gains FRAGILE.",
+	  "activation": "SKILL: Deal 1 damage to a card.",
+	  "art": "gargoyle.png"
+	},
+	"set1:113": {
+	  "set": "set1",
+	  "number": 113,
+	  "scenepath": "",
+	  "name": "Shadow Priest",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "magic"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "When you draw your third card in a turn, another card you control gains +1FORCE.",
+	  "activation": "SKILL: Deal 1 damage to a card.",
+	  "art": "supremeHealer.png"
+	},
+	"set1:114": {
+	  "set": "set1",
+	  "number": 114,
+	  "scenepath": "",
+	  "name": "Gluttonous Grouper",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "fish"
+	  ],
+	  "keywords": [],
+	  "text": "BEGIN: Sacrifice a card with less FORCE than Gluttonous Grouper: this card gains +1FORCE and you HEAL 1.",
+	  "activation": "ASSIST: Create a Fish 1NULL token.",
+	  "art": "gluttonousGrouper.png"
+	},
+	"set1:115": {
+	  "set": "set1",
+	  "number": 115,
+	  "scenepath": "",
+	  "name": "Swift Boots",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: A card gains +1FORCE this turn.",
+	  "art": "sprint.png"
+	},
+	"set1:116": {
+	  "set": "set1",
+	  "number": 116,
+	  "scenepath": "",
+	  "name": "Precipitation",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Look at the top card of your deck. Put it on the bottom of your deck, or set it and sacrifice it at the end of the turn.",
+	  "art": "precipitation.png"
+	},
+	"set1:117": {
+	  "set": "set1",
+	  "number": 117,
+	  "scenepath": "",
+	  "name": "Doomsday Barrel",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+		"plague",
+        "object"
+	  ],
+	  "keywords": [
+        "ALERT"
+	  ],
+	  "text": "PERISH: Deal damage to anything equal to the CHARGE Doomsday Barrel had.",
+	  "activation": "SKILL: Sacrifice Doomsday Barrel or add 1CHARGE to it.",
+	  "art": "doomsdayBarrel.png"
+	},
+	"set1:118": {
+	  "set": "set1",
+	  "number": 118,
+	  "scenepath": "",
+	  "name": "Conjoined",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"plague",
+        "monster"
+	  ],
+	  "keywords": [],
+	  "text": "While you control a Mold token, Conjoined and Mold tokens you control deal 1 additional combat damage.",
+	  "activation": "SKILL: Create a Mold 1FORCE/DELAYED, SICK token with \"This card gains the text of the last card attached to it.\" Attach a card from your hand to that token.",
+	  "art": "conjoined.png"
+	},
+	"set1:119": {
+	  "set": "set1",
+	  "number": 119,
+	  "scenepath": "",
+	  "name": "Transmogrify",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Sacrifice 1: set the top card of your deck.",
+	  "art": "transmogriphy.png"
+	},
+	"set1:120": {
+	  "set": "set1",
+	  "number": 120,
+	  "scenepath": "",
+	  "name": "Cleaver",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+        "object"
+	  ],
+	  "keywords": [
+        "BLEED"
+	  ],
+	  "text": "When one or more BLEED cards you control survive combat, draw 1.",
+	  "activation": "",
+	  "art": "cleaver.png"
+	},
+	"set1:121": {
+	  "set": "set1",
+	  "number": 121,
+	  "scenepath": "",
+	  "name": "Avid Collector",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Sacrifice a token: SEEK 3.",
+	  "art": "avidCollector.png"
+	},
+	"set1:122": {
+	  "set": "set1",
+	  "number": 122,
+	  "scenepath": "",
+	  "name": "Flying Cube",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"golem",
+        "monster"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "PERISH: Draw 1. If Flying Cube had 4 or more FORCE, draw 1 more.\nOnce per turn, when a card moves, Flying Cube gains +1FORCE.",
+	  "activation": "",
+	  "art": "flyingCube.png"
+	},
+	"set1:123": {
+	  "set": "set1",
+	  "number": 123,
+	  "scenepath": "",
+	  "name": "Burning Golem",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "golem"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "BEGIN: Deal 2 non-lethal damage to a card.",
+	  "activation": "",
+	  "art": "burn.png"
+	},
+	"set1:124": {
+	  "set": "set1",
+	  "number": 124,
+	  "scenepath": "",
+	  "name": "Crow Practitioner",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "bird"
+	  ],
+	  "keywords": [
+        "LEECH"
+	  ],
+	  "text": "",
+	  "activation": "ASSIST: Put a card with 1FORCE or less on top of your deck. A card you control gains +1FORCE.",
+	  "art": "crowDoctor.png"
+	},
+	"set1:125": {
+	  "set": "set1",
+	  "number": 125,
+	  "scenepath": "",
+	  "name": "Tomb Crawler",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "bug"
+	  ],
+	  "keywords": [
+        "BLEED"
+	  ],
+	  "text": "VICTOR: Draw 1. Discard 1.",
+	  "activation": "",
+	  "art": "tombCrawler.png"
+	},
+	"set1:126": {
+	  "set": "set1",
+	  "number": 126,
+	  "scenepath": "",
+	  "name": "Sky Spirit",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "magic"
+	  ],
+	  "keywords": [],
+	  "text": "ENTER: You may swap 2 cards an opponent controls.",
+	  "activation": "SKILL: Move a card you control to an open zone you control.",
+	  "art": "skySpirit.png"
+	},
+	"set1:127": {
+	  "set": "set1",
+	  "number": 127,
+	  "scenepath": "",
+	  "name": "False Golem",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "golem"
+	  ],
+	  "keywords": [
+        "DELAYED"
+	  ],
+	  "text": "ENTER: Void a LVL 2 or lower card from your discard. False Golem gains that card's text and FORCE.",
+	  "activation": "",
+	  "art": "falseGolem.png"
+	},
+	"set1:128": {
+	  "set": "set1",
+	  "number": 128,
+	  "scenepath": "",
+	  "name": "Sap Spider",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"monster",
+        "bug"
+	  ],
+	  "keywords": [
+        "LEECH"
+	  ],
+	  "text": "ENTER: Deal 2 non-lethal damage to a card in Sap Spider's column.",
+	  "activation": "",
+	  "art": "sapSpider.png"
+	},
+	"set1:129": {
+	  "set": "set1",
+	  "number": 129,
+	  "scenepath": "",
+	  "name": "Abstract Wizard",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "wizard"
+	  ],
+	  "keywords": [
+        "LEECH"
+	  ],
+	  "text": "",
+	  "activation": "SKILL: Void a spell card from any player's discard: activate its spell. Lose life equal to its LVL + 1.",
+	  "art": "abstractWizard2.png"
+	},
+	"set1:130": {
+	  "set": "set1",
+	  "number": 130,
+	  "scenepath": "",
+	  "name": "Mocking Magpie",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "bird"
+	  ],
+	  "keywords": [],
+	  "text": "PERISH: MILL 2. Add 1 of those cards to your hand.",
+	  "activation": "SKILL: Deal 2 non-lethal damage to a card.",
+	  "art": "mockingMagpie.png"
+	},
+	"set1:131": {
+	  "set": "set1",
+	  "number": 131,
+	  "scenepath": "",
+	  "name": "Shiny Crow",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "bird"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "When a Bird perishes, deal 1 damage to an opponent's front-row card.",
+	  "activation": "",
+	  "art": "shinyCrow.png"
+	},
+	"set1:132": {
+	  "set": "set1",
+	  "number": 132,
+	  "scenepath": "",
+	  "name": "Miracle Machine",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "When a card you control perishes, add 1CHARGE to Miracle Machine.",
+	  "activation": "REUSE: Remove 2CHARGE from Miracle Machine: deal 1 damage to a card.",
+	  "art": "miracleMachine.png"
+	},
+	"set1:133": {
+	  "set": "set1",
+	  "number": 133,
+	  "scenepath": "",
+	  "name": "Doom Chain",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"monster",
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Destroy a DOOM card.",
+	  "art": "doomChain.png"
+	},
+	"set1:134": {
+	  "set": "set1",
+	  "number": 134,
+	  "scenepath": "",
+	  "name": "Specular Golem",
+	  "lvl": 1,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+        "golem"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Front-row cards become passive this turn.",
+	  "art": "specularRobot.png"
+	},
+	"set1:135": {
+	  "set": "set1",
+	  "number": 135,
+	  "scenepath": "",
+	  "name": "Claustrophobia Demon",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "monster"
+	  ],
+	  "keywords": [],
+	  "text": "VICTOR: Move an opponent's card to an open zone they control.\nWhen an opponent's card moves, it gains DOOM and takes 1 non-lethal damage.",
+	  "activation": "",
+	  "art": "claustrophobiaDemon.png"
+	},
+	"set1:136": {
+	  "set": "set1",
+	  "number": 136,
+	  "scenepath": "",
+	  "name": "Phase Beast",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "monster"
+	  ],
+	  "keywords": [
+        "BLEED"
+	  ],
+	  "text": "When Phase Beast takes damage, you may discard 1: it becomes 2FORCE.",
+	  "activation": "",
+	  "art": "phaseBeast.png"
+	},
+	"set1:137": {
+	  "set": "set1",
+	  "number": 137,
+	  "scenepath": "",
+	  "name": "Message From Mars",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [
+        "celestial"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Must have at least 3 cards in your void.",
+	  "activation": "SPELL: Void the top 5 cards of your deck. Add up to 5 of them to your hand. Void 1 from your hand for each card added after the first.",
+	  "art": "messageFromMars.png"
+	},
+	"set1:138": {
+	  "set": "set1",
+	  "number": 138,
+	  "scenepath": "",
+	  "name": "Pale Mask",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+		"ghost",
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "Once per turn, when a card you control perishes, you may create a Ghost 1FORCE/BLEED token.",
+	  "activation": "SPELL: Sacrifice all Ghost tokens you control: deal that much damage to all opponents.",
+	  "art": "paleMask.png"
+	},
+	"set1:139": {
+	  "set": "set1",
+	  "number": 139,
+	  "scenepath": "",
+	  "name": "Tricky Orb",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "MOVE: Deal 1 damage to a card you control.",
+	  "activation": "SKILL: Move Tricky Orb to another open zone. If an opponent controls that zone, draw 1.",
+	  "art": "trickyOrb.png"
+	},
+	"set1:140": {
+	  "set": "set1",
+	  "number": 140,
+	  "scenepath": "",
+	  "name": "Crusher Golem",
+	  "lvl": 1,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"monster",
+        "golem"
+	  ],
+	  "keywords": [],
+	  "text": "VICTOR: If Crusher Golem destroyed a card, a card its owner controls gains DOOM.\nPERISH: An opponent's card gains DOOM.",
+	  "activation": "",
+	  "art": "crusherGolem2.png"
+	},
+	"set1:141": {
+	  "set": "set1",
+	  "number": 141,
+	  "scenepath": "",
+	  "name": "Reap The Dead",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Set a LVL 1 or higher card from your discard, then lose life equal to its LVL.",
+	  "art": "reap.png"
+	},
+	"set1:142": {
+	  "set": "set1",
+	  "number": 142,
+	  "scenepath": "",
+	  "name": "Mog of The Bog",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"plague",
+        "monster"
+	  ],
+	  "keywords": [
+		"BLEED",
+        "SICK"
+	  ],
+	  "text": "Once per turn, if Mog of The Bog would take SICK damage, it gains +1FORCE instead.",
+	  "activation": "SKILL: Cure any number of cards you control: that many cards gain SICK.",
+	  "art": "mog.png"
+	},
+	"set1:143": {
+	  "set": "set1",
+	  "number": 143,
+	  "scenepath": "",
+	  "name": "Reaper",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "monster"
+	  ],
+	  "keywords": [
+        "LEECH"
+	  ],
+	  "text": "RITUAL: Must have at least 3 cards in your discard.\nYour opponents' front-row cards have DOOM.\nOnce per turn, when an opponent voids a card, they take 1 damage.",
+	  "activation": "",
+	  "art": "reaper.png"
+	},
+	"set1:144": {
+	  "set": "set1",
+	  "number": 144,
+	  "scenepath": "",
+	  "name": "Mutation",
+	  "lvl": 1,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+        "plague"
+	  ],
+	  "keywords": [
+        "SICK"
+	  ],
+	  "text": "VICTOR: Up to 2 cards gain SICK.\nPERISH: SICK cards take SICK damage.",
+	  "activation": "",
+	  "art": "mutation.png"
+	},
+	"set1:145": {
+	  "set": "set1",
+	  "number": 145,
+	  "scenepath": "",
+	  "name": "Fractal Blade",
+	  "lvl": 1,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [
+        "BLEED"
+	  ],
+	  "text": "RITUAL: Sacrifice 1.\nVICTOR: Add 1CHARGE to Fractal Blade.",
+	  "activation": "SKILL: Remove 1CHARGE from Fractal Blade: deal 1 damage to a card. If it survives, deal 2 damage to another card.",
+	  "art": "fractalBlade.png"
+	},
+	"set1:146": {
+	  "set": "set1",
+	  "number": 146,
+	  "scenepath": "",
+	  "name": "Raster",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: A card you control and an opponent's card become 1FORCE. A card you control gains all FORCE lost this way. If it gained more than 3FORCE, sacrifice it. Otherwise, expend it.",
+	  "art": "raster.png"
+	},
+	"set1:147": {
+	  "set": "set1",
+	  "number": 147,
+	  "scenepath": "",
+	  "name": "Homunculus",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+        "monster"
+	  ],
+	  "keywords": [],
+	  "text": "END: If Homunculus has no CHARGE, add CHARGE to it equal to your hand size.",
+	  "activation": "SKILL: Remove all CHARGE from Homunculus: deal that much damage to a card. Cannot be used as a response.",
+	  "art": "homunculus.png"
+	},
+	"set1:148": {
+	  "set": "set1",
+	  "number": 148,
+	  "scenepath": "",
+	  "name": "Raster Beast",
+	  "lvl": 1,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "monster"
+	  ],
+	  "keywords": [],
+	  "text": "When Raster Beast takes damage, another card you control gains that much FORCE.",
+	  "activation": "",
+	  "art": "rasterBeast.png"
+	},
+	"set1:149": {
+	  "set": "set1",
+	  "number": 149,
+	  "scenepath": "",
+	  "name": "Soul Baron",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "god"
+	  ],
+	  "keywords": [],
+	  "text": "PERISH: Add all cards attached to Soul Baron to your hand.\nWhen a card is attached to Soul Baron, this card gains +1FORCE. If the attached card is Soul Lantern, you may set it.",
+	  "activation": "ASSIST: Attach the top card of your deck to Soul Baron.",
+	  "art": "soulBaron.png"
+	},
+	"set1:150": {
+	  "set": "set1",
+	  "number": 150,
+	  "scenepath": "",
+	  "name": "Repented",
+	  "lvl": 1,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+        "ghost"
+	  ],
+	  "keywords": [],
+	  "text": "VICTOR: Deal 2 damage to a back-row card.",
+	  "activation": "",
+	  "art": "repented.png"
+	},
+	"set1:151": {
+	  "set": "set1",
+	  "number": 151,
+	  "scenepath": "",
+	  "name": "Secret Wizard",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"bug",
+        "wizard"
+	  ],
+	  "keywords": [
+        "ALERT"
+	  ],
+	  "text": "ENTER: Set a LVL 0 card from your discard in the back row. It gains +1FORCE.",
+	  "activation": "SKILL: Void a card you control: expend an opponent's card.",
+	  "art": "secretWizard.png"
+	},
+	"set1:152": {
+	  "set": "set1",
+	  "number": 152,
+	  "scenepath": "",
+	  "name": "Dissolve",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Discard 1: deal damage to a card equal to the discarded card's LVL. If that card perishes this way, draw 1.",
+	  "art": "dissolve.png"
+	},
+	"set1:153": {
+	  "set": "set1",
+	  "number": 153,
+	  "scenepath": "",
+	  "name": "Null and Creation",
+	  "lvl": 1,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: All cards in play have DOOM this turn. You may deal 3 damage to a DOOM card.",
+	  "art": "nullAndCreation.png"
+	},
+	"set1:154": {
+	  "set": "set1",
+	  "number": 154,
+	  "scenepath": "",
+	  "name": "Big Catch",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+        "fish"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "REUSE: Discard 1: create a used Fish 1NULL token.",
+	  "art": "bigCatch.png"
+	},
+	"set1:155": {
+	  "set": "set1",
+	  "number": 155,
+	  "scenepath": "",
+	  "name": "Chrysalis Beast",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"bug",
+        "monster"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "VICTOR: Attach up to 2 LVL 1 or lower cards from your discard to Chrysalis Beast.\nEND: Add a card attached to Chrysalis Beast to your hand.",
+	  "activation": "",
+	  "art": "chrysalisBeast.png"
+	},
+	"set1:156": {
+	  "set": "set1",
+	  "number": 156,
+	  "scenepath": "",
+	  "name": "Jack in the Box",
+	  "lvl": 1,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"monster",
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Discard 1.\nPERISH: Set a card attached to Jack in the Box.",
+	  "activation": "REUSE: Lose 1 life: SEEK 3 for a Monster. Attach it to this card. Discard the rest.",
+	  "art": "jackInTheBox.png"
+	},
+	"set1:157": {
+	  "set": "set1",
+	  "number": 157,
+	  "scenepath": "",
+	  "name": "Blast Orb",
+	  "lvl": 1,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "ENTER: Draw 1. Discard 1.",
+	  "activation": "SKILL: Only as a response: destroy an opponent's card.",
+	  "art": "blastOrb.png"
+	},
+	"set1:158": {
+	  "set": "set1",
+	  "number": 158,
+	  "scenepath": "",
+	  "name": "Melting Idol",
+	  "lvl": 2,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Discard 1.\nENTER: Attach 2 random cards from your discard to Melting Idol.\nEND: Attach a random card from your discard to Melting Idol.",
+	  "activation": "REUSE: Discard 1: set a card attached to Melting Idol.",
+	  "art": "meltingIdol.png"
+	},
+	"set1:159": {
+	  "set": "set1",
+	  "number": 159,
+	  "scenepath": "",
+	  "name": "Powder",
+	  "lvl": 2,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Only as a response, all cards gain FRAGILE this turn. Draw 1.",
+	  "art": "powder.png"
+	},
+	"set1:160": {
+	  "set": "set1",
+	  "number": 160,
+	  "scenepath": "",
+	  "name": "Voodoo Demon",
+	  "lvl": 2,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"dark",
+        "monster"
+	  ],
+	  "keywords": [
+        "ALERT"
+	  ],
+	  "text": "When Voodoo Demon takes damage, deal 1 damage to anything.",
+	  "activation": "SKILL: Deal 1 damage to Voodoo Demon.",
+	  "art": "voodooDemon.png"
+	},
+	"set1:161": {
+	  "set": "set1",
+	  "number": 161,
+	  "scenepath": "",
+	  "name": "Nyx",
+	  "lvl": 2,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"monster",
+        "magic"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Sacrifice 1.\nVICTOR: If Nyx destroyed a card, clone Nyx.",
+	  "activation": "SPELL: Destroy a back-row card.",
+	  "art": "nyx.png"
+	},
+	"set1:162": {
+	  "set": "set1",
+	  "number": 162,
+	  "scenepath": "",
+	  "name": "Blood Guster",
+	  "lvl": 2,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "monster"
+	  ],
+	  "keywords": [
+        "BLEED"
+	  ],
+	  "text": "PERISH: BLEED cards you control gain +1FORCE.",
+	  "activation": "",
+	  "art": "bloodGuster.png"
+	},
+	"set1:163": {
+	  "set": "set1",
+	  "number": 163,
+	  "scenepath": "",
+	  "name": "Arbiter",
+	  "lvl": 2,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"object",
+        "monster"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "VICTOR: Add 1CHARGE to Arbiter.",
+	  "activation": "REUSE: Remove 1CHARGE from Arbiter: SEEK 3.",
+	  "art": "arbiter.png"
+	},
+	"set1:164": {
+	  "set": "set1",
+	  "number": 164,
+	  "scenepath": "",
+	  "name": "Fleshed Golem",
+	  "lvl": 2,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+        "golem"
+	  ],
+	  "keywords": [
+        "BLEED"
+	  ],
+	  "text": "",
+	  "activation": "SPELL: Destroy a front-row card with 5 or more FORCE.",
+	  "art": "carve.png"
+	},
+	"set1:165": {
+	  "set": "set1",
+	  "number": 165,
+	  "scenepath": "",
+	  "name": "War on Pluto",
+	  "lvl": 2,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+		"celestial",
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Void a card you control: destroy an opponent's card of equal or lower LVL.",
+	  "art": "warPluto.png"
+	},
+	"set1:166": {
+	  "set": "set1",
+	  "number": 166,
+	  "scenepath": "",
+	  "name": "Response Trick",
+	  "lvl": 2,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Only as a response, set a LVL 1 or lower card.",
+	  "art": "quickPlay.png"
+	},
+	"set1:167": {
+	  "set": "set1",
+	  "number": 167,
+	  "scenepath": "",
+	  "name": "Pearl Aggressor",
+	  "lvl": 2,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "golem"
+	  ],
+	  "keywords": [
+        "BLEED"
+	  ],
+	  "text": "Other cards you control in the center column deal 2 additional combat damage.",
+	  "activation": "SKILL: Set a LVL 2 or lower non-spell Golem used.",
+	  "art": "pearlAggressor.png"
+	},
+	"set1:168": {
+	  "set": "set1",
+	  "number": 168,
+	  "scenepath": "",
+	  "name": "Onyx Defender",
+	  "lvl": 2,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+        "golem"
+	  ],
+	  "keywords": [],
+	  "text": "Other cards you control in the center column have IMMORTAL.",
+	  "activation": "SKILL: Set a LVL 2 or lower non-spell Golem used.",
+	  "art": "onyxDefender.png"
+	},
+	"set1:169": {
+	  "set": "set1",
+	  "number": 169,
+	  "scenepath": "",
+	  "name": "Portal",
+	  "lvl": 2,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Void Portal: SEEK 4. Set the card found. It gains DOOM.",
+	  "art": "portal.png"
+	},
+	"set1:170": {
+	  "set": "set1",
+	  "number": 170,
+	  "scenepath": "",
+	  "name": "Madness Policy",
+	  "lvl": 2,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Move Madness Policy to an open zone an opponent controls: each player sacrifices their cards directly facing an opponent's card.",
+	  "art": "madnessPolicy.png"
+	},
+	"set1:171": {
+	  "set": "set1",
+	  "number": 171,
+	  "scenepath": "",
+	  "name": "Frog Trophy",
+	  "lvl": 2,
+	  "force": 3,
+	  "canAttack": false,
+	  "types": [
+        "frog"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Sacrifice 1.\nMOVE: Expend Frog Trophy: a card gains FRAGILE.",
+	  "activation": "SPELL: Destroy a FRAGILE card.",
+	  "art": "frogTrophy.png"
+	},
+	"set1:172": {
+	  "set": "set1",
+	  "number": 172,
+	  "scenepath": "",
+	  "name": "Living Home",
+	  "lvl": 2,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"structure",
+        "golem"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "ENTER: Attach a card from your hand to Living Home.\nPERISH: Set a card attached to Living Home used.",
+	  "activation": "SKILL: Set a LVL 2 or lower non-spell Golem used.",
+	  "art": "livingHome.png"
+	},
+	"set1:173": {
+	  "set": "set1",
+	  "number": 173,
+	  "scenepath": "",
+	  "name": "Swarm",
+	  "lvl": 2,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [
+        "bug"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Void up to 3 LVL 0 cards from your discard: set them at the end of the turn.",
+	  "art": "swarm.png"
+	},
+	"set1:174": {
+	  "set": "set1",
+	  "number": 174,
+	  "scenepath": "",
+	  "name": "Star Shower",
+	  "lvl": 2,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [
+        "celestial"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Fill all open back-row zones with Celestial 1FORCE/DOOM tokens. Sacrifice them at the end of the turn.",
+	  "art": "starShower.png"
+	},
+	"set1:175": {
+	  "set": "set1",
+	  "number": 175,
+	  "scenepath": "",
+	  "name": "Particle Cannon",
+	  "lvl": 2,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Use only while Particle Cannon is in the front row. Destroy a card directly facing Particle Cannon. Cannot be used as a response.",
+	  "art": "particleCannon.png"
+	},
+	"set1:176": {
+	  "set": "set1",
+	  "number": 176,
+	  "scenepath": "",
+	  "name": "Withering Shrine",
+	  "lvl": 2,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+		"ghost",
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "ASSIST: Discard 3: set a card discarded this way. It gains DOOM.",
+	  "art": "witheringShrine.png"
+	},
+	"set1:177": {
+	  "set": "set1",
+	  "number": 177,
+	  "scenepath": "",
+	  "name": "Blood Rock",
+	  "lvl": 2,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [
+        "object"
+	  ],
+	  "keywords": [
+        "DELAYED"
+	  ],
+	  "text": "END: Blood Rock gains +1FORCE.",
+	  "activation": "REUSE: Lose 1 life: move up to 2FORCE from one card you control to another.",
+	  "art": "bloodRock.png"
+	},
+	"set1:178": {
+	  "set": "set1",
+	  "number": 178,
+	  "scenepath": "",
+	  "name": "Tunnel of White Wind",
+	  "lvl": 2,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "END: Add 1CHARGE to Tunnel of White Wind.\nWhen a card enters under an opponent's control, you may remove 1CHARGE from Tunnel of White Wind: move that card to an open zone an opponent controls.",
+	  "activation": "",
+	  "art": "whiteWind.png"
+	},
+	"set1:179": {
+	  "set": "set1",
+	  "number": 179,
+	  "scenepath": "",
+	  "name": "Void Pointer",
+	  "lvl": 2,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+        "celestial"
+	  ],
+	  "keywords": [
+        "ALERT"
+	  ],
+	  "text": "ENTER: Void the top 3 cards of your deck.\nPERISH: Add a card voided by Void Pointer to your hand.",
+	  "activation": "SKILL: Deal 1 damage to a card.",
+	  "art": "voidPointer.png"
+	},
+	"set1:180": {
+	  "set": "set1",
+	  "number": 180,
+	  "scenepath": "",
+	  "name": "Sea Sick",
+	  "lvl": 2,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Destroy a front-row card, then create a used Fish 1NULL token in the same zone.",
+	  "art": "seaSick.png"
+	},
+	"set1:181": {
+	  "set": "set1",
+	  "number": 181,
+	  "scenepath": "",
+	  "name": "Creation From Nothing",
+	  "lvl": 2,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+		"celestial",
+        "magic"
+	  ],
+	  "keywords": [],
+	  "text": "Once per turn, when a card is voided, attach it to Creation From Nothing.",
+	  "activation": "SKILL: Set a card attached to Creation From Nothing.",
+	  "art": "creationFromNothing.png"
+	},
+	"set1:182": {
+	  "set": "set1",
+	  "number": 182,
+	  "scenepath": "",
+	  "name": "Boil",
+	  "lvl": 2,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Deal 2 damage to a card and 1 non-lethal damage to adjacent cards its owner controls.",
+	  "art": "boil.png"
+	},
+	"set1:183": {
+	  "set": "set1",
+	  "number": 183,
+	  "scenepath": "",
+	  "name": "Last Mass",
+	  "lvl": 2,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "magic"
+	  ],
+	  "keywords": [],
+	  "text": "When you discard one or more cards, Last Mass gains +1FORCE",
+	  "activation": "SKILL: Discard 1: draw 2.",
+	  "art": "lastMass.png"
+	},
+	"set1:184": {
+	  "set": "set1",
+	  "number": 184,
+	  "scenepath": "",
+	  "name": "Last Chance",
+	  "lvl": 2,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [],
+	  "keywords": [],
+	  "text": "ENTER: Choose a card you control.\nWhen it perishes, you may sacrifice Last Chance: set the chosen card used.",
+	  "activation": "",
+	  "art": "lastChance.png"
+	},
+	"set1:185": {
+	  "set": "set1",
+	  "number": 185,
+	  "scenepath": "",
+	  "name": "Stingling",
+	  "lvl": 2,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+        "bug"
+	  ],
+	  "keywords": [
+        "RETREAT"
+	  ],
+	  "text": "",
+	  "activation": "ASSIST: Sacrifice any number of Bugs: deal that much damage to a card.",
+	  "art": "impaler.png"
+	},
+	"set1:186": {
+	  "set": "set1",
+	  "number": 186,
+	  "scenepath": "",
+	  "name": "Pheromone Den",
+	  "lvl": 2,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "Cards with 1FORCE deal 1 additional combat damage.",
+	  "activation": "",
+	  "art": "pheromoneCave.png"
+	},
+	"set1:187": {
+	  "set": "set1",
+	  "number": 187,
+	  "scenepath": "",
+	  "name": "Red Wizard",
+	  "lvl": 2,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"monster",
+        "wizard"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "PERISH: Return one of Red Wizard's attachments you don't own to its owner's hand.",
+	  "activation": "SKILL: Attach a back-row card in Red Wizard's column to Red Wizard.",
+	  "art": "redWizard.png"
+	},
+	"set1:188": {
+	  "set": "set1",
+	  "number": 188,
+	  "scenepath": "",
+	  "name": "Death Pact",
+	  "lvl": 2,
+	  "force": 1,
+	  "canAttack": false,
+	  "types": [],
+	  "keywords": [],
+	  "text": "Once per turn, when you sacrifice one or more cards, deal that much damage to anything.",
+	  "activation": "SKILL: All players sacrifice 1.",
+	  "art": "deathPact.png"
+	},
+	"set1:189": {
+	  "set": "set1",
+	  "number": 189,
+	  "scenepath": "",
+	  "name": "Prophecy of Plague",
+	  "lvl": 2,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [
+        "plague"
+	  ],
+	  "keywords": [],
+	  "text": "PERISH: All cards take SICK damage.\nFront-row cards have SICK.",
+	  "activation": "",
+	  "art": "prophecyOfPlague.png"
+	},
+	"set1:190": {
+	  "set": "set1",
+	  "number": 190,
+	  "scenepath": "",
+	  "name": "Drill Master",
+	  "lvl": 2,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "golem"
+	  ],
+	  "keywords": [],
+	  "text": "VICTOR: If Drill Master destroyed a card, you may destroy a LVL 1 or lower back-row card.",
+	  "activation": "SPELL: MILL 2.",
+	  "art": "drillMaster.png"
+	},
+	"set1:191": {
+	  "set": "set1",
+	  "number": 191,
+	  "scenepath": "",
+	  "name": "Border of Life",
+	  "lvl": 2,
+	  "force": 3,
+	  "canAttack": false,
+	  "types": [
+		"celestial",
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "Other used cards you control cannot be destroyed outside of combat.",
+	  "activation": "",
+	  "art": "borderOfLife.png"
+	},
+	"set1:192": {
+	  "set": "set1",
+	  "number": 192,
+	  "scenepath": "",
+	  "name": "Rat Mother",
+	  "lvl": 2,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"rat",
+        "god"
+	  ],
+	  "keywords": [],
+	  "text": "VICTOR: Fill your opponents' open zones with Rat 1FORCE tokens.",
+	  "activation": "SPELL: Sacrifice all Rat tokens: deal that much damage to anything.",
+	  "art": "ratMother.png"
+	},
+	"set1:193": {
+	  "set": "set1",
+	  "number": 193,
+	  "scenepath": "",
+	  "name": "False Queen's Carcass",
+	  "lvl": 2,
+	  "force": 3,
+	  "canAttack": false,
+	  "types": [
+		"ghost",
+        "bug"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SKILL: Sacrifice 2 other cards: up to 2 other cards gain FRAGILE.",
+	  "art": "BeeCarcass.png"
+	},
+	"set1:194": {
+	  "set": "set1",
+	  "number": 194,
+	  "scenepath": "",
+	  "name": "Saturn Bear",
+	  "lvl": 2,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"celestial",
+        "monster"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "VICTOR: You may create a Celestial 1FORCE/DOOM token.",
+	  "activation": "",
+	  "art": "saturnBear.png"
+	},
+	"set1:195": {
+	  "set": "set1",
+	  "number": 195,
+	  "scenepath": "",
+	  "name": "Puel Purifico",
+	  "lvl": 2,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"dark",
+        "golem"
+	  ],
+	  "keywords": [
+        "LEECH"
+	  ],
+	  "text": "RITUAL: Discard 2.\nVICTOR: SEEK 3 twice.",
+	  "activation": "",
+	  "art": "puelPurifico.png"
+	},
+	"set1:196": {
+	  "set": "set1",
+	  "number": 196,
+	  "scenepath": "",
+	  "name": "Malignant Box",
+	  "lvl": 2,
+	  "force": 3,
+	  "canAttack": false,
+	  "types": [
+        "structure"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "RITUAL: Sacrifice 2.",
+	  "activation": "SKILL: Deal 3 non-lethal damage to your opponents' front-row cards.",
+	  "art": "malignantBox.png"
+	},
+	"set1:197": {
+	  "set": "set1",
+	  "number": 197,
+	  "scenepath": "",
+	  "name": "Cauldron of Chaos",
+	  "lvl": 2,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "god"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Must have at least 5 cards in your discard.",
+	  "activation": "SKILL: Choose 3 cards from players' discards. An opponent you choose sets 1 of them. Set the other 2.",
+	  "art": "cauldronOfChaos.png"
+	},
+	"set1:198": {
+	  "set": "set1",
+	  "number": 198,
+	  "scenepath": "",
+	  "name": "Sun Box",
+	  "lvl": 2,
+	  "force": 2,
+	  "canAttack": false,
+	  "types": [
+		"celestial",
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "BEGIN: Deal damage equal to the size of your void to an opponent's card, or to them if they control none.",
+	  "activation": "SKILL: Discard 3 from your void: destroy a card.",
+	  "art": "sunBox.png"
+	},
+	"set1:199": {
+	  "set": "set1",
+	  "number": 199,
+	  "scenepath": "",
+	  "name": "Spiritual Warlord",
+	  "lvl": 3,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+        "ghost"
+	  ],
+	  "keywords": [
+        "LEECH"
+	  ],
+	  "text": "VICTOR: Set a LVL 1 or lower non-spell card from your discard used.\nOnce per turn, when a Ghost perishes,  a card you control gains +1FORCE.",
+	  "activation": "",
+	  "art": "spiritualWarrior.png"
+	},
+	"set1:200": {
+	  "set": "set1",
+	  "number": 200,
+	  "scenepath": "",
+	  "name": "Serendipity",
+	  "lvl": 3,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "god"
+	  ],
+	  "keywords": [],
+	  "text": "VICTOR: If Serendipity dealt damage to a player, that player MILLs that many cards..\nOnce per turn, when an opponent discards a card, Serendipity gains +2FORCE.",
+	  "activation": "SKILL: All players MILL 1. You may move Serendipity to an open zone you control.",
+	  "art": "serendipity.png"
+	},
+	"set1:201": {
+	  "set": "set1",
+	  "number": 201,
+	  "scenepath": "",
+	  "name": "Moon Angel",
+	  "lvl": 3,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+        "celestial"
+	  ],
+	  "keywords": [
+        "ALERT"
+	  ],
+	  "text": "When a non-token card you control perishes, add 1CHARGE to Moon Angel.",
+	  "activation": "SKILL: Remove all CHARGE from Moon Angel: deal that much damage to your opponents' front-row cards.",
+	  "art": "moonAngel.png"
+	},
+	"set1:202": {
+	  "set": "set1",
+	  "number": 202,
+	  "scenepath": "",
+	  "name": "Ethereal Witch",
+	  "lvl": 3,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"celestial",
+        "wizard"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "RITUAL: Discard a spell card.\nOnce per turn, when you activate a spell, SEEK 3.",
+	  "activation": "SPELL: Void 2 spell cards from your discard: destroy an opponent's card.",
+	  "art": "etherealWitch.png"
+	},
+	"set1:203": {
+	  "set": "set1",
+	  "number": 203,
+	  "scenepath": "",
+	  "name": "Monolith",
+	  "lvl": 3,
+	  "force": 3,
+	  "canAttack": false,
+	  "types": [
+		"structure",
+        "god"
+	  ],
+	  "keywords": [],
+	  "text": "END: Monolith gains FORCE equal to your hand size, up to +3FORCE.",
+	  "activation": "REUSE: Monolith takes 2 damage: other front-row cards you control gain +1FORCE.",
+	  "art": "moo.png"
+	},
+	"set1:204": {
+	  "set": "set1",
+	  "number": 204,
+	  "scenepath": "",
+	  "name": "Abyssal Maw",
+	  "lvl": 3,
+	  "force": 2,
+	  "canAttack": true,
+	  "types": [
+		"structure",
+        "god"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "VICTOR: If Abyssal Maw destroyed a card, deal 1 damage to anything.\nWhen a card you control perishes, add 1CHARGE to Abyssal Maw.",
+	  "activation": "REUSE: Remove 2CHARGE from Abyssal Maw and sacrifice 1: Abyssal Maw gains +2FORCE.",
+	  "art": "abyssalMaw.png"
+	},
+	"set1:205": {
+	  "set": "set1",
+	  "number": 205,
+	  "scenepath": "",
+	  "name": "Void World",
+	  "lvl": 3,
+	  "force": 3,
+	  "canAttack": false,
+	  "types": [
+		"dark",
+        "structure"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Void a card you control.\nENTER: SEEK 3.\nOther cards you control in the center column deal 1 additional combat damage and have IMMORTAL.",
+	  "activation": "",
+	  "art": "voidWorld.png"
+	},
+	"set1:206": {
+	  "set": "set1",
+	  "number": 206,
+	  "scenepath": "",
+	  "name": "Black Hole",
+	  "lvl": 3,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"celestial",
+        "god"
+	  ],
+	  "keywords": [],
+	  "text": "Once per turn, when you void a card, an opponent voids a card they control.",
+	  "activation": "REUSE: Void a ready card you control: Black Hole gains +1FORCE.",
+	  "art": "blackHole.png"
+	},
+	"set1:207": {
+	  "set": "set1",
+	  "number": 207,
+	  "scenepath": "",
+	  "name": "Combat Idol",
+	  "lvl": 3,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+        "golem"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "Once per turn, when you declare an attack, the attacker gains +1FORCE.",
+	  "activation": "",
+	  "art": "offense.png"
+	},
+	"set1:208": {
+	  "set": "set1",
+	  "number": 208,
+	  "scenepath": "",
+	  "name": "It Gets Worse",
+	  "lvl": 3,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [
+        "plague"
+	  ],
+	  "keywords": [],
+	  "text": "",
+	  "activation": "SPELL: Destroy up to 2 SICK cards.",
+	  "art": "itGetsWorse.png"
+	},
+	"set1:209": {
+	  "set": "set1",
+	  "number": 209,
+	  "scenepath": "",
+	  "name": "Barrier Lord",
+	  "lvl": 3,
+	  "force": 4,
+	  "canAttack": true,
+	  "types": [
+        "golem"
+	  ],
+	  "keywords": [],
+	  "text": "Barrier Lord cannot gain FORCE.\nWhen an adjacent card takes damage, Barrier Lord takes the damage instead.",
+	  "activation": "",
+	  "art": "barrierLord.png"
+	},
+	"set1:210": {
+	  "set": "set1",
+	  "number": 210,
+	  "scenepath": "",
+	  "name": "Ghost Bomb",
+	  "lvl": 3,
+	  "force": 0,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "object"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Must have at least 10 cards in your discard.",
+	  "activation": "SPELL: Set up to 3 other non-spell cards from your discard used. Lose 1 life for each card set this way.",
+	  "art": "ghostBomb.png"
+	},
+	"set1:211": {
+	  "set": "set1",
+	  "number": 211,
+	  "scenepath": "",
+	  "name": "Crow Devourer",
+	  "lvl": 3,
+	  "force": 4,
+	  "canAttack": true,
+	  "types": [
+		"bird",
+        "monster"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "ENTER: Sacrifice any number of Birds you control: attach those cards to Crow Devourer.\nVICTOR: If Crow Devourer destroyed a card, attach it to Crow Devourer.\nCrow Devourer deals additional combat damage equal to the number of cards attached to it.",
+	  "activation": "",
+	  "art": "CrowDevourer.png"
+	},
+	"set1:212": {
+	  "set": "set1",
+	  "number": 212,
+	  "scenepath": "",
+	  "name": "Marlita Red to Blue",
+	  "lvl": 3,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"magic",
+        "god"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Sacrifice one or more Magic cards.\nENTER: This card gains +2FORCE for each card sacrificed for its ritual.",
+	  "activation": "SKILL: Void a Magic card from your discard: add up to 2 Magic cards from your discard to your hand.",
+	  "art": "marlitaRedToBlue.png"
+	},
+	"set1:213": {
+	  "set": "set1",
+	  "number": 213,
+	  "scenepath": "",
+	  "name": "Horror From Above",
+	  "lvl": 3,
+	  "force": 1,
+	  "canAttack": true,
+	  "types": [
+		"dark",
+        "monster"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Sacrifice 1.\nENTER: A front-row card you control gains +1FORCE for each time Horror From Above has been played this turn.",
+	  "activation": "SPELL: Destroy an opponent's card.",
+	  "art": "horrorFromAbove.png"
+	},
+	"set1:214": {
+	  "set": "set1",
+	  "number": 214,
+	  "scenepath": "",
+	  "name": "Wetaphemesis",
+	  "lvl": 3,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"bug",
+        "god"
+	  ],
+	  "keywords": [
+        "BLEED"
+	  ],
+	  "text": "END: Sacrifice a Bug.\nWhen one or more Bugs exit your discard, Wetaphemesis gains +1FORCE.",
+	  "activation": "SKILL: Set 2 LVL 1 or lower non-spell cards from your discard used.",
+	  "art": "Wetaphemasis.png"
+	},
+	"set1:215": {
+	  "set": "set1",
+	  "number": 215,
+	  "scenepath": "",
+	  "name": "Ethereal Archmage",
+	  "lvl": 3,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"celestial",
+        "wizard"
+	  ],
+	  "keywords": [],
+	  "text": "ENTER: Discard your hand.\nEND: Set a card voided by Ethereal Archmage.",
+	  "activation": "SKILL: Void up to 2 spell cards from any player's discard: deal that much damage to a player or twice that much to a card.",
+	  "art": "etherealArchmage2.png"
+	},
+	"set1:216": {
+	  "set": "set1",
+	  "number": 216,
+	  "scenepath": "",
+	  "name": "Lord of Hands",
+	  "lvl": 3,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"ghost",
+        "golem"
+	  ],
+	  "keywords": [
+        "BLEED"
+	  ],
+	  "text": "RITUAL: Must have at least 5 cards in your discard.",
+	  "activation": "SKILL: Set a card from your discard used. If you set a Ghost, you may destroy a back-row card. If you set a Golem, destroy a front-row card.",
+	  "art": "shatteredLord.png"
+	},
+	"set1:217": {
+	  "set": "set1",
+	  "number": 217,
+	  "scenepath": "",
+	  "name": "Toxician",
+	  "lvl": 3,
+	  "force": 4,
+	  "canAttack": true,
+	  "types": [
+		"plague",
+        "god"
+	  ],
+	  "keywords": [
+        "ALERT"
+	  ],
+	  "text": "RITUAL: A SICK card must be in play.\nToxician cannot take SICK damage.",
+	  "activation": "SKILL: Destroy a SICK card.",
+	  "art": "toxician2.png"
+	},
+	"set1:218": {
+	  "set": "set1",
+	  "number": 218,
+	  "scenepath": "",
+	  "name": "Ouroboros",
+	  "lvl": 3,
+	  "force": 4,
+	  "canAttack": true,
+	  "types": [
+		"celestial",
+        "monster"
+	  ],
+	  "keywords": [],
+	  "text": "PERISH: You may void 2 cards from your hand: set Ouroboros with DOOM.\nWhen another non-token card you control perishes, you may void cards from your hand equal to its LVL + 1: set it.",
+	  "activation": "",
+	  "art": "ouroboros.png"
+	},
+	"set1:219": {
+	  "set": "set1",
+	  "number": 219,
+	  "scenepath": "",
+	  "name": "Void Saviour",
+	  "lvl": 3,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"dark",
+        "god"
+	  ],
+	  "keywords": [
+        "IMMORTAL"
+	  ],
+	  "text": "RITUAL: Void 2 cards you control.\nENTER: Deal 1 damage to all opponents.",
+	  "activation": "SKILL: SEEK 3, void the rest.",
+	  "art": "voidSaviour.png"
+	},
+	"set1:220": {
+	  "set": "set1",
+	  "number": 220,
+	  "scenepath": "",
+	  "name": "The Moon",
+	  "lvl": 3,
+	  "force": 5,
+	  "canAttack": true,
+	  "types": [
+        "god"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Sacrifice 1.",
+	  "activation": "SKILL: This turn, other cards you control have IMMORTAL.",
+	  "art": "theMoon.png"
+	},
+	"set1:221": {
+	  "set": "set1",
+	  "number": 221,
+	  "scenepath": "",
+	  "name": "Landterra",
+	  "lvl": 3,
+	  "force": 10,
+	  "canAttack": false,
+	  "types": [
+        "god"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Cannot be played in the front-row.\nBEGIN: If Landterra has 3 or more Gold Leaf counters, it stops being passive and other cards you control have IMMORTAL.\nOnce per turn, when a card exits your discard, add 1 Gold Leaf counter to Landterra. Another card you control gains +1FORCE.",
+	  "activation": "",
+	  "art": "goldenLand.png"
+	},
+	"set1:222": {
+	  "set": "set1",
+	  "number": 222,
+	  "scenepath": "",
+	  "name": "Mineral God",
+	  "lvl": 3,
+	  "force": 3,
+	  "canAttack": true,
+	  "types": [
+		"golem",
+        "god"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Sacrifice 1.",
+	  "activation": "SKILL: Sacrifice all other back-row cards you control: front-row cards you control gain that much FORCE this turn. HEAL that much.",
+	  "art": "mineralGod.png"
+	},
+	"set1:223": {
+	  "set": "set1",
+	  "number": 223,
+	  "scenepath": "",
+	  "name": "Godless Vessel",
+	  "lvl": 3,
+	  "force": 6,
+	  "canAttack": true,
+	  "types": [
+		"monster",
+        "god"
+	  ],
+	  "keywords": [
+        "DELAYED"
+	  ],
+	  "text": "RITUAL: Sacrifice 2.\nBEGIN: Sacrifice 1.\nVICTOR: If Godless Vessel dealt damage to an opponent, they lose the game.",
+	  "activation": "",
+	  "art": "godlessVessel.png"
+	},
+	"set1:224": {
+	  "set": "set1",
+	  "number": 224,
+	  "scenepath": "",
+	  "name": "Mechanical Messiah",
+	  "lvl": 3,
+	  "force": 4,
+	  "canAttack": true,
+	  "types": [
+		"object",
+        "god"
+	  ],
+	  "keywords": [],
+	  "text": "RITUAL: Sacrifice 3.\nENTER: You may set a LVL 1 card.\nBEGIN: Another card you control gains +1FORCE.\nEND: You may deal 2 non-lethal damage to a card.\nVICTOR: You may void a card you control: draw 2.\nPERISH: You may sacrifice 1: HEAL 2.",
+	  "activation": "",
+	  "art": "lastWish.png"
+	}
+  }
+}
