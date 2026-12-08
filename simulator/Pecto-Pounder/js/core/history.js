@@ -1,4 +1,5 @@
 function record(t) { state.log.unshift(t); state.log = state.log.slice(0, 150); }
+
 function change(t, fn) {
     const before = clone(state);
     try {
@@ -17,6 +18,7 @@ function change(t, fn) {
         render();
     }
 }
+
 function rewind(from, to) {
     if (!from.length)
         return;

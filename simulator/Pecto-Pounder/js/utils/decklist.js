@@ -1,21 +1,25 @@
 function parseDeck(t) {
-    const names = [], bad = [];
-    for (const raw of t.replace(/^\uFEFF/, '').split(/\r?\n/)) {
-        const s = raw.trim();
-        if (!s || s.startsWith('#'))
-            continue;
-        const m = s.match(/^(\d+)\s+(.+)$/);
-        if (!m || +m[1] < 1 || +m[1] > 200) {
-            bad.push(s);
-            continue;
-        }
-        const d = db.get(m[2].trim().toLowerCase());
-        if (!d) {
-            bad.push(s);
+    const cardIDs = [];
+    const bad = [];
+
+    for (const raw of t.replace(/^\uFEFF/, "").split(/\r?\n/)) {
+        const line = raw.trim();
+        if (!line || line.startsWith("#")) continue;
+
+        const match = line.match(/^(\d+)\s+(.+)$/);
+        if (!match || +match[1] < 1 || +match[1] > 200) {
+            bad.push(line);
             continue;
         }
-        for (let i = 0; i < +m[1]; i++)
-            names.push(d.name);
+
+        const id = getCardID(match[2].trim());
+        if (!id) {
+            bad.push(line);
+            continue;
+        }
+
+        for (let i = 0; i < +match[1]; i++) cardIDs.push(id);
     }
-    return { names, bad };
+
+    return { cardIDs, bad };
 }

@@ -1,46 +1,61 @@
-// Load printed card definitions; keep legacy fields for existing UI and saves.
-let cards = [];
-let db = new Map();
+let database = {};
+let nameIndex = new Map();
 let art = new Map();
-function index() {
-    db = new Map(cards.map(card => [card.name.toLowerCase(), card]));
-}
-async function loadDatabase() {
-    const response = await fetch('./data/pectoDB.json', { cache: 'no-store' });
-    if (!response.ok)
-        throw new Error(`Database request failed (${response.status}). Check data/pectoDB.json.`);
-    const data = await response.json();
-    if (!data.cards || Array.isArray(data.cards) || typeof data.cards !== 'object') {
-        throw new Error('Invalid database: expected a cards object keyed by ID.');
-    }
-    const loaded = Object.entries(data.cards).map(([id, card]) => {
-        if (!card.name || !Number.isFinite(card.lvl) || !Number.isFinite(card.force)) {
-            throw new Error(`Invalid card definition: ${id}`);
-        }
-        return {
-            ...card,
-            id,
-            subtype: (card.types || []).join('/'),
-            keywords: (card.keywords || []).join(' · '),
-            skill: card.activation || '',
-            attacker: card.canAttack === false ? 'n' : 'y'
-        };
-    });
-    if (!loaded.length)
-        throw new Error('The database contains no cards.');
-    return loaded;
-}
+
 async function reloadDatabase() {
-    cards = await loadDatabase();
-    index();
+    const response = await fetch("./data/pectoDB.json", {
+        cache: "no-store"
+    });
+
+    if (!response.ok) {
+        throw new Error(`Database request failed (${response.status})`);
+    }
+
+    const data = await response.json();
+
+    if (
+        !data.cards ||
+        typeof data.cards !== "object" ||
+        Array.isArray(data.cards)
+    ) {
+        throw new Error("Invalid card database.");
+    }
+
+    database = data.cards;
+
+    nameIndex = new Map(
+        Object.entries(database).map(([id, card]) => [
+            card.name.trim().toLowerCase(),
+            id
+        ])
+    );
 }
-function cardData(c) { return db.get(c.name.toLowerCase()) || { name: c.name, lvl: '?', force: '?', subtype: '', keywords: '', text: 'Card not in current database.', skill: '', art: '' }; }
-// Printed FORCE determines the badge, not the mutable in-game FORCE counter.
+
+function getCard(id) { return database[id]; }
+function getCardID(name) { return nameIndex.get(name.trim().toLowerCase()); }
+function cardName(c) { return cardData(c).name; }
+
+function cardData(c) {
+    return getCard(c.cardID) || {
+        name: "Unknown card",
+        lvl: "?",
+        force: "?",
+        types: [],
+        keywords: [],
+        canAttack: false,
+        text: "Card not in current database.",
+        activation: "",
+        art: ""
+    };
+}
+
+
+
 function forceKind(c) {
     const data = cardData(c);
-    if (Number(data.force) === 0)
-        return 'noforce';
-    if (data.canAttack === false || data.attacker === 'n')
-        return 'passive';
-    return 'force';
+
+    if (data.force === 0) return "noforce";
+    if (!data.canAttack) return "passive";
+
+    return "force";
 }

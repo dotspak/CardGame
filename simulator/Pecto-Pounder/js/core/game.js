@@ -18,6 +18,7 @@ function pass() {
     sources = [];
     render();
 }
+
 function newMatch() {
     if (!confirm('Restart match with the currently imported decklists?'))
         return;

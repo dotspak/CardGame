@@ -1,14 +1,14 @@
 /* Pecto Simulator v1.3 — dialogs styles */
 
 .modal {
-  border: 1px solid #536179;
+  border: 0.0625rem solid #536179;
   background: #1b2230;
   color: #eaf0fa;
-  border-radius: 12px;
-  padding: 20px;
-  max-width: min(850px,95vw);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  max-width: min(53.125rem,95vw);
   max-height: 85vh;
-  width: 720px;
+  width: 45rem;
   overflow: auto;
 }
 
@@ -17,35 +17,35 @@
 }
 
 .modal h2 {
-  margin: 0 0 12px;
+  margin: 0 0 0.75rem;
 }
 
 .modal textarea {
   width: 100%;
-  min-height: 160px;
+  min-height: 10rem;
   background: #111722;
   color: #e9edf6;
-  border: 1px solid #465268;
-  border-radius: 6px;
-  padding: 10px;
-  font: 13px monospace;
+  border: 0.0625rem solid #465268;
+  border-radius: 0.375rem;
+  padding: 0.625rem;
+  font: 0.8125rem monospace;
 }
 
 .modal .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill,minmax(130px,1fr));
-  gap: 12px;
-  margin: 12px 0;
+  grid-template-columns: repeat(auto-fill,minmax(8.125rem,1fr));
+  gap: 0.75rem;
+  margin: 0.75rem 0;
 }
 
 .modal .entry {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 5px;
+  gap: 0.3125rem;
   background: #252d3b;
-  padding: 8px;
-  border-radius: 7px;
+  padding: 0.5rem;
+  border-radius: 0.4375rem;
 }
 
 .modal .entry select {
@@ -53,42 +53,42 @@
 }
 
 .modal .card {
-  height: 130px;
-  width: 100px;
+  height: 8.125rem;
+  width: 6.25rem;
 }
 
 .modal .bar {
   display: flex;
-  gap: 8px;
+  gap: 0.5rem;
   align-items: center;
   flex-wrap: wrap;
-  margin-top: 10px;
+  margin-top: 0.625rem;
 }
 
 .settings {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 0.5rem;
 }
 
 .settings label {
   display: flex;
   align-items: center;
-  gap: 5px;
+  gap: 0.3125rem;
 }
 
 .settings input[type=number] {
-  width: 58px;
+  width: 3.625rem;
 }
 
 .modal .card {
-  width: 108px;
-  height: 151px;
+  width: 6.75rem;
+  height: 9.4375rem;
 }
 
 .shortcut-grid {
   display: grid;
   grid-template-columns: max-content 1fr;
-  gap: 7px 18px;
+  gap: 0.4375rem 1.125rem;
   align-items: center;
 }

@@ -71,9 +71,9 @@ function tile(c, { interactive = true, hidden = false } = {}) {
         n.append(im);
     const stats = el('div', 'stats');
     stats.append(statIcon('lvl', d.lvl), forceBadge(c, interactive));
-    n.append(stats, el('div', 'symbol', '◇'), el('div', 'name', c.name));
+    n.append(stats, el('div', 'symbol', '◇'), el('div', 'name', cardName(c)));
     if (c.used || c.marks)
         n.append(el('span', 'state', (c.used ? 'USED ' : '') + (c.marks ? '•' + c.marks : '')));
-    n.title = `${c.name} — LVL ${d.lvl}, FORCE ${c.force}`;
+    n.title = `${cardName(c)} — LVL ${d.lvl}, FORCE ${c.force}`;
     return n;
 }

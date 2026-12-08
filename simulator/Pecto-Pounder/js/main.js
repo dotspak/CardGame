@@ -15,7 +15,7 @@ $('csvBtn').onclick = async () => {
     try {
         await reloadDatabase();
         render();
-        note(`${cards.length} cards reloaded. Existing FORCE values unchanged.`);
+        note(`${Object.keys(database).length} cards reloaded. Existing FORCE values unchanged.`);
     }
     catch (error) {
         note(error.message);
@@ -30,11 +30,12 @@ window.addEventListener('resize', () => {
         $(id).replaceChildren(handView(p));
     requestAnimationFrame(drawArrows);
 });
+
 async function initialize() {
     try {
         await reloadDatabase();
         render();
-        note(`${cards.length} cards loaded. Import two decks, then select New match.`);
+        note(`${Object.keys(database).length} cards loaded. Import two decks, then select New match.`);
     }
     catch (error) {
         console.error(error);
