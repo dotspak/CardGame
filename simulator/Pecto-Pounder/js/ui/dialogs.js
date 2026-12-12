@@ -47,7 +47,10 @@ function importDialog(p) {
     };
     const msg = el('div', 'notice');
     m.append(el('p', 'muted', 'Paste a decklist or choose a TXT file. Import replaces this player’s board and piles.'), file, ta, msg);
-    footer(m, button('Import + shuffle', () => {
+
+    const randomButton = button('Random 30-card deck', () => { ta.value = generateRandomDecklist(30); });
+
+    footer(m, randomButton, button('Import + shuffle', () => {
         const { cardIDs, bad } = parseDeck(ta.value);
         if (bad.length || !cardIDs.length) {
             msg.textContent = bad.length ? 'Unrecognized or invalid lines: ' + bad.join(' | ') : 'No cards found.';
@@ -104,7 +107,7 @@ function placeDialog(id, down) {
             move(id, l.p, 'board', i, down);
             close();
         });
-        b.disabled = !!q.board[i];
+        b.disabled = l.zone === 'board' ? l.i === i : !!q.board[i];
         g.append(b);
     }
     m.append(g);
@@ -300,4 +303,23 @@ function showShortcuts() {
     }
     m.append(el('p', 'hint', 'Deck and life shortcuts target the active player. Card shortcuts target the selected card.'), g);
     footer(m);
+}
+
+function generateRandomDecklist(amount = 30) {
+    const pool = Object.values(database);
+
+    if (!pool.length) return '';
+
+    const counts = new Map();
+
+    for (let i = 0; i < amount; i++) {
+        const card = pool[Math.floor(Math.random() * pool.length)];
+
+        counts.set(card.name, (counts.get(card.name) || 0) + 1);
+    }
+
+    return [...counts]
+        .sort(([a], [b]) => a.localeCompare(b))
+        .map(([name, count]) => `${count} ${name}`)
+        .join('\n');
 }

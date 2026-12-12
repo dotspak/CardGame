@@ -6,7 +6,30 @@ function move(id, p, z, i = 0, down = null) {
     if (l.p === p && l.zone === z && l.i === i && z === 'board')
         return;
     if (z === 'board' && target[i]) {
-        note('That zone is occupied. Move its card first.');
+        if (l.zone !== 'board') {
+            note('That zone is occupied.');
+            return;
+        }
+
+        const other = target[i];
+        const source = state.players[l.p].board;
+
+        const label = c => c.down
+            ? 'Face-down card'
+            : cardName(c);
+
+        change(`${label(l.c)} ↔ ${label(other)}`, () => {
+            source[l.i] = other;
+            target[i] = l.c;
+
+            state.arrows = state.arrows.filter(a =>
+                ![id, other.id].includes(a.from) &&
+                ![id, other.id].includes(a.to)
+            );
+
+            selected = id;
+        });
+
         return;
     }
     change(`${l.c.down ? 'Face-down card' : cardName(l.c)} → P${p + 1} ${locLabel(z, i)}`, () => {

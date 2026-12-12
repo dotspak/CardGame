@@ -108,3 +108,70 @@
 .bigart {
   height: min(24dvh, 13.75rem);
 }
+
+/* Ritual and trigger labels */
+
+.ritual-label,
+.trigger-label {
+    display: inline;
+    padding: 0.0625rem 0.3125rem;
+    border-radius: 0.1875rem;
+
+    font-weight: 700;
+    font-size: 0.9em;
+    color: #171a23;
+    white-space: nowrap;
+}
+
+/* Ritual */
+
+.ritual-label {
+    background-color: #db6666;
+}
+
+.ritual-label::before {
+    content: "⟁ ";
+}
+
+/* Trigger */
+
+.trigger-label {
+    background-color: #f2dc8c;
+}
+
+.trigger-label::before {
+    content: "⤷ ";
+}
+
+/* Uppercase effect terminology */
+
+.effect-keyword {
+    color: #f2dc8c;
+    font-style: italic;
+    font-weight: 700
+}
+
+/* Activation type labels */
+
+.activation-label {
+    font-weight: 700;
+}
+
+/* Keyword contrast inside activation boxes */
+
+.activation .effect-keyword {
+    background-color: #293343;
+    padding: 0 0.1875rem;
+    border-radius: 0.125rem;
+}
+
+/* Inline card text icons */
+
+.inline-stat-icon {
+    display: inline-block;
+    width: 1.1em;
+    height: 1.1em;
+    object-fit: contain;
+    vertical-align: -0.15em;
+    margin: 0 0.05em;
+}
